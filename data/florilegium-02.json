@@ -1,0 +1,6690 @@
+[
+  {
+    "id": "wang-yangming",
+    "name": "王陽明",
+    "native": "王守仁 · Wáng Shǒurén",
+    "genre": "思想",
+    "year": 1472,
+    "dates": "1472年10月31日 – 1529年1月9日",
+    "quotes": [
+      {
+        "original": "知是行之始，行是知之成。",
+        "ja": "知ることは行うことの始まりであり、行うことは知ることの完成である。",
+        "grammar": "二句とも「A 是 B」で「A は B である」。之は「行の始まり」「知の完成」と二語をつなぐ。知と行を逆順に置く対句が、それぞれを相手との関係から説明する。",
+        "source": "『伝習録』上巻・徐愛録",
+        "date": "1518年初刊（後の上巻に当たる部分）",
+        "url": "https://www.shidianguji.com/zh/book/HY1131/chapter/1kuzxzbiyfns7"
+      }
+    ]
+  },
+  {
+    "id": "machiavelli",
+    "name": "ニッコロ・マキャヴェッリ",
+    "native": "Niccolò Machiavelli",
+    "genre": "思想",
+    "year": 1469,
+    "dates": "1469年5月3日 ― 1527年6月21日",
+    "quotes": [
+      {
+        "original": "Non può per tanto uno signore prudente, né debbe, osservare la fede, quando tale osservanzia li torni contro e che sono spente le cagioni che la feciono promettere.",
+        "ja": "したがって、約束を守ることが自分に不利に働き、それを約束させた事情も消えたとき、思慮ある君主は信義を守れないし、守るべきでもない。",
+        "grammar": "può（できる）と debbe（現代語 deve、すべきだ）は、後ろの不定詞 osservare を共有する。torni は tornare の接続法現在、li は君主を指す間接目的語。後半の le cagioni が feciono（現代語 fecero）の主語で、la は la fede を受ける。",
+        "source": "『君主論』第18章 第3段落",
+        "date": "1513年執筆・1532年没後刊",
+        "url": "https://www.ibiblio.org/ml/libri/m/MachiavelliNB_IlPrincipe_p.pdf",
+        "language": "it",
+        "words": [
+          [
+            "Non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "主節の può osservare を否定する。"
+          ],
+          [
+            "può",
+            "potere",
+            "～できる",
+            "法動詞・直説法現在・3人称単数",
+            "後置された主語 uno signore prudente を受け、不定詞 osservare を取る。"
+          ],
+          [
+            "per",
+            "per",
+            "それゆえ",
+            "前置詞・成句の前半",
+            "tanto と合わせて現代語 pertanto「したがって」に相当する。"
+          ],
+          [
+            "tanto",
+            "tanto",
+            "それだけのこと",
+            "指示的な数量語・成句の後半",
+            "per tanto 全体で直前の議論から結論を導く。"
+          ],
+          [
+            "uno",
+            "uno",
+            "ある、一人の",
+            "不定冠詞・男性単数",
+            "signore を限定する。現代の標準的な形は un signore。"
+          ],
+          [
+            "signore",
+            "signore",
+            "君主",
+            "名詞・男性単数",
+            "può と debbe の主語。può の後ろに置かれている。"
+          ],
+          [
+            "prudente",
+            "prudente",
+            "思慮深い",
+            "形容詞・単数",
+            "男性単数の signore を後ろから修飾する。"
+          ],
+          [
+            "né",
+            "né",
+            "また～もない",
+            "否定の等位接続詞",
+            "先行する non può に、次の否定 né debbe を並べる。"
+          ],
+          [
+            "debbe",
+            "dovere",
+            "～すべきである",
+            "法動詞・直説法現在・3人称単数の古形",
+            "現代語 deve。né とともに「すべきでもない」となり、può と同じ不定詞を取る。"
+          ],
+          [
+            "osservare",
+            "osservare",
+            "守る、遵守する",
+            "他動詞・現在不定詞",
+            "può と debbe が共有する不定詞。la fede を目的語に取る。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "名詞 fede を限定する。"
+          ],
+          [
+            "fede",
+            "fede",
+            "信義、約束した言葉",
+            "名詞・女性単数",
+            "osservare の直接目的語。後半で代名詞 la が受け直す。"
+          ],
+          [
+            "quando",
+            "quando",
+            "～する場合には",
+            "従属接続詞",
+            "主節の判断が成り立つ条件を表す節を導く。"
+          ],
+          [
+            "tale",
+            "tale",
+            "そのような",
+            "指示形容詞・単数",
+            "osservanzia を修飾し、直前の「信義を守ること」を指す。"
+          ],
+          [
+            "osservanzia",
+            "osservanza",
+            "遵守",
+            "名詞・女性単数の古形",
+            "torni の主語。現代語の綴りは osservanza。"
+          ],
+          [
+            "li",
+            "gli",
+            "彼にとって",
+            "人称代名詞・間接目的語・3人称男性単数の古形",
+            "君主を指す。tornare contro の不利益を受ける人を示す。"
+          ],
+          [
+            "torni",
+            "tornare",
+            "結果として働く",
+            "動詞・接続法現在・3人称単数",
+            "quando の節で想定される事態を表す。主語は tale osservanzia。"
+          ],
+          [
+            "contro",
+            "contro",
+            "不利に、敵対して",
+            "副詞",
+            "li torni contro 全体で「彼の不利に働く」。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "不利に働くことと、約束の理由が消えていることの二つの条件を結ぶ。"
+          ],
+          [
+            "che",
+            "che",
+            "～である場合",
+            "従属接続詞",
+            "quando が導いた条件を受け継ぎ、二つ目の従属節を導く。"
+          ],
+          [
+            "sono",
+            "essere",
+            "～である",
+            "動詞・直説法現在・3人称複数",
+            "spente と結び、後置された主語 le cagioni の結果状態を表す。"
+          ],
+          [
+            "spente",
+            "spegnere",
+            "消滅した",
+            "過去分詞・女性複数",
+            "女性複数の cagioni に一致し、かつての動機が消えている状態を表す。"
+          ],
+          [
+            "le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "cagioni を限定する。"
+          ],
+          [
+            "cagioni",
+            "cagione",
+            "理由、事情",
+            "名詞・女性複数",
+            "sono spente の後置主語であり、直後の関係代名詞 che の先行詞。"
+          ],
+          [
+            "che",
+            "che",
+            "～したところの",
+            "関係代名詞・主語",
+            "先行詞 le cagioni を受け、feciono の主語になる。"
+          ],
+          [
+            "la",
+            "la",
+            "それを",
+            "人称代名詞・直接目的語・3人称女性単数",
+            "la fede を指す。意味上は promettere の目的語で、使役動詞の前に置かれる。"
+          ],
+          [
+            "feciono",
+            "fare",
+            "～させた",
+            "動詞・直説法遠過去・3人称複数の古形",
+            "現代語 fecero。fare＋不定詞の使役構文を作り、約束するよう促したことを表す。"
+          ],
+          [
+            "promettere",
+            "promettere",
+            "約束する",
+            "他動詞・現在不定詞",
+            "使役動詞 feciono の後に置かれる。約束する人は文脈上その君主。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spinoza",
+    "name": "バールーフ・スピノザ",
+    "native": "Benedictus de Spinoza",
+    "genre": "哲学",
+    "year": 1632,
+    "dates": "1632年11月24日 ― 1677年2月21日",
+    "quotes": [
+      {
+        "original": "Affectus, qui passio est, desinit esse passio, simulatque ejus claram et distinctam formamus ideam.",
+        "ja": "受動である感情は、私たちがそれについて明晰かつ判明な観念を形成するやいなや、受動であることをやめる。",
+        "grammar": "qui は男性単数主格で affectus を受ける。desinit は不定詞 esse を従え「～であることをやめる」。simulatque が時を示す節を導き、formamus は一人称複数。対格 claram et distinctam は末尾の ideam にかかる。passio はここでは「受動」を指す。",
+        "source": "『エチカ』第5部 定理3",
+        "date": "1677年没後刊",
+        "url": "https://www2.spinozaetnous.org/wiki/Ethica_-_Pars_V"
+      },
+      {
+        "original": "Affectus nec coërceri, nec tolli potest, nisi per affectum contrarium, et fortiorem affectu coërcendo.",
+        "ja": "感情を抑えたり取り除いたりできるのは、それと反対の、しかも抑えられるべき感情より強い感情によってのみである。",
+        "grammar": "nec … nec … は二つの受動不定詞を結び、potest が両方にかかる。nisi per ＋ 対格が例外を示す。fortiorem は affectum に一致する比較級。比較の基準を奪格 affectu で表し、coërcendo はこれに一致する動形容詞。",
+        "source": "『エチカ』第4部 定理7",
+        "date": "1677年没後刊",
+        "url": "https://www.spinozaetnous.org/wiki/Ethica_-_Pars_IV"
+      }
+    ]
+  },
+  {
+    "id": "hume",
+    "name": "デイヴィッド・ヒューム",
+    "native": "David Hume",
+    "genre": "哲学",
+    "year": 1711,
+    "dates": "1711年5月7日（新暦）― 1776年8月25日",
+    "quotes": [
+      {
+        "original": "Reason is, and ought only to be the slave of the passions, […]",
+        "ja": "理性は情念の奴隷であり、ただその奴隷であるべきだ。",
+        "grammar": "is と ought only to be の両方に補語 the slave of the passions を補って読む。現在形で事実を述べた後、ought to で理性の役割を述べる。続く箇所ではその役割を、情念に仕え従うことと説明する。",
+        "source": "『人間本性論』第2巻 第3部 第3節 第4段落（抜粋）",
+        "date": "1739年刊",
+        "url": "https://davidhume.org/texts/t/2/3/3",
+        "language": "en",
+        "words": [
+          [
+            "Reason",
+            "reason",
+            "理性",
+            "名詞・不可算",
+            "文全体の主語。冠詞を付けず、能力としての理性一般を指す。"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "連結動詞・直説法現在・3人称単数",
+            "Reason と後出の補語 the slave of the passions を結ぶ。"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "事実を述べる is と、あるべき姿を述べる ought … to be を並べる。"
+          ],
+          [
+            "ought",
+            "ought",
+            "～すべきである",
+            "法助動詞",
+            "to be を伴い、理性にふさわしい役割を示す。"
+          ],
+          [
+            "only",
+            "only",
+            "ただ～だけ",
+            "限定の副詞",
+            "理性が果たすべき役割を the slave に限定する。"
+          ],
+          [
+            "to",
+            "to",
+            "～すること",
+            "不定詞標識",
+            "ought と動詞原形 be をつなぐ。"
+          ],
+          [
+            "be",
+            "be",
+            "～である",
+            "連結動詞・原形",
+            "to 不定詞を構成し、後ろに主語補語を取る。"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "単数名詞 slave を限定する。"
+          ],
+          [
+            "slave",
+            "slave",
+            "奴隷",
+            "可算名詞・単数",
+            "is と ought … to be に共通する補語。Reason の役割を比喩で表す。"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "何に仕える奴隷なのかを示す。"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "passions を一群のものとして指す。"
+          ],
+          [
+            "passions",
+            "passion",
+            "情念",
+            "名詞・複数",
+            "前置詞 of の目的語。理性が仕える相手を示す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smith",
+    "name": "アダム・スミス",
+    "native": "Adam Smith",
+    "genre": "思想",
+    "year": 1723,
+    "dates": "1723年生（月日不詳、旧暦6月5日洗礼）― 1790年7月17日",
+    "quotes": [
+      {
+        "original": "What can be added to the happiness of the man who is in health, who is out of debt, and has a clear conscience?",
+        "ja": "健康で、借金がなく、良心にやましいところもない人の幸福に、何を付け加えられるだろうか。",
+        "grammar": "What が受動態 can be added の主語。to the happiness は付け加える先を示す。the man を説明する who のあと、is in health、is out of debt、has a clear conscience の三つを一息ずつに分けて読める。",
+        "source": "『道徳感情論』第1部 第3篇 第1章 第7段落",
+        "date": "1759年初刊",
+        "url": "https://www.ibiblio.org/ml/libri/s/SmithA_MoralSentiments_p.pdf",
+        "language": "en",
+        "words": [
+          [
+            "What",
+            "what",
+            "何が",
+            "疑問代名詞",
+            "受動態 can be added の主語。加えられるものを尋ねる。"
+          ],
+          [
+            "can",
+            "can",
+            "～できるだろうか",
+            "法助動詞",
+            "be added に可能の意味を添える。"
+          ],
+          [
+            "be",
+            "be",
+            "～される",
+            "受動態の助動詞・原形",
+            "can の後に原形で現れ、過去分詞 added と受動態を作る。"
+          ],
+          [
+            "added",
+            "add",
+            "付け加えられる",
+            "動詞・過去分詞",
+            "be と結び、付け加えるという行為を受動態で表す。"
+          ],
+          [
+            "to",
+            "to",
+            "～に",
+            "前置詞",
+            "何に付け加えるのかを示す。"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "of the man 以下で特定される happiness を限定する。"
+          ],
+          [
+            "happiness",
+            "happiness",
+            "幸福",
+            "名詞・不可算",
+            "前置詞 to の目的語。"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "幸福を享受している人を導く。"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "後続の関係節で説明される man を限定する。"
+          ],
+          [
+            "man",
+            "man",
+            "人",
+            "可算名詞・単数",
+            "前置詞 of の目的語。後続の who の先行詞。"
+          ],
+          [
+            "who",
+            "who",
+            "～する人",
+            "関係代名詞・主格",
+            "the man を受け、最初の関係節の主語になる。"
+          ],
+          [
+            "is",
+            "be",
+            "～の状態にある",
+            "連結動詞・直説法現在・3人称単数",
+            "主語 who の状態を in health で述べる。"
+          ],
+          [
+            "in",
+            "in",
+            "～の状態で",
+            "前置詞",
+            "health を伴って「健康で」という状態を表す。"
+          ],
+          [
+            "health",
+            "health",
+            "健康",
+            "名詞・不可算",
+            "前置詞 in の目的語。"
+          ],
+          [
+            "who",
+            "who",
+            "～する人",
+            "関係代名詞・主格",
+            "再び the man を受け、is out of debt の主語になる。"
+          ],
+          [
+            "is",
+            "be",
+            "～の状態にある",
+            "連結動詞・直説法現在・3人称単数",
+            "主語 who の状態を out of debt で述べる。"
+          ],
+          [
+            "out",
+            "out",
+            "外に",
+            "複合前置詞 out of の一部",
+            "of と結び、借金という状態から離れていることを表す。"
+          ],
+          [
+            "of",
+            "of",
+            "～から",
+            "複合前置詞 out of の一部",
+            "out とともに debt を導く。"
+          ],
+          [
+            "debt",
+            "debt",
+            "負債・借金",
+            "名詞・不可算用法",
+            "out of の目的語。out of debt で「借金のない」。"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "同じ人について、最後の述語 has … を付け加える。"
+          ],
+          [
+            "has",
+            "have",
+            "～を持つ",
+            "他動詞・直説法現在・3人称単数",
+            "関係代名詞 who を主語とし、a clear conscience を目的語に取る。"
+          ],
+          [
+            "a",
+            "a",
+            "一つの",
+            "不定冠詞",
+            "単数の名詞句 a clear conscience を導く。"
+          ],
+          [
+            "clear",
+            "clear",
+            "やましさのない",
+            "形容詞・原級",
+            "conscience を修飾する。"
+          ],
+          [
+            "conscience",
+            "conscience",
+            "良心",
+            "名詞・単数",
+            "has の目的語。a clear conscience で「やましさのない良心」。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hegel",
+    "name": "ゲオルク・ヴィルヘルム・フリードリヒ・ヘーゲル",
+    "native": "Georg Wilhelm Friedrich Hegel",
+    "genre": "哲学",
+    "year": 1770,
+    "dates": "1770年8月27日 ― 1831年11月14日",
+    "quotes": [
+      {
+        "original": "Was die Erfahrung aber und die Geschichte lehren, ist dieses, daß Völker und Regierungen niemals etwas aus der Geschichte gelernt und nach Lehren, die aus derselben zu ziehen gewesen wären, gehandelt haben.",
+        "ja": "しかし経験と歴史が教えるのは、諸民族と政府が歴史から何かを学び、そこから引き出せたはずの教訓に従って行動したことは一度もない、ということである。",
+        "grammar": "Was … lehren 全体が ist の主語。dieses の中身を daß 節が説明する。gelernt と gehandelt は完了の助動詞 haben を共有する。aus derselben は「その歴史から」。zu ziehen gewesen wären は過去の接続法Ⅱ式で、実現しなかった可能性を示す。",
+        "source": "『歴史哲学講義』序論「反省的な歴史」",
+        "date": "1837年没後初刊（講義録）",
+        "url": "https://hegel-system.de/de/werke/12/12-01.htm",
+        "language": "de",
+        "words": [
+          [
+            "Was",
+            "was",
+            "～すること",
+            "自由関係代名詞・中性単数対格",
+            "lehren の目的語。Was 節全体は主節の主語"
+          ],
+          [
+            "die",
+            "der",
+            "その",
+            "定冠詞・女性単数主格",
+            "Erfahrung を限定"
+          ],
+          [
+            "Erfahrung",
+            "Erfahrung",
+            "経験",
+            "名詞・女性単数主格",
+            "Geschichte と並び lehren の主語"
+          ],
+          [
+            "aber",
+            "aber",
+            "しかし",
+            "等位接続詞・後置",
+            "前の文脈を受けて対比を示す"
+          ],
+          [
+            "und",
+            "und",
+            "そして",
+            "等位接続詞",
+            "Erfahrung と Geschichte を結ぶ"
+          ],
+          [
+            "die",
+            "der",
+            "その",
+            "定冠詞・女性単数主格",
+            "Geschichte を限定"
+          ],
+          [
+            "Geschichte",
+            "Geschichte",
+            "歴史",
+            "名詞・女性単数主格",
+            "Erfahrung と並び lehren の主語"
+          ],
+          [
+            "lehren",
+            "lehren",
+            "教える",
+            "動詞・直説法現在3人称複数",
+            "Was 節の述語。二つの主語に一致"
+          ],
+          [
+            "ist",
+            "sein",
+            "～である",
+            "繫辞・直説法現在3人称単数",
+            "Was 節と dieses を結ぶ"
+          ],
+          [
+            "dieses",
+            "dieser",
+            "このこと",
+            "指示代名詞・中性単数主格",
+            "述語主格。続く daß 節を指す"
+          ],
+          [
+            "daß",
+            "dass",
+            "～ということ",
+            "従属接続詞・旧綴り",
+            "dieses の内容を述べる節を導く"
+          ],
+          [
+            "Völker",
+            "Volk",
+            "諸民族",
+            "名詞・中性複数主格",
+            "Regierungen と並ぶ従属節の主語"
+          ],
+          [
+            "und",
+            "und",
+            "および",
+            "等位接続詞",
+            "Völker と Regierungen を結ぶ"
+          ],
+          [
+            "Regierungen",
+            "Regierung",
+            "諸政府",
+            "名詞・女性複数主格",
+            "Völker と並ぶ従属節の主語"
+          ],
+          [
+            "niemals",
+            "niemals",
+            "一度も～ない",
+            "副詞",
+            "後続する述語を時間的に否定"
+          ],
+          [
+            "etwas",
+            "etwas",
+            "何かを",
+            "不定代名詞・対格（不変化）",
+            "gelernt の目的語"
+          ],
+          [
+            "aus",
+            "aus",
+            "～から",
+            "前置詞・与格支配",
+            "歴史を学びの源として示す"
+          ],
+          [
+            "der",
+            "der",
+            "その",
+            "定冠詞・女性単数与格",
+            "aus に従う Geschichte を限定"
+          ],
+          [
+            "Geschichte",
+            "Geschichte",
+            "歴史",
+            "名詞・女性単数与格",
+            "aus の目的語"
+          ],
+          [
+            "gelernt",
+            "lernen",
+            "学んだ",
+            "弱変化動詞・過去分詞",
+            "末尾の haben と現在完了を作る"
+          ],
+          [
+            "und",
+            "und",
+            "また",
+            "等位接続詞",
+            "gelernt と gehandelt を結ぶ"
+          ],
+          [
+            "nach",
+            "nach",
+            "～に従って",
+            "前置詞・与格支配",
+            "行動の指針を示す"
+          ],
+          [
+            "Lehren",
+            "Lehre",
+            "教訓",
+            "名詞・女性複数与格",
+            "nach の目的語、関係代名詞 die の先行詞"
+          ],
+          [
+            "die",
+            "der",
+            "それらは",
+            "関係代名詞・複数主格",
+            "Lehren を受け、関係節の主語"
+          ],
+          [
+            "aus",
+            "aus",
+            "～から",
+            "前置詞・与格支配",
+            "教訓を引き出す源を示す"
+          ],
+          [
+            "derselben",
+            "derselbe",
+            "その同じもの",
+            "指示代名詞・女性単数与格",
+            "Geschichte を受ける aus の目的語"
+          ],
+          [
+            "zu",
+            "zu",
+            "～すべき／しうる",
+            "不定詞標識",
+            "sein ＋ zu ＋不定詞で受動的な可能・必要を表す"
+          ],
+          [
+            "ziehen",
+            "ziehen",
+            "引き出す",
+            "動詞・不定詞",
+            "aus der Geschichte Lehren ziehen は「歴史から教訓を引き出す」"
+          ],
+          [
+            "gewesen",
+            "sein",
+            "～であった",
+            "動詞・過去分詞",
+            "wären とともに「sein ＋ zu 不定詞」を過去の仮定として表す"
+          ],
+          [
+            "wären",
+            "sein",
+            "～であっただろう",
+            "助動詞・接続法Ⅱ式3人称複数",
+            "gewesen とともに、引き出しえた教訓を述べる"
+          ],
+          [
+            "gehandelt",
+            "handeln",
+            "行動した",
+            "弱変化動詞・過去分詞",
+            "nach Lehren と結び、haben と現在完了を作る"
+          ],
+          [
+            "haben",
+            "haben",
+            "～した",
+            "完了助動詞・直説法現在3人称複数",
+            "gelernt と gehandelt に共通する定動詞"
+          ]
+        ]
+      },
+      {
+        "original": "Jede Zeit hat so eigentümliche Umstände, ist ein so individueller Zustand, daß in ihm aus ihm selbst entschieden werden muß und allein entschieden werden kann.",
+        "ja": "どの時代にもそれほど固有の事情があり、その時代はそれほど個別的な状況をなしている。だからその状況の中で、それ自体を拠り所として決断を下さねばならず、またそうしてこそ決断を下しうる。",
+        "grammar": "Jede Zeit は hat と ist の共通主語。二度現れる so が結果を示す daß 節を導く。ihm は男性名詞 Zustand の与格で、in ihm は場、aus ihm selbst は判断の拠り所を示す。entschieden werden は非人称受動で、muß と kann が義務と可能を言い分ける。",
+        "source": "『歴史哲学講義』序論「反省的な歴史」",
+        "date": "1837年没後初刊（講義録）",
+        "url": "https://hegel-system.de/de/werke/12/12-01.htm",
+        "language": "de",
+        "words": [
+          [
+            "Jede",
+            "jeder",
+            "どの～も",
+            "不定冠詞類・女性単数主格",
+            "Zeit を一つずつ取り上げる"
+          ],
+          [
+            "Zeit",
+            "Zeit",
+            "時代",
+            "名詞・女性単数主格",
+            "hat と ist に共通する主語"
+          ],
+          [
+            "hat",
+            "haben",
+            "持つ",
+            "動詞・直説法現在3人称単数",
+            "主語 Zeit と目的語 Umstände を結ぶ"
+          ],
+          [
+            "so",
+            "so",
+            "それほどに",
+            "程度副詞",
+            "eigentümliche を強め、後の daß 節と呼応"
+          ],
+          [
+            "eigentümliche",
+            "eigentümlich",
+            "固有の",
+            "形容詞・強変化・複数対格",
+            "無冠詞の Umstände を修飾"
+          ],
+          [
+            "Umstände",
+            "Umstand",
+            "諸事情",
+            "名詞・男性複数対格",
+            "hat の目的語"
+          ],
+          [
+            "ist",
+            "sein",
+            "～である",
+            "繫辞・直説法現在3人称単数",
+            "共通の主語 Zeit に二つ目の述語を加える"
+          ],
+          [
+            "ein",
+            "ein",
+            "一つの",
+            "不定冠詞・男性単数主格",
+            "述語名詞 Zustand を限定"
+          ],
+          [
+            "so",
+            "so",
+            "それほどに",
+            "程度副詞",
+            "individueller を強め、daß 節と呼応"
+          ],
+          [
+            "individueller",
+            "individuell",
+            "個別的な",
+            "形容詞・原級・混合変化・男性単数主格",
+            "Zustand を修飾。-er は格語尾"
+          ],
+          [
+            "Zustand",
+            "Zustand",
+            "状態",
+            "名詞・男性単数主格",
+            "ist の述語主格"
+          ],
+          [
+            "daß",
+            "dass",
+            "～するほどに",
+            "従属接続詞・旧綴り",
+            "so を受け、結果を示す節を導く"
+          ],
+          [
+            "in",
+            "in",
+            "～の中で",
+            "前置詞・ここでは与格支配",
+            "決定がなされる状況を示す"
+          ],
+          [
+            "ihm",
+            "er",
+            "その中での「それ」",
+            "人称代名詞・男性単数与格",
+            "Zustand を受ける in の目的語"
+          ],
+          [
+            "aus",
+            "aus",
+            "～に基づいて",
+            "前置詞・与格支配",
+            "決定の根拠・出発点を示す"
+          ],
+          [
+            "ihm",
+            "er",
+            "それ",
+            "人称代名詞・男性単数与格",
+            "Zustand を受ける aus の目的語"
+          ],
+          [
+            "selbst",
+            "selbst",
+            "それ自体",
+            "強意の不変化詞",
+            "直前の ihm を強調"
+          ],
+          [
+            "entschieden",
+            "entscheiden",
+            "決定される",
+            "強変化動詞・過去分詞",
+            "werden とともに非人称の過程受動を作る"
+          ],
+          [
+            "werden",
+            "werden",
+            "～される",
+            "受動の助動詞・不定詞",
+            "entschieden と受動不定詞を作り muß に従う"
+          ],
+          [
+            "muß",
+            "müssen",
+            "～しなければならない",
+            "話法の助動詞・直説法現在3人称単数・旧綴り",
+            "決定の必要を示す非人称構文の定動詞"
+          ],
+          [
+            "und",
+            "und",
+            "そして",
+            "等位接続詞",
+            "必要を述べる部分と可能を述べる部分を接続"
+          ],
+          [
+            "allein",
+            "allein",
+            "ただ～だけ",
+            "限定副詞",
+            "その状況自体に基づく場合に限ると示す"
+          ],
+          [
+            "entschieden",
+            "entscheiden",
+            "決定される",
+            "強変化動詞・過去分詞",
+            "二度目の受動不定詞の本動詞"
+          ],
+          [
+            "werden",
+            "werden",
+            "～される",
+            "受動の助動詞・不定詞",
+            "entschieden と受動不定詞を作り kann に従う"
+          ],
+          [
+            "kann",
+            "können",
+            "～できる",
+            "話法の助動詞・直説法現在3人称単数",
+            "その状況での決定の可能性を示す"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marx",
+    "name": "カール・マルクス",
+    "native": "Karl Marx",
+    "genre": "思想",
+    "year": 1818,
+    "dates": "1818年5月5日 ― 1883年3月14日",
+    "quotes": [
+      {
+        "original": "Die Philosophen haben die Welt nur verschieden interpretirt; es kommt aber darauf an, sie zu verändern.",
+        "ja": "哲学者たちは世界をさまざまに解釈してきたにすぎない。だが肝心なのは、世界を変えることである。",
+        "grammar": "haben … interpretirt は現在完了。interpretirt は当時の綴り。後半の es kommt darauf an は「肝心なのは～だ」。darauf が後続の不定詞句を先取りし、その中の sie は女性単数対格で die Welt を受ける。",
+        "source": "「フォイエルバッハに関するテーゼ」第11テーゼ（エンゲルス編集版）",
+        "date": "1845年草稿・1888年編集版初刊",
+        "url": "https://mega.bbaw.de/fileadmin/Webdateien/Dateien/Feuerb_1888_I_30.pdf",
+        "language": "de",
+        "words": [
+          [
+            "Die",
+            "der",
+            "その",
+            "定冠詞・複数主格",
+            "Philosophen を限定"
+          ],
+          [
+            "Philosophen",
+            "Philosoph",
+            "哲学者たち",
+            "名詞・男性複数主格",
+            "haben の主語"
+          ],
+          [
+            "haben",
+            "haben",
+            "～してきた",
+            "完了助動詞・直説法現在3人称複数",
+            "interpretirt とともに現在完了を作る"
+          ],
+          [
+            "die",
+            "der",
+            "その",
+            "定冠詞・女性単数対格",
+            "Welt を限定"
+          ],
+          [
+            "Welt",
+            "Welt",
+            "世界を",
+            "名詞・女性単数対格",
+            "interpretirt の目的語"
+          ],
+          [
+            "nur",
+            "nur",
+            "ただ～だけ",
+            "限定副詞",
+            "哲学者のしたことを「解釈」に限る"
+          ],
+          [
+            "verschieden",
+            "verschieden",
+            "さまざまに",
+            "形容詞の副詞的用法・無変化",
+            "解釈の仕方を述べる"
+          ],
+          [
+            "interpretirt",
+            "interpretieren",
+            "解釈した",
+            "過去分詞・旧綴り（現代形 interpretiert）",
+            "haben と現在完了を作る"
+          ],
+          [
+            "es",
+            "es",
+            "形式上の「それ」",
+            "人称代名詞・中性単数主格",
+            "非人称の es kommt auf … an の主語"
+          ],
+          [
+            "kommt",
+            "ankommen",
+            "肝心である",
+            "分離動詞・直説法現在3人称単数",
+            "an とともに es kommt auf … an を作る"
+          ],
+          [
+            "aber",
+            "aber",
+            "しかし",
+            "等位接続詞・後置",
+            "前の「解釈」と後の「変革」を対比"
+          ],
+          [
+            "darauf",
+            "darauf",
+            "そのことに",
+            "代名副詞 da(r)＋auf",
+            "sie zu verändern を先取りする"
+          ],
+          [
+            "an",
+            "ankommen",
+            "肝心である、の一部",
+            "分離前つづり",
+            "定動詞 kommt と再結合すると ankommen"
+          ],
+          [
+            "sie",
+            "sie",
+            "それを",
+            "人称代名詞・女性単数対格",
+            "die Welt を受け、verändern の目的語"
+          ],
+          [
+            "zu",
+            "zu",
+            "～すること",
+            "不定詞標識",
+            "verändern と不定詞句を作る"
+          ],
+          [
+            "verändern",
+            "verändern",
+            "変える",
+            "動詞・不定詞",
+            "darauf の中身に当たる行為を示す"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nietzsche",
+    "name": "フリードリヒ・ニーチェ",
+    "native": "Friedrich Nietzsche",
+    "genre": "哲学",
+    "year": 1844,
+    "dates": "1844年10月15日 ― 1900年8月25日",
+    "quotes": [
+      {
+        "original": "Hat man sein warum? des Lebens, so verträgt man sich fast mit jedem wie?",
+        "ja": "自分の生の「なぜ？」を持てば、ほとんどどんな「いかに？」とも折り合いがつく。",
+        "grammar": "冒頭の Hat man … は動詞を先頭に置く条件節で、wenn man … hat と同義。so が帰結を導く。sich mit etwas vertragen は「～と折り合う」。jedem は前置詞 mit が求める与格。原文では疑問詞 warum? と wie? に疑問符を残し、名詞の位置に置く。",
+        "source": "『偶像の黄昏』「箴言と矢」第12節 第1文",
+        "date": "1888年執筆・1889年刊",
+        "url": "https://www.gutenberg.org/cache/epub/7203/pg7203-images.html",
+        "language": "de",
+        "words": [
+          [
+            "Hat",
+            "haben",
+            "持っている",
+            "動詞・直説法現在3人称単数",
+            "動詞を先頭に置いて wenn のない条件節を作る"
+          ],
+          [
+            "man",
+            "man",
+            "人が",
+            "不定代名詞・単数主格",
+            "Hat の主語"
+          ],
+          [
+            "sein",
+            "sein",
+            "自分の",
+            "所有冠詞・中性単数対格",
+            "man を所有者とし、名詞扱いの warum を限定"
+          ],
+          [
+            "warum",
+            "warum",
+            "なぜ、理由",
+            "疑問副詞の名詞的用法・中性単数対格",
+            "Hat の目的語。疑問詞をそのまま引用する形"
+          ],
+          [
+            "des",
+            "der",
+            "～の",
+            "定冠詞・中性単数属格",
+            "Lebens を限定"
+          ],
+          [
+            "Lebens",
+            "Leben",
+            "生の",
+            "名詞・中性単数属格",
+            "warum を修飾し「生きる理由」を表す"
+          ],
+          [
+            "so",
+            "so",
+            "そうであれば",
+            "副詞",
+            "先行する条件を受けて帰結を導く"
+          ],
+          [
+            "verträgt",
+            "vertragen",
+            "折り合う",
+            "強変化動詞・直説法現在3人称単数",
+            "sich mit … vertragen という再帰表現の動詞"
+          ],
+          [
+            "man",
+            "man",
+            "人は",
+            "不定代名詞・単数主格",
+            "verträgt の主語"
+          ],
+          [
+            "sich",
+            "sich",
+            "自分自身を",
+            "再帰代名詞・3人称単数対格",
+            "主語 man を受けて sich vertragen を作る"
+          ],
+          [
+            "fast",
+            "fast",
+            "ほとんど",
+            "副詞",
+            "jedem の範囲を限定する"
+          ],
+          [
+            "mit",
+            "mit",
+            "～と",
+            "前置詞・与格支配",
+            "折り合う対象を示す"
+          ],
+          [
+            "jedem",
+            "jeder",
+            "どんな～とも",
+            "不定冠詞類・中性単数与格",
+            "wie を限定、格は mit が決める"
+          ],
+          [
+            "wie",
+            "wie",
+            "どのように、あり方",
+            "疑問副詞の名詞的用法・中性単数与格",
+            "mit の目的語。前半の warum と対になる"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wittgenstein",
+    "name": "ルートヴィヒ・ウィトゲンシュタイン",
+    "native": "Ludwig Wittgenstein",
+    "genre": "哲学",
+    "year": 1889,
+    "dates": "1889年4月26日 ― 1951年4月29日",
+    "quotes": [
+      {
+        "original": "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+        "ja": "私の言語の限界は、私の世界の限界を意味する。",
+        "grammar": "前半の die Grenzen は複数主格、後半は複数対格。形は同じでも動詞 bedeuten の前後で役割が変わる。meiner Sprache と meiner Welt はともに女性単数属格で、直前の Grenzen を修飾する。",
+        "source": "『論理哲学論考』命題5.6",
+        "date": "1921年ドイツ語初出・1922年独英対訳版刊",
+        "url": "https://www.wittgensteinproject.org/w/index.php?title=Logisch-philosophische_Abhandlung",
+        "language": "de",
+        "words": [
+          [
+            "Die",
+            "der",
+            "その",
+            "定冠詞・複数主格",
+            "主語となる Grenzen を限定"
+          ],
+          [
+            "Grenzen",
+            "Grenze",
+            "限界",
+            "名詞・女性複数主格",
+            "bedeuten の主語"
+          ],
+          [
+            "meiner",
+            "mein",
+            "私の",
+            "所有冠詞・女性単数属格",
+            "Sprache を限定"
+          ],
+          [
+            "Sprache",
+            "Sprache",
+            "言語の",
+            "名詞・女性単数属格",
+            "前半の Grenzen を修飾"
+          ],
+          [
+            "bedeuten",
+            "bedeuten",
+            "意味する",
+            "動詞・直説法現在3人称複数",
+            "前半の Grenzen を主語に取り、後半を目的語に取る"
+          ],
+          [
+            "die",
+            "der",
+            "その",
+            "定冠詞・複数対格",
+            "目的語となる Grenzen を限定"
+          ],
+          [
+            "Grenzen",
+            "Grenze",
+            "限界を",
+            "名詞・女性複数対格",
+            "bedeuten の目的語"
+          ],
+          [
+            "meiner",
+            "mein",
+            "私の",
+            "所有冠詞・女性単数属格",
+            "Welt を限定"
+          ],
+          [
+            "Welt",
+            "Welt",
+            "世界の",
+            "名詞・女性単数属格",
+            "後半の Grenzen を修飾"
+          ]
+        ]
+      },
+      {
+        "original": "Die Welt ist alles, was der Fall ist.",
+        "ja": "世界とは、成立していることのすべてである。",
+        "grammar": "alles は ist の補語。「すべて」を先行詞とする関係代名詞 was が後ろからその内容を限定する。der Fall sein はひとかたまりで「事実である、成立している」。二つの ist は主節と関係節に一つずつ置かれている。",
+        "source": "『論理哲学論考』命題1",
+        "date": "1921年ドイツ語初出・1922年独英対訳版刊",
+        "url": "https://www.wittgensteinproject.org/w/index.php?title=Logisch-philosophische_Abhandlung",
+        "language": "de",
+        "words": [
+          [
+            "Die",
+            "der",
+            "その",
+            "定冠詞・女性単数主格",
+            "Welt を限定"
+          ],
+          [
+            "Welt",
+            "Welt",
+            "世界",
+            "名詞・女性単数主格",
+            "主節の ist の主語"
+          ],
+          [
+            "ist",
+            "sein",
+            "～である",
+            "繫辞・直説法現在3人称単数",
+            "主語 Welt と述語 alles を結ぶ"
+          ],
+          [
+            "alles",
+            "alles",
+            "すべて",
+            "不定代名詞・中性単数主格",
+            "述語主格。関係代名詞 was の先行詞"
+          ],
+          [
+            "was",
+            "was",
+            "～であるところのもの",
+            "関係代名詞・中性単数主格",
+            "alles を受け、関係節の主語"
+          ],
+          [
+            "der",
+            "der",
+            "その",
+            "定冠詞・男性単数主格",
+            "述語名詞 Fall を限定"
+          ],
+          [
+            "Fall",
+            "Fall",
+            "事実、当てはまる事柄",
+            "名詞・男性単数主格",
+            "der Fall sein 全体で「事実である」"
+          ],
+          [
+            "ist",
+            "sein",
+            "～である",
+            "繫辞・直説法現在3人称単数",
+            "関係節の末尾で was と der Fall を結ぶ"
+          ]
+        ]
+      },
+      {
+        "original": "Die Welt und das Leben sind Eins.",
+        "ja": "世界と生とは一つである。",
+        "grammar": "die Welt と das Leben の二つの主語を und で結ぶため、動詞 sein は複数形 sind になる。Eins は両者が一つであることを述べる述語。二つの名詞の冠詞をそれぞれ残して唱える。",
+        "source": "『論理哲学論考』命題5.621",
+        "date": "1921年ドイツ語初出・1922年独英対訳版刊",
+        "url": "https://www.wittgensteinproject.org/w/index.php?title=Logisch-philosophische_Abhandlung",
+        "language": "de",
+        "words": [
+          [
+            "Die",
+            "der",
+            "その",
+            "定冠詞・女性単数主格",
+            "Welt を限定"
+          ],
+          [
+            "Welt",
+            "Welt",
+            "世界",
+            "名詞・女性単数主格",
+            "Leben と並ぶ主語"
+          ],
+          [
+            "und",
+            "und",
+            "と",
+            "等位接続詞",
+            "Welt と Leben を結ぶ"
+          ],
+          [
+            "das",
+            "der",
+            "その",
+            "定冠詞・中性単数主格",
+            "Leben を限定"
+          ],
+          [
+            "Leben",
+            "Leben",
+            "生",
+            "名詞・中性単数主格",
+            "Welt と並ぶ主語"
+          ],
+          [
+            "sind",
+            "sein",
+            "～である",
+            "繫辞・直説法現在3人称複数",
+            "二つの主語を一つの述語 Eins に結ぶ"
+          ],
+          [
+            "Eins",
+            "eins",
+            "一つ",
+            "数詞・述語的用法、原文では大文字",
+            "世界と生の一体性を表す述語"
+          ]
+        ]
+      },
+      {
+        "original": "Ich bin meine Welt.",
+        "ja": "私は私の世界である。",
+        "grammar": "Ich が主語で、bin は sein の一人称単数現在。meine Welt は述語主格で、所有冠詞 meine は女性単数の Welt に一致する。この後に「（小宇宙。）」という括弧書きが続く。",
+        "source": "『論理哲学論考』命題5.63 第1文",
+        "date": "1921年ドイツ語初出・1922年独英対訳版刊",
+        "url": "https://www.wittgensteinproject.org/w/index.php?title=Logisch-philosophische_Abhandlung",
+        "language": "de",
+        "words": [
+          [
+            "Ich",
+            "ich",
+            "私は",
+            "人称代名詞・1人称単数主格",
+            "bin の主語"
+          ],
+          [
+            "bin",
+            "sein",
+            "～である",
+            "繫辞・直説法現在1人称単数",
+            "Ich と meine Welt を結ぶ"
+          ],
+          [
+            "meine",
+            "mein",
+            "私の",
+            "所有冠詞・女性単数主格",
+            "述語名詞 Welt を限定"
+          ],
+          [
+            "Welt",
+            "Welt",
+            "世界",
+            "名詞・女性単数主格",
+            "主語 Ich について述べる述語主格"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hoffer",
+    "name": "エリック・ホッファー",
+    "native": "Eric Hoffer",
+    "genre": "思想",
+    "year": 1898,
+    "dates": "1898年7月25日（1902年生説もある）― 1983年5月21日",
+    "quotes": [
+      {
+        "original": "Passionate hatred can give meaning and purpose to an empty life.",
+        "ja": "激しい憎しみは、空虚な人生に意味と目的を与えうる。",
+        "grammar": "主語は抽象名詞 hatred。形容詞 passionate は憎しみの激しさを表す。can give の目的語は並列された meaning and purpose。to an empty life はそれらを受け取る対象で、can はそういうことが起こりうるという可能性を表す。",
+        "source": "『大衆運動』第3部 第75節",
+        "date": "1951年刊",
+        "url": "https://www.thetedkarchive.com/library/eric-hoffer-the-true-believer",
+        "language": "en",
+        "words": [
+          [
+            "Passionate",
+            "passionate",
+            "激しい",
+            "形容詞・原級",
+            "名詞 hatred の激しさを表す。"
+          ],
+          [
+            "hatred",
+            "hatred",
+            "憎しみ",
+            "名詞・不可算",
+            "文の主語。passionate に修飾される。"
+          ],
+          [
+            "can",
+            "can",
+            "～しうる",
+            "法助動詞",
+            "give に可能性の意味を添える。"
+          ],
+          [
+            "give",
+            "give",
+            "与える",
+            "他動詞・原形",
+            "can の後に原形で現れ、与えるものを目的語に取る。"
+          ],
+          [
+            "meaning",
+            "meaning",
+            "意味",
+            "名詞・不可算用法",
+            "give の目的語の一つ。"
+          ],
+          [
+            "and",
+            "and",
+            "～と",
+            "等位接続詞",
+            "meaning と purpose を並べる。"
+          ],
+          [
+            "purpose",
+            "purpose",
+            "目的",
+            "名詞・不可算用法",
+            "meaning と並ぶ give の目的語。"
+          ],
+          [
+            "to",
+            "to",
+            "～に",
+            "前置詞",
+            "意味と目的を与える先を示す。"
+          ],
+          [
+            "an",
+            "a",
+            "一つの",
+            "不定冠詞・母音の音の前の形",
+            "empty で始まる単数名詞句を導く。"
+          ],
+          [
+            "empty",
+            "empty",
+            "空虚な",
+            "形容詞・原級",
+            "名詞 life を修飾する。"
+          ],
+          [
+            "life",
+            "life",
+            "人生",
+            "可算名詞・単数",
+            "前置詞 to の目的語。ある人が送る一つの人生を指す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pushkin",
+    "name": "アレクサンドル・プーシキン",
+    "native": "Александр Сергеевич Пушкин",
+    "year": 1799,
+    "dates": "1799年6月6日 – 1837年2月10日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "Я к вам пишу — чего же боле?\nЧто я могу еще сказать?",
+        "ja": "あなたに手紙を書いています。これ以上、何があるでしょう。私にあと何が言えるでしょう。",
+        "grammar": "пишу́ は писа́ть の一人称単数現在。к вам の к は与格を取り、書く相手を示す。чего́ は что の生格、бо́ле は бо́лее の詩語。могу́ の後に完了体不定形 сказа́ть が続く。",
+        "source": "『エヴゲーニイ・オネーギン』第3章「タチヤーナの手紙」冒頭",
+        "date": "1827年（手紙の初出）",
+        "url": "https://rvb.ru/pushkin/01text/04onegin/01onegin/0836-03.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "пишу の主語。"
+          ],
+          [
+            "к",
+            "к",
+            "～へ",
+            "前置詞・与格支配",
+            "書き送る相手を導く。"
+          ],
+          [
+            "вам",
+            "вы",
+            "あなた",
+            "人称代名詞・2人称複数与格（敬称）",
+            "к の補語。相手は一人。"
+          ],
+          [
+            "пишу",
+            "писа́ть",
+            "書く",
+            "動詞・不完了体・現在1人称単数",
+            "Я を主語に「手紙を書く」と述べる。"
+          ],
+          [
+            "чего",
+            "что",
+            "何を・何が",
+            "疑問代名詞・生格",
+            "数量を表す боле と結び「それ以上何が」を作る。"
+          ],
+          [
+            "же",
+            "же",
+            "いったい",
+            "助詞・不変化",
+            "чего を受け、問いの切実さを強める。"
+          ],
+          [
+            "боле",
+            "бо́ле",
+            "もっと・これ以上",
+            "副詞・比較級の詩的な形",
+            "чего же боле で、述語を省いた修辞疑問を結ぶ。"
+          ],
+          [
+            "Что",
+            "что",
+            "何を",
+            "疑問代名詞・対格",
+            "сказать の直接目的語。"
+          ],
+          [
+            "я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "могу の主語。"
+          ],
+          [
+            "могу",
+            "мочь",
+            "できる",
+            "動詞・不完了体・現在1人称単数",
+            "сказать を従え、可能性を問う。"
+          ],
+          [
+            "еще",
+            "ещё",
+            "さらに",
+            "副詞・不変化",
+            "сказать に「これ以上」の意味を加える。原文の е は ё に相当。"
+          ],
+          [
+            "сказать",
+            "сказа́ть",
+            "言う",
+            "動詞・完了体不定形",
+            "могу の内容。「言い添える」ことをひとまとまりに捉える。"
+          ]
+        ]
+      },
+      {
+        "original": "Я вас любил: любовь ещё, быть может,\nВ душе моей угасла не совсем;",
+        "ja": "私はあなたを愛していました。ひょっとすると、その愛はまだ、私の心にすっかり燃え尽きてはいないのです。",
+        "grammar": "люби́л は不完了体過去・男性単数。уга́сла は完了体 уга́снуть「消える」の過去・女性単数で、主語 любо́вь と一致する。не совсе́м は「完全には～ない」。",
+        "source": "「私はあなたを愛していました」冒頭",
+        "date": "1829年初出（年鑑『北の花』1830年版）",
+        "url": "https://ac.pushkininstitute.ru/storage/books/yavaslubil_text.pdf",
+        "language": "ru",
+        "words": [
+          [
+            "Я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "любил の主語。"
+          ],
+          [
+            "вас",
+            "вы",
+            "あなたを",
+            "人称代名詞・2人称複数対格（敬称）",
+            "любил の直接目的語。"
+          ],
+          [
+            "любил",
+            "люби́ть",
+            "愛する",
+            "動詞・不完了体・過去男性単数",
+            "男性の話者が、以前の愛情を振り返る。"
+          ],
+          [
+            "любовь",
+            "любо́вь",
+            "愛",
+            "女性名詞・単数主格",
+            "後方の угасла の主語。"
+          ],
+          [
+            "ещё",
+            "ещё",
+            "まだ",
+            "副詞・不変化",
+            "не совсем угасла にかかり、愛情が今も残ることを示す。"
+          ],
+          [
+            "быть",
+            "быть",
+            "ある",
+            "動詞・不完了体不定形",
+            "быть может という挿入句の一部。"
+          ],
+          [
+            "может",
+            "мочь",
+            "ありうる",
+            "動詞・不完了体・現在3人称単数",
+            "быть может 全体で「ひょっとすると」。"
+          ],
+          [
+            "В",
+            "в",
+            "～の中に",
+            "前置詞・ここでは前置格支配",
+            "愛が宿る場所を導く。"
+          ],
+          [
+            "душе",
+            "душа́",
+            "心・魂",
+            "女性名詞・単数前置格",
+            "в の補語。"
+          ],
+          [
+            "моей",
+            "мой",
+            "私の",
+            "所有代名詞・女性単数前置格",
+            "後置され、душе と一致。"
+          ],
+          [
+            "угасла",
+            "уга́снуть",
+            "消える・燃え尽きる",
+            "動詞・完了体・過去女性単数",
+            "любовь と一致する述語。"
+          ],
+          [
+            "не",
+            "не",
+            "～ない",
+            "否定助詞・不変化",
+            "直後の совсем にかかり、全否定を避ける。"
+          ],
+          [
+            "совсем",
+            "совсе́м",
+            "すっかり",
+            "副詞・不変化",
+            "не совсем で「完全には～ない」。"
+          ]
+        ]
+      },
+      {
+        "original": "Мороз и солнце; день чудесный!",
+        "ja": "凍てつく寒さと太陽。なんとすばらしい日だろう！",
+        "grammar": "моро́з と со́лнце は主格で並ぶ。день чуде́сный も繋辞を置かない体言中心の感嘆。形容詞が名詞の後ろに置かれ、行末に響きが残る。",
+        "source": "「冬の朝」第1連",
+        "date": "1829年作、1830年初出",
+        "url": "https://rvb.ru/pt/pushkin/0504d-ru-en.html",
+        "language": "ru",
+        "words": [
+          [
+            "Мороз",
+            "моро́з",
+            "凍てつく寒さ",
+            "男性名詞・単数主格",
+            "солнце と並び、眼前の情景を示す。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞・不変化",
+            "二つの名詞を結ぶ。"
+          ],
+          [
+            "солнце",
+            "со́лнце",
+            "太陽",
+            "中性名詞・単数主格",
+            "Мороз と並列。"
+          ],
+          [
+            "день",
+            "день",
+            "日",
+            "男性名詞・単数主格",
+            "感嘆を表す名詞句の中心。"
+          ],
+          [
+            "чудесный",
+            "чуде́сный",
+            "すばらしい",
+            "形容詞・男性単数主格",
+            "день に後置され、その性・数・格と一致。"
+          ]
+        ]
+      },
+      {
+        "original": "Сижу за решеткой в темнице сырой.",
+        "ja": "私は湿った牢の中、鉄格子の向こうに座っている。",
+        "grammar": "сижу́ は сиде́ть の一人称単数現在。за решёткой は位置を示す за＋造格。в темни́це は場所を示す前置格で、後置された сыро́й は女性単数前置格として一致する。",
+        "source": "「囚人」冒頭",
+        "date": "1822年作、1832年初出",
+        "url": "https://rvb.ru/pushkin/01text/01versus/0217_22/1822/0137.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Сижу",
+            "сиде́ть",
+            "座っている",
+            "動詞・不完了体・現在1人称単数",
+            "省略された я を主語とする述語。"
+          ],
+          [
+            "за",
+            "за",
+            "～の向こうに",
+            "前置詞・ここでは造格支配",
+            "座っている場所を示す。"
+          ],
+          [
+            "решеткой",
+            "решётка",
+            "鉄格子",
+            "女性名詞・単数造格",
+            "за の補語。本文の е は ё に相当。"
+          ],
+          [
+            "в",
+            "в",
+            "～の中に",
+            "前置詞・ここでは前置格支配",
+            "牢という場所を導く。"
+          ],
+          [
+            "темнице",
+            "темни́ца",
+            "牢・地下牢",
+            "女性名詞・単数前置格",
+            "в の補語。"
+          ],
+          [
+            "сырой",
+            "сыро́й",
+            "湿った",
+            "形容詞・女性単数前置格",
+            "後置され、темнице と一致。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tyutchev",
+    "name": "フョードル・チュッチェフ",
+    "native": "Фёдор Иванович Тютчев",
+    "year": 1803,
+    "dates": "1803年12月5日 – 1873年7月27日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "Мысль изреченная есть ложь.",
+        "ja": "ひとたび言葉にされた思いは、偽りである。",
+        "grammar": "мысль は女性名詞・単数主格。изречённая は изре́чь「口に出す」の被動形動詞過去で、мысль と性・数・格が一致する。есть が主語と述語 ложь を明示的に結ぶ。",
+        "source": "「Silentium!（沈黙！）」第2連",
+        "date": "1833年初出（新聞『モルヴァ』）",
+        "url": "https://rvb.ru/19vek/tyutchev/bp/poems/073.html",
+        "language": "ru",
+        "words": [
+          [
+            "Мысль",
+            "мысль",
+            "思い・思想",
+            "女性名詞・単数主格",
+            "есть が結ぶ主語。"
+          ],
+          [
+            "изреченная",
+            "изре́чь",
+            "言葉にする",
+            "完了体動詞の被動形動詞過去・長語尾女性単数主格",
+            "мысль を後ろから修飾する。通常の辞書表記は изречённый。"
+          ],
+          [
+            "есть",
+            "быть",
+            "～である",
+            "動詞・不完了体・現在の繋辞",
+            "мысль と名詞述語 ложь を結ぶ。"
+          ],
+          [
+            "ложь",
+            "ложь",
+            "偽り",
+            "女性名詞・単数主格",
+            "主語が何であるかを示す名詞述語。"
+          ]
+        ]
+      },
+      {
+        "original": "Умом Россию не понять,\nАршином общим не измерить:",
+        "ja": "理性でロシアを理解することはできない。共通の物差しで測ることもできない。",
+        "grammar": "умо́м と арши́ном о́бщим は手段の造格。Росси́ю は女性単数対格。主語を示さない не＋完了体不定形（поня́ть、изме́рить）の反復が不可能を表す。арши́н は長さの単位。",
+        "source": "「理性でロシアは理解できない」冒頭",
+        "date": "1866年作、1868年初出",
+        "url": "https://ru.wikisource.org/wiki/Умом_Россию_не_понять_(Тютчев)/ПСС_2002_(СО)",
+        "language": "ru",
+        "words": [
+          [
+            "Умом",
+            "ум",
+            "理性・知性",
+            "男性名詞・単数造格",
+            "理解の手段を表す。"
+          ],
+          [
+            "Россию",
+            "Росси́я",
+            "ロシア",
+            "女性固有名詞・単数対格",
+            "понять の目的語。次の行でも意味上補われる。"
+          ],
+          [
+            "не",
+            "не",
+            "～できない",
+            "否定助詞・不変化",
+            "понять とともに不可能を表す。"
+          ],
+          [
+            "понять",
+            "поня́ть",
+            "理解する",
+            "動詞・完了体不定形",
+            "не понять で、主語を明示せずに「理解しえない」。"
+          ],
+          [
+            "Аршином",
+            "арши́н",
+            "アルシン尺・物差し",
+            "男性名詞・単数造格",
+            "измерить の手段。"
+          ],
+          [
+            "общим",
+            "о́бщий",
+            "共通の",
+            "形容詞・男性単数造格",
+            "後置され、Аршином と一致。"
+          ],
+          [
+            "не",
+            "не",
+            "～できない",
+            "否定助詞・不変化",
+            "измерить を否定して第1行の形を繰り返す。"
+          ],
+          [
+            "измерить",
+            "изме́рить",
+            "測る",
+            "動詞・完了体不定形",
+            "не измерить で「測りえない」。対象はロシア。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lermontov",
+    "name": "ミハイル・レールモントフ",
+    "native": "Михаил Юрьевич Лермонтов",
+    "year": 1814,
+    "dates": "1814年10月15日 – 1841年7月27日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "А он, мятежный, просит бури,\nКак будто в бурях есть покой!",
+        "ja": "それでも、反逆するその帆は嵐を求める。まるで嵐の中に安らぎがあるかのように！",
+        "grammar": "он は男性名詞 па́рус「帆」を受ける。мяте́жный は挿入された形容詞。про́сит бу́ри の бу́ри は求める対象を表す単数生格、в бу́рях は複数前置格。как бу́дто は「まるで～のように」。",
+        "source": "「帆」最終連",
+        "date": "1832年作、1841年初出",
+        "url": "https://traditio.wiki/Текст:Михаил_Лермонтов:Парус",
+        "language": "ru",
+        "words": [
+          [
+            "А",
+            "а",
+            "それでも・一方",
+            "等位接続詞・不変化",
+            "直前の穏やかな風景と帆の願いを対比する。"
+          ],
+          [
+            "он",
+            "он",
+            "それは",
+            "人称代名詞・3人称男性単数主格",
+            "男性名詞 па́рус「帆」を受ける主語。"
+          ],
+          [
+            "мятежный",
+            "мяте́жный",
+            "反逆する・荒ぶる",
+            "形容詞・男性単数主格",
+            "он と一致し、挿入的に帆を描写する。"
+          ],
+          [
+            "просит",
+            "проси́ть",
+            "求める",
+            "動詞・不完了体・現在3人称単数",
+            "он の動作を述べる。"
+          ],
+          [
+            "бури",
+            "бу́ря",
+            "嵐",
+            "女性名詞・単数生格",
+            "просит の補語。求めているものを示す。"
+          ],
+          [
+            "Как",
+            "как",
+            "～のように",
+            "比較を表す接続表現の一部",
+            "будто と一緒に比較節を導く。"
+          ],
+          [
+            "будто",
+            "бу́дто",
+            "あたかも",
+            "接続表現の一部・不変化",
+            "как будто 全体で「まるで～かのように」。"
+          ],
+          [
+            "в",
+            "в",
+            "～の中に",
+            "前置詞・ここでは前置格支配",
+            "安らぎがあると想定する場所を導く。"
+          ],
+          [
+            "бурях",
+            "бу́ря",
+            "嵐",
+            "女性名詞・複数前置格",
+            "в の補語。"
+          ],
+          [
+            "есть",
+            "быть",
+            "ある・存在する",
+            "動詞・不完了体・現在",
+            "покой の存在を述べる。"
+          ],
+          [
+            "покой",
+            "поко́й",
+            "安らぎ",
+            "男性名詞・単数主格",
+            "есть の後ろに置かれた主語。"
+          ]
+        ]
+      },
+      {
+        "original": "Выхожу один я на дорогу;",
+        "ja": "私はひとり、道に出る。",
+        "grammar": "выхожу́ は不完了体 выходи́ть の一人称単数現在。оди́н は男性の話者 я に一致する。на доро́гу は移動の行き先を示す対格で、立っている場所なら на доро́ге と前置格になる。",
+        "source": "「私はひとり道に出る」冒頭",
+        "date": "1841年作、1843年初出",
+        "url": "https://feb-web.ru/feb/lermont/texts/lerm06/vol02/le2-208-.htm?cmd=p",
+        "language": "ru",
+        "words": [
+          [
+            "Выхожу",
+            "выходи́ть",
+            "出て行く",
+            "動詞・不完了体・現在1人称単数",
+            "後置された я の動作を述べる。"
+          ],
+          [
+            "один",
+            "оди́н",
+            "ひとりで",
+            "数詞の形容詞的用法・男性単数主格",
+            "я と一致し、道に出るときの話者の状態を表す。"
+          ],
+          [
+            "я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "Выхожу の主語。"
+          ],
+          [
+            "на",
+            "на",
+            "～へ",
+            "前置詞・ここでは対格支配",
+            "移動の行き先を導く。"
+          ],
+          [
+            "дорогу",
+            "доро́га",
+            "道",
+            "女性名詞・単数対格",
+            "на の補語。「道へ」と方向を表す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fet",
+    "name": "アファナーシー・フェート",
+    "native": "Афанасий Афанасьевич Фет",
+    "year": 1820,
+    "dates": "1820年12月5日 – 1892年12月3日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "Шёпот, робкое дыханье,\nТрели соловья,",
+        "ja": "ささやき、おずおずとした息づかい、夜鳴き鶯のさえずり。",
+        "grammar": "шёпот・дыха́нье・тре́ли はいずれも主格。動詞のない列挙で耳に届くものを次々と描く。ро́бкое は中性単数、соловья́ は солове́й「夜鳴き鶯」の単数生格で тре́ли にかかる。",
+        "source": "「ささやき、おずおずとした息づかい」第1連（通行本文）",
+        "date": "1850年初出。のちに改稿",
+        "url": "https://ru.wikisource.org/wiki/Шёпот,_робкое_дыханье_(Фет)",
+        "language": "ru",
+        "words": [
+          [
+            "Шёпот",
+            "шёпот",
+            "ささやき",
+            "男性名詞・単数主格",
+            "動詞を置かずに情景を列挙する最初の名詞。"
+          ],
+          [
+            "робкое",
+            "ро́бкий",
+            "おずおずとした",
+            "形容詞・中性単数主格",
+            "дыханье を修飾する。"
+          ],
+          [
+            "дыханье",
+            "дыха́нье",
+            "息づかい",
+            "中性名詞・単数主格。дыха́ние の詩的な形",
+            "Шёпот に続く列挙の一項。"
+          ],
+          [
+            "Трели",
+            "трель",
+            "さえずり・トリル",
+            "女性名詞・複数主格",
+            "動詞のない列挙を続ける。"
+          ],
+          [
+            "соловья",
+            "солове́й",
+            "夜鳴き鶯",
+            "男性名詞・単数生格",
+            "трели にかかり、どの鳥の声かを示す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dostoevsky",
+    "name": "フョードル・ドストエフスキー",
+    "native": "Фёдор Михайлович Достоевский",
+    "year": 1821,
+    "dates": "1821年11月11日 – 1881年2月9日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "Страдание и боль всегда обязательны для широкого сознания и глубокого сердца.",
+        "ja": "広い意識と深い心には、苦悩と痛みがいつもつきまとう。",
+        "grammar": "страда́ние と боль が並列主語なので、述語は形容詞短語尾の複数 обяза́тельны。для は生格を要求し、созна́ния と се́рдца がこれに従う。ラスコーリニコフがポルフィーリイとの議論で述べる。",
+        "source": "『罪と罰』第3部第5章",
+        "date": "1866年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol5/27-19.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Страдание",
+            "страда́ние",
+            "苦悩",
+            "中性名詞・単数主格",
+            "боль と並ぶ主語。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞・不変化",
+            "二つの主語を結ぶ。"
+          ],
+          [
+            "боль",
+            "боль",
+            "痛み",
+            "女性名詞・単数主格",
+            "Страдание とともに述語 обязательны を複数にする。"
+          ],
+          [
+            "всегда",
+            "всегда́",
+            "いつも",
+            "副詞・不変化",
+            "述語 обязательны にかかる。"
+          ],
+          [
+            "обязательны",
+            "обяза́тельный",
+            "避けがたい・必然的な",
+            "形容詞・短語尾複数",
+            "並列主語の性質を述べる述語。"
+          ],
+          [
+            "для",
+            "для",
+            "～にとって",
+            "前置詞・生格支配",
+            "苦悩と痛みが伴う対象を導く。"
+          ],
+          [
+            "широкого",
+            "широ́кий",
+            "広い",
+            "形容詞・中性単数生格",
+            "сознания を修飾する。"
+          ],
+          [
+            "сознания",
+            "созна́ние",
+            "意識",
+            "中性名詞・単数生格",
+            "для の補語。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞・不変化",
+            "сознания と сердца を結ぶ。"
+          ],
+          [
+            "глубокого",
+            "глубо́кий",
+            "深い",
+            "形容詞・中性単数生格",
+            "сердца を修飾する。"
+          ],
+          [
+            "сердца",
+            "се́рдце",
+            "心",
+            "中性名詞・単数生格",
+            "сознания と並んで для に支配される。"
+          ]
+        ]
+      },
+      {
+        "original": "Правда, князь, что вы раз говорили, что мир спасет «красота»?",
+        "ja": "公爵、あなたがいつか、世界を救うのは「美」だとおっしゃったのは本当ですか。",
+        "grammar": "二つの что のうち、一つ目は「本当か」の内容、二つ目は「言った」内容を導く。мир は対格、красота́ が主格。спасёт は完了体 спасти́ の三人称単数未来。イッポリートがムイシュキン公爵に伝聞を問い返す場面。",
+        "source": "『白痴』第3部第5章",
+        "date": "1868–1869年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol6/28-33.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Правда",
+            "пра́вда",
+            "本当",
+            "女性名詞・単数主格の述語的用法",
+            "что 以下が本当かを問う。"
+          ],
+          [
+            "князь",
+            "князь",
+            "公爵",
+            "男性名詞・単数主格の呼格的用法",
+            "ムイシュキン公爵への呼びかけ。"
+          ],
+          [
+            "что",
+            "что",
+            "～ということ",
+            "従属接続詞・不変化",
+            "Правда の内容を表す節を導く。"
+          ],
+          [
+            "вы",
+            "вы",
+            "あなた",
+            "人称代名詞・2人称複数主格（敬称）",
+            "говорили の主語。"
+          ],
+          [
+            "раз",
+            "раз",
+            "いつか・ある時",
+            "副詞・不変化",
+            "говорили の時を示す。"
+          ],
+          [
+            "говорили",
+            "говори́ть",
+            "言う・話す",
+            "動詞・不完了体・過去複数",
+            "敬称 вы と一致し、以前の発言を指す。"
+          ],
+          [
+            "что",
+            "что",
+            "～と",
+            "従属接続詞・不変化",
+            "говорили の発言内容を導く。"
+          ],
+          [
+            "мир",
+            "мир",
+            "世界",
+            "男性名詞・無生・単数対格",
+            "спасет の直接目的語。形は主格と同じ。"
+          ],
+          [
+            "спасет",
+            "спасти́",
+            "救う",
+            "動詞・完了体・単純未来3人称単数",
+            "後置された красота を主語とする。ё を記すと спасёт。"
+          ],
+          [
+            "красота",
+            "красота́",
+            "美",
+            "女性名詞・単数主格",
+            "世界を救う主体。"
+          ]
+        ]
+      },
+      {
+        "original": "Любите всё создание божие, и целое и каждую песчинку.",
+        "ja": "神の創造されたすべてを愛しなさい。その全体をも、一粒一粒の砂をも。",
+        "grammar": "люби́те は不完了体 люби́ть の複数命令形。всё созда́ние は中性単数対格。целое は形容詞の名詞的用法で「全体」、ка́ждую песчи́нку は女性単数対格。ゾシマ長老が呼びかける。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第3章「ゾシマ長老の談話と説教から」",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-41.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Любите",
+            "люби́ть",
+            "愛する",
+            "動詞・不完了体・命令法2人称複数",
+            "聞き手たちに向けて勧める主節の動詞。"
+          ],
+          [
+            "всё",
+            "весь",
+            "すべての",
+            "限定代名詞・中性単数対格",
+            "создание と一致する。"
+          ],
+          [
+            "создание",
+            "созда́ние",
+            "創造されたもの",
+            "中性名詞・単数対格",
+            "Любите の直接目的語。"
+          ],
+          [
+            "божие",
+            "бо́жий",
+            "神の",
+            "所有を表す形容詞・中性単数対格",
+            "создание に後置されて一致する。"
+          ],
+          [
+            "и",
+            "и",
+            "～も",
+            "反復する等位接続詞",
+            "最初の項 целое を導く。"
+          ],
+          [
+            "целое",
+            "це́лый",
+            "全体",
+            "形容詞の名詞的用法・中性単数対格",
+            "Любите の目的語を「全体」として言い直す。"
+          ],
+          [
+            "и",
+            "и",
+            "～も",
+            "反復する等位接続詞",
+            "二つ目の項 каждую песчинку を導く。"
+          ],
+          [
+            "каждую",
+            "ка́ждый",
+            "一つ一つの",
+            "限定代名詞・女性単数対格",
+            "песчинку と一致。"
+          ],
+          [
+            "песчинку",
+            "песчи́нка",
+            "一粒の砂",
+            "女性名詞・単数対格",
+            "Любите の対象を最小の部分にまで広げる。"
+          ]
+        ]
+      },
+      {
+        "original": "Жизнь полюбить больше, чем смысл ее?",
+        "ja": "人生の意味よりも、人生そのものを愛するというのかい。",
+        "grammar": "жизнь は完了体不定形 полюби́ть の目的語で単数対格。бо́льше, чем が比較を導く。её は「その（人生の）」という不変化の所有代名詞。イワンがアリョーシャに問い返す一言。",
+        "source": "『カラマーゾフの兄弟』第2部第5編第3章「兄弟が知り合う」",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-34.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Жизнь",
+            "жизнь",
+            "人生・生命",
+            "女性名詞・単数対格",
+            "полюбить の目的語。強調のため先頭に置く。"
+          ],
+          [
+            "полюбить",
+            "полюби́ть",
+            "愛するようになる",
+            "動詞・完了体不定形",
+            "相手の言い分を繰り返して問う不定形。"
+          ],
+          [
+            "больше",
+            "бо́льше",
+            "よりいっそう",
+            "副詞・比較級",
+            "полюбить の程度を比較する。"
+          ],
+          [
+            "чем",
+            "чем",
+            "～よりも",
+            "比較を導く接続詞・不変化",
+            "比較の相手 смысл ее を導く。"
+          ],
+          [
+            "смысл",
+            "смысл",
+            "意味",
+            "男性名詞・無生・単数対格",
+            "比較節で省略された полюбить の目的語。"
+          ],
+          [
+            "ее",
+            "её",
+            "その・それの",
+            "所有代名詞・不変化",
+            "жизнь を指し、смысл を後ろから修飾する。"
+          ]
+        ]
+      },
+      {
+        "original": "всякий из нас пред всеми во всем виноват, а я более всех",
+        "ja": "私たちは一人ひとりが、すべての人の前で、すべてについて罪を負う。そして私は誰よりも。",
+        "grammar": "вся́кий из нас は「われわれのうち誰もが」。пред＋造格は責任を負う相手、в＋前置格は罪の及ぶ範囲を示す。бо́лее の後の всех は比較対象の生格。話者はゾシマが回想する兄マルケル。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第2章、マルケルの言葉（文中抜粋）",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-40.htm",
+        "language": "ru",
+        "words": [
+          [
+            "всякий",
+            "вся́кий",
+            "だれもが",
+            "限定代名詞の名詞的用法・男性単数主格",
+            "виноват の主語。"
+          ],
+          [
+            "из",
+            "из",
+            "～のうちの",
+            "前置詞・生格支配",
+            "部分を取り出す範囲を導く。"
+          ],
+          [
+            "нас",
+            "мы",
+            "私たち",
+            "人称代名詞・1人称複数生格",
+            "из の補語。"
+          ],
+          [
+            "пред",
+            "пред",
+            "～の前で",
+            "前置詞・造格支配。пе́ред の異形",
+            "だれに対して罪を負うかを示す。"
+          ],
+          [
+            "всеми",
+            "весь",
+            "すべての人",
+            "限定代名詞の名詞的用法・複数造格",
+            "пред の補語。"
+          ],
+          [
+            "во",
+            "во",
+            "～について",
+            "前置詞・ここでは前置格支配。в の異形",
+            "罪の及ぶ事柄を導く。"
+          ],
+          [
+            "всем",
+            "весь",
+            "すべてのこと",
+            "限定代名詞の名詞的用法・中性単数前置格",
+            "во の補語。ё を記すと всём。"
+          ],
+          [
+            "виноват",
+            "винова́тый",
+            "罪がある",
+            "形容詞・短語尾男性単数",
+            "всякий と一致する述語。"
+          ],
+          [
+            "а",
+            "а",
+            "そしてまた",
+            "等位接続詞・不変化",
+            "全員についての述べ方から自分のことに移る。"
+          ],
+          [
+            "я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "後半で省かれた виноват の主語。"
+          ],
+          [
+            "более",
+            "бо́лее",
+            "いっそう・よりも",
+            "副詞・比較級",
+            "罪を負う程度を強める。"
+          ],
+          [
+            "всех",
+            "весь",
+            "皆",
+            "限定代名詞の名詞的用法・複数生格",
+            "более の比較対象。「だれよりも」。"
+          ]
+        ]
+      },
+      {
+        "original": "Человек несчастлив потому, что не знает, что он счастлив; только потому.",
+        "ja": "人間が不幸なのは、自分が幸福であることを知らないからだ。ただそれだけのためなのだ。",
+        "grammar": "キリーロフがスタヴローギンに語る。несчастлив は男性単数短語尾形容詞で、人間の状態を表す述語。потому, что は理由の従属節を導き、続く что は знает の内容節を導く。не は знает を否定する。原文は несчастен ではなく несчастлив。末尾の только потому は原因を一つに限定する反復。",
+        "source": "『悪霊』第2部第1章「夜」第5節／キリーロフの発言",
+        "date": "1871–1872年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol7/29-047.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Человек",
+            "челове́к",
+            "人間",
+            "男性名詞・単数主格",
+            "主節の主語。"
+          ],
+          [
+            "несчастлив",
+            "несча́стливый",
+            "不幸である",
+            "形容詞・短語尾男性単数",
+            "主語の状態を述べる述語。"
+          ],
+          [
+            "потому",
+            "потому́",
+            "そのため・なぜなら",
+            "指示副詞",
+            "что と呼応し理由を導く。"
+          ],
+          [
+            "что",
+            "что",
+            "～だから",
+            "従属接続詞",
+            "理由節を開始。"
+          ],
+          [
+            "не",
+            "не",
+            "～ない",
+            "否定小辞",
+            "знает を否定。"
+          ],
+          [
+            "знает",
+            "знать",
+            "知っている",
+            "動詞・不完了体現在3人称単数",
+            "従属節の述語、主語は省略された человек。"
+          ],
+          [
+            "что",
+            "что",
+            "～ということを",
+            "従属接続詞",
+            "знает の内容節を導く。"
+          ],
+          [
+            "он",
+            "он",
+            "彼・その人",
+            "人称代名詞・男性単数主格",
+            "内容節の主語。"
+          ],
+          [
+            "счастлив",
+            "счастли́вый",
+            "幸福である",
+            "形容詞・短語尾男性単数",
+            "内容節の述語。"
+          ],
+          [
+            "только",
+            "то́лько",
+            "ただ・ただそれだけ",
+            "限定小辞",
+            "理由を限定する。"
+          ],
+          [
+            "потому",
+            "потому́",
+            "そのため",
+            "指示副詞",
+            "先の理由を反復して強調。"
+          ]
+        ]
+      },
+      {
+        "original": "Смирение любовное — страшная сила изо всех сильнейшая, подобной которой и нет ничего.",
+        "ja": "愛に満ちた謙遜は、あらゆる力の中でも最も強い、恐るべき力であり、これに匹敵するものは何もない。",
+        "grammar": "ゾシマ長老の教え。смирение はキリスト教的な謙遜・へりくだり（単なる控えめさではない）。любовное は中性単数主格で смирение を修飾。страшная сила は述語名詞句。изо всех сильнейшая は「すべてのもののうち最も強い」という強調。подобной которой は「それに似たもの」の意味で、которой は女性単数生格（比較の基準を導く）として трактовано。нет は生格 ничего を要求する無人称否定存在構文。引用元の「Смирение — великая сила」は要約であって逐語引用ではない。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第3章「ゾシマ長老の談話と教訓」／ゾシマ長老の言葉",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-41.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Смирение",
+            "смире́ние",
+            "謙遜・へりくだり",
+            "中性名詞・単数主格",
+            "文の主題・主語。"
+          ],
+          [
+            "любовное",
+            "любо́вный",
+            "愛に満ちた",
+            "形容詞・中性単数主格",
+            "смирение を修飾。"
+          ],
+          [
+            "страшная",
+            "стра́шный",
+            "恐るべき",
+            "形容詞・女性単数主格",
+            "сила を修飾。"
+          ],
+          [
+            "сила",
+            "си́ла",
+            "力",
+            "女性名詞・単数主格",
+            "主語を説明する述語名詞。"
+          ],
+          [
+            "изо",
+            "из",
+            "～の中から",
+            "前置詞・生格支配の異形",
+            "всех を支配。"
+          ],
+          [
+            "всех",
+            "весь",
+            "すべての",
+            "総称代名詞・複数生格",
+            "最上級の比較範囲。"
+          ],
+          [
+            "сильнейшая",
+            "си́льный",
+            "最も強い",
+            "形容詞・最上級女性単数主格",
+            "сила に一致する。"
+          ],
+          [
+            "подобной",
+            "подо́бный",
+            "似た・匹敵する",
+            "形容詞・女性単数生格",
+            "否定存在構文に関わる語、暗黙の силы を修飾。"
+          ],
+          [
+            "которой",
+            "кото́рый",
+            "それに",
+            "関係代名詞・女性単数与格",
+            "подобный кому/чему（与格支配）に従い сила を指す。"
+          ],
+          [
+            "и",
+            "и",
+            "さえも",
+            "強調小辞",
+            "否定を強める。"
+          ],
+          [
+            "нет",
+            "нет",
+            "存在しない",
+            "否定存在の述語",
+            "生格 ничего と結ぶ。"
+          ],
+          [
+            "ничего",
+            "ничто́",
+            "何も",
+            "否定代名詞・生格",
+            "нет に支配される。"
+          ]
+        ]
+      },
+      {
+        "original": "жизнь есть рай, и все мы в раю, да не хотим знать того",
+        "ja": "人生は楽園であり、私たちは皆その楽園にいる。ただ、そのことを知ろうとしないのだ。",
+        "grammar": "ゾシマ長老の兄マルケルが母に語る言葉からの正確な抜粋。жизнь есть рай は「人生とは楽園である」、есть は書き言葉的な現在の繋辞。все мы は「私たち全員」、в раю は рай の単数前置格で場所。да はここでは逆接「しかし」。не хотим знать は否定された хоте́ть の現在1人称複数と不定形。「知らない」より「知ろうとしない」が適切。того は тот の中性単数生格で「そのこと」。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第2章「ゾシマ長老の伝記から」第（а）節「若き兄について」／兄マルケル（原文中抜粋）",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-40.htm",
+        "language": "ru",
+        "words": [
+          [
+            "жизнь",
+            "жизнь",
+            "人生・生命",
+            "女性名詞・単数主格",
+            "第一節の主語。"
+          ],
+          [
+            "есть",
+            "быть",
+            "～である",
+            "動詞・不完了体現在3人称単数の繋辞",
+            "жизнь と рай を結ぶ。"
+          ],
+          [
+            "рай",
+            "рай",
+            "楽園",
+            "男性名詞・単数主格",
+            "述語名詞。"
+          ],
+          [
+            "и",
+            "и",
+            "そして",
+            "等位接続詞",
+            "二節をつなぐ。"
+          ],
+          [
+            "все",
+            "весь",
+            "全員",
+            "総称代名詞・複数主格",
+            "мы を強調する。"
+          ],
+          [
+            "мы",
+            "мы",
+            "私たちは",
+            "人称代名詞・1人称複数主格",
+            "省略された存在動詞の主語。"
+          ],
+          [
+            "в",
+            "в",
+            "～の中に",
+            "前置詞・前置格支配",
+            "раю を支配。"
+          ],
+          [
+            "раю",
+            "рай",
+            "楽園に",
+            "男性名詞・単数第二前置格（場所格）",
+            "所在を示す。"
+          ],
+          [
+            "да",
+            "да",
+            "しかし",
+            "逆接接続詞",
+            "前節と反対の事実を示す。"
+          ],
+          [
+            "не",
+            "не",
+            "～ない",
+            "否定小辞",
+            "хотим を否定。"
+          ],
+          [
+            "хотим",
+            "хоте́ть",
+            "望む",
+            "動詞・不完了体現在1人称複数",
+            "мы に対応する述語。"
+          ],
+          [
+            "знать",
+            "знать",
+            "知る",
+            "動詞・不完了体不定形",
+            "хотим の補語。"
+          ],
+          [
+            "того",
+            "тот",
+            "そのこと",
+            "指示代名詞・中性単数生格",
+            "знать の対象、文語的な生格目的語。"
+          ]
+        ]
+      },
+      {
+        "original": "любите человека и во грехе его",
+        "ja": "その人が罪の中にあっても、人を愛しなさい。",
+        "grammar": "ゾシマ長老の「Братья, не бойтесь греха людей, любите человека и во грехе его, ибо...」の中核部分を正確に抜粋。люби́те は不完了体命令法2人称複数、челове́ка は有生対格。и はここでは「～でさえ」の添加・強調。во грехе は前置格を伴う譲歩的表現で「罪の中にあっても」。его は不変化の所有代名詞「その人の」。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第3章「ゾシマ長老の談話と教訓から」第（ж）節「祈り、愛、異界との交わり」／ゾシマ長老（原文中抜粋）",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-41.htm",
+        "language": "ru",
+        "words": [
+          [
+            "любите",
+            "люби́ть",
+            "愛しなさい",
+            "動詞・不完了体命令法2人称複数",
+            "主節の述語。"
+          ],
+          [
+            "человека",
+            "челове́к",
+            "人",
+            "男性名詞・単数対格（有生）",
+            "любите の直接目的語。"
+          ],
+          [
+            "и",
+            "и",
+            "～でさえ",
+            "強調小辞",
+            "罪の中にある場合も含める。"
+          ],
+          [
+            "во",
+            "во",
+            "～の中に",
+            "前置詞・前置格支配",
+            "грехе を支配。"
+          ],
+          [
+            "грехе",
+            "грех",
+            "罪",
+            "男性名詞・単数前置格",
+            "во の補語。"
+          ],
+          [
+            "его",
+            "его́",
+            "その人の",
+            "人称代名詞の所有的用法・不変化",
+            "грехе を後置修飾し человека を指す。"
+          ]
+        ]
+      },
+      {
+        "original": "Ибо для счастия созданы люди",
+        "ja": "なぜなら、人間は幸福のために創造されているのだから。",
+        "grammar": "ゾシマ長老が幸福について語る発言の冒頭部分。「человек должен быть счастлив」という要約ではなく、存在目的としての幸福をいう。ибо は文語的理由接続詞。для счастия は生格をとる目的句。счастия は счастие（古風・文語的語形）の単数生格で現代語 счастье に相当。созданы は создать の短語尾過去受動形動詞・複数、主語 люди と一致。",
+        "source": "『カラマーゾフの兄弟』第1部第2編第4章「信仰の薄い婦人」／ゾシマ長老（原文中抜粋）",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-09.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Ибо",
+            "и́бо",
+            "なぜなら",
+            "文語的接続詞",
+            "理由を示す。"
+          ],
+          [
+            "для",
+            "для",
+            "～のために",
+            "前置詞・生格支配",
+            "счастия に係る。"
+          ],
+          [
+            "счастия",
+            "сча́стие",
+            "幸福",
+            "中性名詞・単数生格（古風な語形）",
+            "для の補語、目的を表す。"
+          ],
+          [
+            "созданы",
+            "созда́ть",
+            "創造された",
+            "短語尾過去受動形動詞・複数",
+            "люди の述語。"
+          ],
+          [
+            "люди",
+            "лю́ди",
+            "人々・人間",
+            "複数名詞・主格（человек の複数形）",
+            "受動述語の主語。"
+          ]
+        ]
+      },
+      {
+        "original": "Юноша, не забывай молитвы.",
+        "ja": "若者よ、祈りを忘れてはならない。",
+        "grammar": "ゾシマ長老の祈りについての教えの冒頭。юноша は呼びかけの主格形。не забывай は不完了体 забыва́ть の否定命令法2人称単数で、習慣として忘れないようにとの継続的勧告。молитвы は女性名詞 моли́тва の単数生格で、否定された動詞の補語（否定生格）。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第3章「ゾシマ長老の談話と教訓から」第（ж）節「祈り、愛、異界との交わり」／ゾシマ長老",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-41.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Юноша",
+            "ю́ноша",
+            "若者よ",
+            "男性名詞・単数主格・呼びかけ用法",
+            "呼びかけ。"
+          ],
+          [
+            "не",
+            "не",
+            "～するな",
+            "否定小辞",
+            "命令形 забывай を否定。"
+          ],
+          [
+            "забывай",
+            "забыва́ть",
+            "忘れる",
+            "動詞・不完了体命令法2人称単数",
+            "継続的な禁止・勧告。"
+          ],
+          [
+            "молитвы",
+            "моли́тва",
+            "祈り",
+            "女性名詞・単数生格",
+            "否定動詞に伴う補語。"
+          ]
+        ]
+      },
+      {
+        "original": "Без бога-то и без будущей жизни? Ведь это, стало быть, теперь всё позволено, всё можно делать?",
+        "ja": "神もなく、来世の生命もないというのか？ それなら、つまり今では何もかも許され、何をしてもよいということになるのか？",
+        "grammar": "ドミートリーがアリョーシャに、ラキーチンとの会話を伝える場面。流布する「Без Бога всё позволено.」は作品の逐語引用ではない。без は生格を支配し、бога・жизни がその補語。-то は強調の接語。стало быть は「つまり」という挿入句。позволено は無人称述語、можно＋不完了体不定形 делать は行為の可能・許容を表す。疑問文であり、断定の名句ではない。",
+        "source": "『カラマーゾフの兄弟』第4部第11編第4章「賛歌と秘密」／ドミートリーの発言",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol10/01br_karamazov/35_2-10.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Без",
+            "без",
+            "～なしで",
+            "前置詞・生格支配",
+            "бога と жизни に係る。"
+          ],
+          [
+            "бога-то",
+            "бог",
+            "神（を欠いて）",
+            "男性名詞・単数生格＋強調接語 -то",
+            "без の補語。"
+          ],
+          [
+            "и",
+            "и",
+            "そして・も",
+            "等位接続詞",
+            "二つの без 句を結ぶ。"
+          ],
+          [
+            "без",
+            "без",
+            "～なしで",
+            "前置詞・生格支配",
+            "жизни を支配。"
+          ],
+          [
+            "будущей",
+            "бу́дущий",
+            "未来の・来世の",
+            "形容詞・女性単数生格",
+            "жизни に一致。"
+          ],
+          [
+            "жизни",
+            "жизнь",
+            "生命・来世の生",
+            "女性名詞・単数生格",
+            "без の補語。"
+          ],
+          [
+            "Ведь",
+            "ведь",
+            "だって・そもそも",
+            "強調小辞",
+            "問いの前提を強調。"
+          ],
+          [
+            "это",
+            "э́то",
+            "それは・そうなると",
+            "指示語・不変的な談話用法",
+            "前段を受けて帰結を導く。"
+          ],
+          [
+            "стало",
+            "стать",
+            "～になった",
+            "完了体動詞・過去中性単数",
+            "стало быть で挿入句「つまり」を作る。"
+          ],
+          [
+            "быть",
+            "быть",
+            "ある・なる",
+            "不完了体動詞・不定形",
+            "стало быть の構成要素。"
+          ],
+          [
+            "теперь",
+            "тепе́рь",
+            "今や",
+            "副詞",
+            "判断の時点を示す。"
+          ],
+          [
+            "всё",
+            "всё",
+            "すべてが",
+            "総称代名詞・中性単数",
+            "позволено の対象。"
+          ],
+          [
+            "позволено",
+            "позво́лить",
+            "許されている",
+            "完了体動詞由来の短語尾受動形動詞・中性単数",
+            "状態を述べる述語。"
+          ],
+          [
+            "всё",
+            "всё",
+            "何もかも",
+            "総称代名詞・中性単数対格",
+            "делать の目的語。"
+          ],
+          [
+            "можно",
+            "мо́жно",
+            "～してよい",
+            "述語副詞・無人称",
+            "делать と結び許容を表す。"
+          ],
+          [
+            "делать",
+            "де́лать",
+            "する",
+            "動詞・不完了体不定形",
+            "можно に従う不定形。"
+          ]
+        ]
+      },
+      {
+        "original": "Постарайтесь любить ваших ближних деятельно и неустанно.",
+        "ja": "あなたの隣人たちを、具体的な行いによって、たゆまず愛するよう努めなさい。",
+        "grammar": "ゾシマ長老がホフラコワ夫人の不信仰の悩みに答える。「行為する愛（деятельная любовь）」の代表的な一節。Постарайтесь は постара́ться（完了体再帰動詞）の命令法2人称複数（敬称）、補語に不完了体不定形 любить を取る。ваших ближних は人間を指す複数対格で「あなたの隣人たち」。деятельно と неустанно はともに любить を修飾する副詞。",
+        "source": "『カラマーゾフの兄弟』第1部第2編第4章「信仰の薄い婦人」／ゾシマ長老",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-09.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Постарайтесь",
+            "постара́ться",
+            "努めてみなさい",
+            "動詞・完了体再帰・命令法2人称複数",
+            "文の主要述語、敬称命令。"
+          ],
+          [
+            "любить",
+            "люби́ть",
+            "愛する",
+            "動詞・不完了体不定形",
+            "постарайтесь の補語。"
+          ],
+          [
+            "ваших",
+            "ваш",
+            "あなたの",
+            "所有代名詞・複数対格（有生）",
+            "ближних を修飾。"
+          ],
+          [
+            "ближних",
+            "бли́жний",
+            "隣人たち",
+            "形容詞の名詞的用法・複数対格（有生）",
+            "любить の直接目的語。"
+          ],
+          [
+            "деятельно",
+            "де́ятельно",
+            "実際の行動によって",
+            "副詞",
+            "любить の方法を表す。"
+          ],
+          [
+            "и",
+            "и",
+            "そして",
+            "等位接続詞",
+            "副詞二つを結ぶ。"
+          ],
+          [
+            "неустанно",
+            "неуста́нно",
+            "たゆまず",
+            "副詞",
+            "любить の継続の仕方を表す。"
+          ]
+        ]
+      },
+      {
+        "original": "Кто победит боль и страх, тот сам бог будет.",
+        "ja": "痛みと恐怖に打ち勝つ者は、自ら神となるだろう。",
+        "grammar": "キリーロフが死への恐怖と自由を論じる。кто ... тот ... は「～する者は、その者が～」の相関構文。победит は完了体 победить の3人称単数単純未来形。боль と страх は対格の直接目的語。сам は тот を強調する代名詞。бог は述語名詞、будет は未来の繋辞。後段には別文「Кто победит боль и страх, тот сам станет бог.」もあり、二つを混ぜない。",
+        "source": "『悪霊』第1部第3章「他人の罪」第8節／キリーロフの発言",
+        "date": "1871–1872年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol7/29-025.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Кто",
+            "кто",
+            "～する者",
+            "関係代名詞・主格",
+            "従属節の主語。"
+          ],
+          [
+            "победит",
+            "победи́ть",
+            "打ち勝つ",
+            "動詞・完了体単純未来3人称単数",
+            "未来の達成を表す述語。"
+          ],
+          [
+            "боль",
+            "боль",
+            "痛み",
+            "女性名詞・単数対格",
+            "победит の目的語。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞",
+            "二つの目的語を結ぶ。"
+          ],
+          [
+            "страх",
+            "страх",
+            "恐怖",
+            "男性名詞・単数対格",
+            "победит の目的語。"
+          ],
+          [
+            "тот",
+            "тот",
+            "その者",
+            "指示代名詞・男性単数主格",
+            "主節の主語、кто と相関。"
+          ],
+          [
+            "сам",
+            "сам",
+            "自ら・自身が",
+            "強調代名詞・男性単数主格",
+            "тот を強調。"
+          ],
+          [
+            "бог",
+            "бог",
+            "神",
+            "男性名詞・単数主格",
+            "будет と結ぶ述語名詞。"
+          ],
+          [
+            "будет",
+            "быть",
+            "～となるだろう",
+            "動詞・不完了体未来3人称単数",
+            "主節の繋辞。"
+          ]
+        ]
+      },
+      {
+        "original": "Я думаю, что все должны прежде всего на свете жизнь полюбить.",
+        "ja": "私は、すべての人は何よりもまず人生を愛さなければならないと思う。",
+        "grammar": "アリョーシャがイワンに語る。думаю の目的内容を что 節が示す。все が主語、должны は複数の短語尾形容詞で義務・当然を表す。прежде всего на свете は「世の何よりも先に」。жизнь は полюбить の対格目的語で、完了体 полюбить は人生を愛するようになる転換を示す。流布する「Главное — любить жизнь」は要約であり、逐語引用ではない。",
+        "source": "『カラマーゾフの兄弟』第2部第5編第3章「兄弟が知り合う」／アリョーシャの発言",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-34.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Я",
+            "я",
+            "私",
+            "人称代名詞・1人称単数主格",
+            "主節の主語。"
+          ],
+          [
+            "думаю",
+            "ду́мать",
+            "思う",
+            "動詞・不完了体現在1人称単数",
+            "主節の述語。"
+          ],
+          [
+            "что",
+            "что",
+            "～と",
+            "従属接続詞",
+            "думать の内容節を導く。"
+          ],
+          [
+            "все",
+            "весь",
+            "皆・すべての人",
+            "総称代名詞・複数主格の名詞的用法",
+            "内容節の主語。"
+          ],
+          [
+            "должны",
+            "до́лжен",
+            "～すべきである",
+            "短語尾形容詞・複数",
+            "все と一致する義務の述語。"
+          ],
+          [
+            "прежде",
+            "пре́жде",
+            "先に",
+            "副詞",
+            "всего と一体で優先順位を表す。"
+          ],
+          [
+            "всего",
+            "весь",
+            "すべてのものの",
+            "総称代名詞・中性単数生格",
+            "прежде всего で「何よりも」。"
+          ],
+          [
+            "на",
+            "на",
+            "～の上で・この世で",
+            "前置詞・前置格支配",
+            "свете と熟語を作る。"
+          ],
+          [
+            "свете",
+            "свет",
+            "世界・この世",
+            "男性名詞・単数前置格",
+            "на свете で「この世で」。"
+          ],
+          [
+            "жизнь",
+            "жизнь",
+            "人生・生命",
+            "女性名詞・単数対格",
+            "полюбить の目的語。"
+          ],
+          [
+            "полюбить",
+            "полюби́ть",
+            "愛するようになる",
+            "動詞・完了体不定形",
+            "должны の意味を満たす動詞。"
+          ]
+        ]
+      },
+      {
+        "original": "Принимаю муку обвинения и всенародного позора моего, пострадать хочу и страданием очищусь!",
+        "ja": "私は告発と万人の前での恥辱という苦しみを引き受ける。苦しみたい、そしてその苦しみによって自らを清めたいのだ！",
+        "grammar": "ドミートリー（ミーチャ）が連行される場面で語る決意。Принимаю は不完了体現在1人称単数、муку が対格目的語。обвинения と позора は муку に対する生格の説明。пострадать は完了体不定形で хочу の補語。страданием は手段の造格。очищусь は完了体再帰動詞 очи́ститься の未来1人称単数で「私は清められるだろう」。苦痛が自動的に人間を浄化するという一般命題ではない。",
+        "source": "『カラマーゾフの兄弟』第3部第9編第9章「ミーチャが連行される」／ドミートリー・カラマーゾフ",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-62.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Принимаю",
+            "принима́ть",
+            "引き受ける",
+            "動詞・不完了体現在1人称単数",
+            "主節の述語。"
+          ],
+          [
+            "муку",
+            "му́ка",
+            "苦しみ",
+            "女性名詞・単数対格",
+            "принимаю の目的語。"
+          ],
+          [
+            "обвинения",
+            "обвине́ние",
+            "告発",
+            "中性名詞・単数生格",
+            "муку の内容を説明。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞",
+            "二つの生格の名詞句を結ぶ。"
+          ],
+          [
+            "всенародного",
+            "всенаро́дный",
+            "万人の前での・公衆の",
+            "形容詞・男性単数生格",
+            "позора を修飾。"
+          ],
+          [
+            "позора",
+            "позо́р",
+            "恥辱",
+            "男性名詞・単数生格",
+            "муку に関する生格の説明。"
+          ],
+          [
+            "моего",
+            "мой",
+            "私の",
+            "所有代名詞・男性単数生格",
+            "позора と一致。"
+          ],
+          [
+            "пострадать",
+            "пострада́ть",
+            "苦しみを経験する",
+            "動詞・完了体不定形",
+            "хочу の補語。"
+          ],
+          [
+            "хочу",
+            "хоте́ть",
+            "望む",
+            "動詞・不完了体現在1人称単数",
+            "後半の述語。"
+          ],
+          [
+            "и",
+            "и",
+            "そして",
+            "等位接続詞",
+            "二つの意志・行為を結ぶ。"
+          ],
+          [
+            "страданием",
+            "страда́ние",
+            "苦しみによって",
+            "中性名詞・単数造格",
+            "手段を示す。"
+          ],
+          [
+            "очищусь",
+            "очи́ститься",
+            "自らを清める",
+            "動詞・完了体再帰・単純未来1人称単数",
+            "帰結としての未来の行為を示す。"
+          ]
+        ]
+      },
+      {
+        "original": "Страдание о том, что нельзя уже более любить.",
+        "ja": "もはやこれ以上愛することができないという苦しみ。",
+        "grammar": "ゾシマ長老の地獄の定義。「Что есть ад? Рассуждаю так:」に続く直接引用の中心部分。страдание о том, что ... は「～ということについての苦悩」。о は前置格を要求する。нельзя は無人称述語で不定形 любить を伴い、「愛することができない」。уже более は「もはやそれ以上」の意味。独立した完全な叙述文ではなく、地獄への答えとして提示される名詞句。",
+        "source": "『カラマーゾフの兄弟』第2部第6編第3章「ゾシマ長老の談話と教訓から」第（и）節「地獄と地獄の火について」／ゾシマ長老",
+        "date": "1879–1880年連載",
+        "url": "https://rvb.ru/dostoevski/01text/vol9/35_1-41.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Страдание",
+            "страда́ние",
+            "苦しみ",
+            "中性名詞・単数主格",
+            "地獄の定義として示される名詞句の中心。"
+          ],
+          [
+            "о",
+            "о",
+            "～についての",
+            "前置詞・前置格支配",
+            "том を支配。"
+          ],
+          [
+            "том",
+            "тот",
+            "そのこと",
+            "指示代名詞・中性単数前置格",
+            "о の補語で後続の что 節を先取り。"
+          ],
+          [
+            "что",
+            "что",
+            "～ということ",
+            "従属接続詞",
+            "内容節を導く。"
+          ],
+          [
+            "нельзя",
+            "нельзя́",
+            "～できない",
+            "無人称述語",
+            "不定形 любить と結ぶ。"
+          ],
+          [
+            "уже",
+            "уже́",
+            "もはや",
+            "副詞",
+            "否定された可能性の時間的変化を示す。"
+          ],
+          [
+            "более",
+            "бо́лее",
+            "これ以上",
+            "副詞・比較級",
+            "уже とともに「もはやそれ以上」。"
+          ],
+          [
+            "любить",
+            "люби́ть",
+            "愛する",
+            "動詞・不完了体不定形",
+            "нельзя の補語。"
+          ]
+        ]
+      },
+      {
+        "original": "Всегда кончалось тем, что наипозорнейший крест становился великою славой и великою силой, если искренно было смирение подвига.",
+        "ja": "これまでも常に、悔悟の行為に真摯な謙遜が伴えば、最も恥辱に満ちた十字架さえ、大いなる栄光と大いなる力へ変わるものだった。",
+        "grammar": "チホンがスタヴローギンに語る。кончалось тем, что ... は「結局～になる」という帰結構文で、тем は造格、что は内容節。крест が主語、становился＋造格（славой, силой）は「～になる」。если は条件節を導く。смирение が主語、подвига は生格で「自己の苦難を引き受ける行為における謙遜」を意味する。旧語的な великою / силой などの語形を原文どおり保持。",
+        "source": "『悪霊』補章「チホンのもとで」（У Тихона）／チホンの発言",
+        "date": "1871–1872年執筆（初出1926年）",
+        "url": "https://rvb.ru/dostoevski/01text/vol7/30.htm",
+        "language": "ru",
+        "words": [
+          [
+            "Всегда",
+            "всегда́",
+            "いつも",
+            "副詞",
+            "主節の時を示す。"
+          ],
+          [
+            "кончалось",
+            "конча́ться",
+            "結局～に終わる",
+            "動詞・不完了体過去中性単数・再帰",
+            "非人称的な主節の述語。"
+          ],
+          [
+            "тем",
+            "тот",
+            "そのことに",
+            "指示代名詞・中性単数造格",
+            "кончалось の帰結を予告。"
+          ],
+          [
+            "что",
+            "что",
+            "～ということ",
+            "従属接続詞",
+            "帰結の内容節を導く。"
+          ],
+          [
+            "наипозорнейший",
+            "наипозо́рнейший",
+            "最も恥辱に満ちた",
+            "形容詞・強意最上級男性単数主格",
+            "крест を修飾。"
+          ],
+          [
+            "крест",
+            "крест",
+            "十字架・苦難",
+            "男性名詞・単数主格",
+            "становился の主語。"
+          ],
+          [
+            "становился",
+            "станови́ться",
+            "～になる",
+            "動詞・不完了体過去男性単数・再帰",
+            "造格の述語名詞を取る。"
+          ],
+          [
+            "великою",
+            "вели́кий",
+            "大いなる",
+            "形容詞・女性単数造格・長形古風語尾",
+            "славой と一致。"
+          ],
+          [
+            "славой",
+            "сла́ва",
+            "栄光",
+            "女性名詞・単数造格",
+            "становился の補語。"
+          ],
+          [
+            "и",
+            "и",
+            "と",
+            "等位接続詞",
+            "二つの造格補語をつなぐ。"
+          ],
+          [
+            "великою",
+            "вели́кий",
+            "大いなる",
+            "形容詞・女性単数造格・長形古風語尾",
+            "силой と一致。"
+          ],
+          [
+            "силой",
+            "си́ла",
+            "力",
+            "女性名詞・単数造格",
+            "становился の補語。"
+          ],
+          [
+            "если",
+            "е́сли",
+            "もし～なら",
+            "従属接続詞",
+            "条件節を導く。"
+          ],
+          [
+            "искренно",
+            "и́скренно",
+            "真摯に・誠実に",
+            "副詞",
+            "было の状態を限定。"
+          ],
+          [
+            "было",
+            "быть",
+            "あった",
+            "動詞・不完了体過去中性単数",
+            "смирение の存在を述べる。"
+          ],
+          [
+            "смирение",
+            "смире́ние",
+            "謙遜・へりくだり",
+            "中性名詞・単数主格",
+            "条件節の主語。"
+          ],
+          [
+            "подвига",
+            "по́двиг",
+            "献身的行為・苦行",
+            "男性名詞・単数生格",
+            "смирение の内容・対象を限定。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yesenin",
+    "name": "セルゲイ・エセーニン",
+    "native": "Сергей Александрович Есенин",
+    "year": 1895,
+    "dates": "1895年10月3日 – 1925年12月28日",
+    "genre": "文学",
+    "quotes": [
+      {
+        "original": "Будь же ты вовек благословенно,\nЧто пришло процвесть и умереть.",
+        "ja": "花開き、そして死ぬためにやって来たものよ、おまえは永遠に祝福されよ。",
+        "grammar": "будь は быть の単数命令形。благослове́нно は中性単数短語尾で、пришло́ も中性単数過去。呼びかけの ты が指すものを что 以下が説明する。процве́сть（процвести́ の詩語）と умере́ть は並列の完了体不定形。",
+        "source": "「悔やまず、呼ばず、泣かず」最終連",
+        "date": "1921年作、1922年初出",
+        "url": "https://feb-web.ru/feb/esenin/texts/es1/es1-163-.htm?cmd=p",
+        "language": "ru",
+        "words": [
+          [
+            "Будь",
+            "быть",
+            "～であれ",
+            "動詞・不完了体・命令法2人称単数",
+            "благословенно とともに祝福の願いを表す。"
+          ],
+          [
+            "же",
+            "же",
+            "どうか・こそ",
+            "助詞・不変化",
+            "命令形 Будь の願いを強める。"
+          ],
+          [
+            "ты",
+            "ты",
+            "おまえ",
+            "人称代名詞・2人称単数主格",
+            "命令の相手を明示する。"
+          ],
+          [
+            "вовек",
+            "вове́к",
+            "とこしえに",
+            "副詞・不変化",
+            "祝福が及ぶ時間を表す。"
+          ],
+          [
+            "благословенно",
+            "благослови́ть",
+            "祝福する",
+            "完了体動詞の被動形動詞過去・短語尾中性単数",
+            "Будь とともに「祝福されてあれ」。後続の что が指すものを受ける。"
+          ],
+          [
+            "Что",
+            "что",
+            "～するもの",
+            "関係代名詞・主格",
+            "ты の内容を示す関係節で пришло の主語。"
+          ],
+          [
+            "пришло",
+            "прийти́",
+            "やって来る",
+            "動詞・完了体・過去中性単数",
+            "что を受ける述語。"
+          ],
+          [
+            "процвесть",
+            "процвести́（詩形 процве́сть）",
+            "花開く",
+            "動詞・完了体不定形",
+            "пришло の目的を表す。"
+          ],
+          [
+            "и",
+            "и",
+            "そして",
+            "等位接続詞・不変化",
+            "二つの不定形を結ぶ。"
+          ],
+          [
+            "умереть",
+            "умере́ть",
+            "死ぬ",
+            "動詞・完了体不定形",
+            "процвесть と並んで пришло の目的を示す。"
+          ]
+        ]
+      },
+      {
+        "original": "Белая берёза\nПод моим окном\nПринакрылась снегом,\nТочно серебром.",
+        "ja": "私の窓の下の白樺が、雪をそっと身にまとった。まるで銀をまとうように。",
+        "grammar": "берёза は女性単数主格、принакры́лась はこれに一致する再帰動詞過去形。под мои́м окно́м は位置を表す造格。сне́гом と серебро́м も造格で、「何で身を覆ったか」を示す。",
+        "source": "「白樺」第1連",
+        "date": "1914年初出（『ミローク』1月号）",
+        "url": "https://feb-web.ru/feb/esenin/chronics/el1/el1-411-.htm?cmd=2",
+        "language": "ru",
+        "words": [
+          [
+            "Белая",
+            "бе́лый",
+            "白い",
+            "形容詞・女性単数主格",
+            "берёза と一致する。"
+          ],
+          [
+            "берёза",
+            "берёза",
+            "白樺",
+            "女性名詞・単数主格",
+            "Принакрылась の主語。"
+          ],
+          [
+            "Под",
+            "под",
+            "～の下に",
+            "前置詞・ここでは造格支配",
+            "静止した場所を導く。"
+          ],
+          [
+            "моим",
+            "мой",
+            "私の",
+            "所有代名詞・中性単数造格",
+            "окном を修飾する。"
+          ],
+          [
+            "окном",
+            "окно́",
+            "窓",
+            "中性名詞・単数造格",
+            "Под の補語。白樺の立つ場所を示す。"
+          ],
+          [
+            "Принакрылась",
+            "принакры́ться",
+            "軽く身を覆う",
+            "再帰動詞・完了体・過去女性単数",
+            "берёза と一致し、白樺を擬人化する。"
+          ],
+          [
+            "снегом",
+            "снег",
+            "雪",
+            "男性名詞・単数造格",
+            "何で身を覆ったのかを表す。"
+          ],
+          [
+            "Точно",
+            "то́чно",
+            "まるで～のように",
+            "比較を導く接続詞・不変化",
+            "雪の輝きを銀にたとえる句を導く。"
+          ],
+          [
+            "серебром",
+            "серебро́",
+            "銀",
+            "中性名詞・単数造格",
+            "снегом と同じ格で比較を結ぶ。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "psalms",
+    "name": "聖書「詩編」",
+    "native": "Psalms",
+    "genre": "宗教",
+    "year": -250,
+    "dates": "古代イスラエルの多時期の歌を集成。最終編集の時期は前数世紀にわたり諸説。",
+    "quotes": [
+      {
+        "original": "Those who sow with tears will reap with songs of joy.",
+        "ja": "涙と共に種を蒔く人は喜びの歌と共に刈り入れる。",
+        "grammar": "Those who … は「～する人々」。主節の will reap と関係節の sow が種蒔きと収穫を、二つの with 句が涙と歓喜を対にする。",
+        "language": "en",
+        "ref": "126:5",
+        "version": "NIV",
+        "source": "詩編 126:5（NIV）",
+        "date": "古代イスラエルの多時期の歌を集成。最終編集の時期は前数世紀にわたり諸説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Psalms+126%3A5&version=NIV",
+        "words": [
+          [
+            "Those",
+            "those",
+            "～する人々",
+            "代名詞",
+            "主節の主語、who節で限定"
+          ],
+          [
+            "who",
+            "who",
+            "～するところの",
+            "関係代名詞",
+            "Thoseを受ける関係節の主語"
+          ],
+          [
+            "sow",
+            "sow",
+            "蒔く",
+            "動詞・直説法現在",
+            "関係節の述語"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "種を蒔くときの様態"
+          ],
+          [
+            "tears",
+            "tear",
+            "涙",
+            "名詞・複数",
+            "withの目的語"
+          ],
+          [
+            "will",
+            "will",
+            "～するであろう",
+            "助動詞・現在",
+            "reapに将来の結果を添える"
+          ],
+          [
+            "reap",
+            "reap",
+            "刈り取る",
+            "動詞・原形",
+            "主節の動詞"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "収穫時の様態"
+          ],
+          [
+            "songs",
+            "song",
+            "歌",
+            "名詞・複数",
+            "withの目的語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "歌の内容を導く"
+          ],
+          [
+            "joy",
+            "joy",
+            "喜び",
+            "名詞・不可算",
+            "ofの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "125:5",
+            "original": "Qui seminant in lacrimis, in exsultatione metent.",
+            "url": "https://ebible.org/latVUC/PSA125.htm",
+            "words": [
+              [
+                "Qui",
+                "qui",
+                "～する人々は",
+                "関係代名詞・男性複数主格",
+                "関係節の主語。metent の主語も兼ねる"
+              ],
+              [
+                "seminant",
+                "semino",
+                "種を蒔く",
+                "直説法現在・3人称複数",
+                "関係節の述語"
+              ],
+              [
+                "in",
+                "in",
+                "～の中で",
+                "前置詞・奪格支配",
+                "涙を伴う状況を導く"
+              ],
+              [
+                "lacrimis",
+                "lacrima",
+                "涙",
+                "名詞・女性複数奪格",
+                "in の目的語"
+              ],
+              [
+                "in",
+                "in",
+                "～の中で",
+                "前置詞・奪格支配",
+                "刈り取りの際の状況を導く"
+              ],
+              [
+                "exsultatione",
+                "exsultatio",
+                "歓喜",
+                "名詞・女性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "metent",
+                "meto",
+                "刈り取る",
+                "直説法未来・3人称複数",
+                "主節の述語"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "collection": "聖書",
+    "testament": "旧約聖書",
+    "canonOrder": 1
+  },
+  {
+    "id": "proverbs",
+    "name": "聖書「箴言」",
+    "native": "Proverbs",
+    "genre": "宗教",
+    "year": -400,
+    "dates": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。",
+    "quotes": [
+      {
+        "original": "Do not rebuke mockers or they will hate you; rebuke the wise and they will love you.",
+        "ja": "不遜な者を叱るな、彼はあなたを憎むであろう。\n知恵ある人を叱れ、彼はあなたを愛するであろう。",
+        "grammar": "否定命令＋or は「～するな、さもないと」、肯定命令＋and は「～せよ、そうすれば」。the wise は形容詞の名詞用法で複数の人を表す。",
+        "language": "en",
+        "ref": "9:8",
+        "version": "NIV",
+        "source": "箴言 9:8（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+9%3A8&version=NIV",
+        "words": [
+          [
+            "Do",
+            "do",
+            "否定を作る",
+            "助動詞・現在",
+            "否定命令形を作る"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "rebukeを否定"
+          ],
+          [
+            "rebuke",
+            "rebuke",
+            "叱る",
+            "動詞・原形",
+            "第1の命令の動詞"
+          ],
+          [
+            "mockers",
+            "mocker",
+            "嘲る者たち",
+            "名詞・複数",
+            "rebukeの目的語"
+          ],
+          [
+            "or",
+            "or",
+            "さもないと",
+            "等位接続詞",
+            "「さもないと」と帰結を導く"
+          ],
+          [
+            "they",
+            "they",
+            "彼らは",
+            "人称代名詞・主格",
+            "mockersを指し主語"
+          ],
+          [
+            "will",
+            "will",
+            "～だろう",
+            "助動詞・現在",
+            "hateに帰結を添える"
+          ],
+          [
+            "hate",
+            "hate",
+            "憎む",
+            "動詞・原形",
+            "目的語youを取る動詞"
+          ],
+          [
+            "you",
+            "you",
+            "あなたを",
+            "人称代名詞",
+            "hateの目的語"
+          ],
+          [
+            "rebuke",
+            "rebuke",
+            "叱る",
+            "動詞・原形",
+            "第2の命令の動詞"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "wiseとともに人々を表す"
+          ],
+          [
+            "wise",
+            "wise",
+            "知恵のある",
+            "形容詞",
+            "rebukeの目的語となる人々"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "「そうすれば」と帰結を導く"
+          ],
+          [
+            "they",
+            "they",
+            "彼らは",
+            "人称代名詞・主格",
+            "the wiseを指し主語"
+          ],
+          [
+            "will",
+            "will",
+            "～だろう",
+            "助動詞・現在",
+            "loveに帰結を添える"
+          ],
+          [
+            "love",
+            "love",
+            "愛する",
+            "動詞・原形",
+            "目的語youを取る動詞"
+          ],
+          [
+            "you",
+            "you",
+            "あなたを",
+            "人称代名詞",
+            "loveの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "9:8",
+            "original": "Noli arguere derisorem, ne oderit te: argue sapientem, et diliget te.",
+            "url": "https://ebible.org/latVUC/PRO009.htm",
+            "words": [
+              [
+                "Noli",
+                "nolo",
+                "～するな",
+                "命令法現在能動・2人称単数",
+                "不定詞と組んで禁止"
+              ],
+              [
+                "arguere",
+                "arguo",
+                "叱る",
+                "動詞・現在能動不定詞",
+                "noli が取る不定詞"
+              ],
+              [
+                "derisorem",
+                "derisor",
+                "嘲る者",
+                "名詞・男性単数対格",
+                "arguere の目的語"
+              ],
+              [
+                "ne",
+                "ne",
+                "～しないように",
+                "接続詞",
+                "否定の目的節を導く"
+              ],
+              [
+                "oderit",
+                "odi",
+                "憎む",
+                "接続法完了能動・3人称単数",
+                "完了形で現在の状態を表し、ne 節の述語になる"
+              ],
+              [
+                "te",
+                "tu",
+                "あなたを",
+                "代名詞・単数対格",
+                "oderit の目的語"
+              ],
+              [
+                "argue",
+                "arguo",
+                "叱れ",
+                "命令法現在能動・2人称単数",
+                "肯定の命令"
+              ],
+              [
+                "sapientem",
+                "sapiens",
+                "賢い人を",
+                "形容詞の名詞的用法・単数対格",
+                "argue の目的語"
+              ],
+              [
+                "et",
+                "et",
+                "そうすれば",
+                "接続詞",
+                "命令とその帰結を結ぶ"
+              ],
+              [
+                "diliget",
+                "diligo",
+                "愛する",
+                "直説法未来・3人称単数",
+                "帰結を示す述語"
+              ],
+              [
+                "te",
+                "tu",
+                "あなたを",
+                "代名詞・単数対格",
+                "diliget の目的語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Lazy hands make for poverty, but diligent hands bring wealth.",
+        "ja": "手のひらに欺きがあれば貧乏になる。勤勉な人の手は富をもたらす。（新共同訳）\n手を動かすことを怠る者は貧しくなり、勤め働く者の手は富を得る。（口語訳）",
+        "grammar": "make for は「～をもたらす」。前半と後半は同じ hands に正反対の形容詞を付け、poverty と wealth を対にする。",
+        "language": "en",
+        "ref": "10:4",
+        "version": "NIV",
+        "source": "箴言 10:4（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A4&version=NIV",
+        "words": [
+          [
+            "Lazy",
+            "lazy",
+            "怠惰な",
+            "形容詞",
+            "最初のhandsを修飾"
+          ],
+          [
+            "hands",
+            "hand",
+            "手",
+            "名詞・複数",
+            "makeの主語"
+          ],
+          [
+            "make",
+            "make",
+            "～をもたらす",
+            "動詞・現在複数",
+            "forとともに帰結を表す"
+          ],
+          [
+            "for",
+            "for",
+            "～に向かって",
+            "前置詞",
+            "make forを作る"
+          ],
+          [
+            "poverty",
+            "poverty",
+            "貧困",
+            "名詞・不可算",
+            "make forの目的語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "二種類の手を対比"
+          ],
+          [
+            "diligent",
+            "diligent",
+            "勤勉な",
+            "形容詞",
+            "後半のhandsを修飾"
+          ],
+          [
+            "hands",
+            "hand",
+            "手",
+            "名詞・複数",
+            "bringの主語"
+          ],
+          [
+            "bring",
+            "bring",
+            "もたらす",
+            "動詞・現在複数",
+            "後半の述語"
+          ],
+          [
+            "wealth",
+            "wealth",
+            "富",
+            "名詞・不可算",
+            "bringの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "10:4",
+            "original": "Egestatem operata est manus remissa; manus autem fortium divitias parat. Qui nititur mendaciis, hic pascit ventos; idem autem ipse sequitur aves volantes.",
+            "url": "https://ebible.org/latVUC/PRO010.htm",
+            "words": [
+              [
+                "Egestatem",
+                "egestas",
+                "貧困",
+                "名詞・女性単数対格",
+                "operata est の目的語"
+              ],
+              [
+                "operata",
+                "operor",
+                "もたらした",
+                "形式受動態動詞・完了分詞・女性単数主格",
+                "est と完了形を作り manus に一致"
+              ],
+              [
+                "est",
+                "sum",
+                "～した",
+                "直説法現在・3人称単数",
+                "operata と完了形を作る助動詞"
+              ],
+              [
+                "manus",
+                "manus",
+                "手",
+                "名詞・女性単数主格",
+                "operata est の主語"
+              ],
+              [
+                "remissa",
+                "remissus",
+                "怠惰な",
+                "形容詞・女性単数主格",
+                "manus を修飾"
+              ],
+              [
+                "manus",
+                "manus",
+                "手",
+                "名詞・女性単数主格",
+                "parat の主語"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方",
+                "接続詞",
+                "二つの手の対比"
+              ],
+              [
+                "fortium",
+                "fortis",
+                "強い人々の",
+                "形容詞の名詞的用法・複数属格",
+                "manus にかかる"
+              ],
+              [
+                "divitias",
+                "divitiæ",
+                "富",
+                "名詞・女性複数対格",
+                "parat の目的語"
+              ],
+              [
+                "parat",
+                "paro",
+                "備える、もたらす",
+                "直説法現在・3人称単数",
+                "後半の述語"
+              ],
+              [
+                "Qui",
+                "qui",
+                "～する者は",
+                "関係代名詞・男性単数主格",
+                "nititur の主語"
+              ],
+              [
+                "nititur",
+                "nitor",
+                "頼る",
+                "形式受動態・直説法現在3人称単数",
+                "関係節の述語"
+              ],
+              [
+                "mendaciis",
+                "mendacium",
+                "偽りに",
+                "名詞・中性複数奪格",
+                "nititur が取る奪格"
+              ],
+              [
+                "hic",
+                "hic",
+                "この者は",
+                "指示代名詞・男性単数主格",
+                "pascit の主語"
+              ],
+              [
+                "pascit",
+                "pasco",
+                "養う",
+                "直説法現在・3人称単数",
+                "主節の述語"
+              ],
+              [
+                "ventos",
+                "ventus",
+                "風を",
+                "名詞・男性複数対格",
+                "pascit の目的語"
+              ],
+              [
+                "idem",
+                "idem",
+                "同じ者が",
+                "指示代名詞・男性単数主格",
+                "sequitur の主語"
+              ],
+              [
+                "autem",
+                "autem",
+                "また",
+                "接続詞",
+                "前節に補足する"
+              ],
+              [
+                "ipse",
+                "ipse",
+                "その人自身が",
+                "強意代名詞・男性単数主格",
+                "idem を強調"
+              ],
+              [
+                "sequitur",
+                "sequor",
+                "追う",
+                "形式受動態・直説法現在3人称単数",
+                "述語"
+              ],
+              [
+                "aves",
+                "avis",
+                "鳥を",
+                "名詞・女性複数対格",
+                "sequitur の目的語"
+              ],
+              [
+                "volantes",
+                "volo",
+                "飛んでいる",
+                "現在能動分詞・女性複数対格",
+                "aves を修飾"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "The wise store up knowledge, but the mouth of a fool invites ruin.",
+        "ja": "知恵ある人は知識を隠す。無知な者の口には破滅が近い。",
+        "grammar": "the wise は複数扱いで store、後半の the mouth は単数なので invites。store up は「蓄えておく」。",
+        "language": "en",
+        "ref": "10:14",
+        "version": "NIV",
+        "source": "箴言 10:14（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A14&version=NIV",
+        "words": [
+          [
+            "The",
+            "the",
+            "その",
+            "定冠詞",
+            "wiseを人々として表す"
+          ],
+          [
+            "wise",
+            "wise",
+            "知恵のある",
+            "形容詞",
+            "storeの主語（知者たち）"
+          ],
+          [
+            "store",
+            "store",
+            "蓄える",
+            "動詞・直説法現在",
+            "upと句動詞を作る"
+          ],
+          [
+            "up",
+            "up",
+            "すっかり",
+            "副詞",
+            "store upの小辞"
+          ],
+          [
+            "knowledge",
+            "knowledge",
+            "知識",
+            "名詞・不可算",
+            "store upの目的語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "対照を示す"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "mouthを限定"
+          ],
+          [
+            "mouth",
+            "mouth",
+            "口",
+            "名詞・単数",
+            "invitesの主語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "口の持ち主を導く"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "foolを限定"
+          ],
+          [
+            "fool",
+            "fool",
+            "愚か者",
+            "名詞・単数",
+            "ofの目的語"
+          ],
+          [
+            "invites",
+            "invite",
+            "招く",
+            "動詞・現在3人称単数",
+            "後半の述語"
+          ],
+          [
+            "ruin",
+            "ruin",
+            "破滅",
+            "名詞・不可算",
+            "invitesの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "10:14",
+            "original": "Sapientes abscondunt scientiam; os autem stulti confusioni proximum est.",
+            "url": "https://ebible.org/latVUC/PRO010.htm",
+            "words": [
+              [
+                "Sapientes",
+                "sapiens",
+                "賢者たちは",
+                "形容詞の名詞的用法・複数主格",
+                "abscondunt の主語"
+              ],
+              [
+                "abscondunt",
+                "abscondo",
+                "しまっておく",
+                "直説法現在・3人称複数",
+                "前節の述語"
+              ],
+              [
+                "scientiam",
+                "scientia",
+                "知識を",
+                "名詞・女性単数対格",
+                "abscondunt の目的語"
+              ],
+              [
+                "os",
+                "os",
+                "口",
+                "名詞・中性単数主格",
+                "est の主語"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方",
+                "接続詞",
+                "賢者と愚者を対比"
+              ],
+              [
+                "stulti",
+                "stultus",
+                "愚者の",
+                "名詞・男性単数属格",
+                "os にかかる"
+              ],
+              [
+                "confusioni",
+                "confusio",
+                "破滅に",
+                "名詞・女性単数与格",
+                "proximum の対象"
+              ],
+              [
+                "proximum",
+                "proximus",
+                "近い",
+                "形容詞・中性単数主格",
+                "os の述語補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である",
+                "直説法現在・3人称単数",
+                "主語と補語を結ぶ"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Whoever conceals hatred with lying lips and spreads slander is a fool.",
+        "ja": "うそを言う唇は憎しみを隠している。愚か者は悪口を言う。",
+        "grammar": "Whoever は「～する者は誰でも」。conceals と spreads を同じ主語に結び、Whoever から slander までの節全体を is の主語にする。",
+        "language": "en",
+        "ref": "10:18",
+        "version": "NIV",
+        "source": "箴言 10:18（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A18&version=NIV",
+        "words": [
+          [
+            "Whoever",
+            "whoever",
+            "～する者は誰でも",
+            "先行詞を含む関係代名詞",
+            "二つの動詞の主語"
+          ],
+          [
+            "conceals",
+            "conceal",
+            "隠す",
+            "動詞・現在3人称単数",
+            "関係節の最初の述語"
+          ],
+          [
+            "hatred",
+            "hatred",
+            "憎しみ",
+            "名詞・不可算",
+            "concealsの目的語"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "隠す手段を示す"
+          ],
+          [
+            "lying",
+            "lie",
+            "偽りを言う",
+            "現在分詞・形容詞的用法",
+            "lipsを修飾"
+          ],
+          [
+            "lips",
+            "lip",
+            "唇",
+            "名詞・複数",
+            "withの目的語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "concealsとspreadsを並列"
+          ],
+          [
+            "spreads",
+            "spread",
+            "広める",
+            "動詞・現在3人称単数",
+            "関係節の第2の述語"
+          ],
+          [
+            "slander",
+            "slander",
+            "中傷",
+            "名詞・不可算",
+            "spreadsの目的語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "be動詞・現在3人称単数",
+            "主節の動詞"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "foolを限定"
+          ],
+          [
+            "fool",
+            "fool",
+            "愚か者",
+            "名詞・単数",
+            "主節の主格補語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "10:18",
+            "original": "Abscondunt odium labia mendacia; qui profert contumeliam, insipiens est.",
+            "url": "https://ebible.org/latVUC/PRO010.htm",
+            "words": [
+              [
+                "Abscondunt",
+                "abscondo",
+                "覆い隠す",
+                "直説法現在・3人称複数",
+                "前節の述語"
+              ],
+              [
+                "odium",
+                "odium",
+                "憎しみを",
+                "名詞・中性単数対格",
+                "abscondunt の目的語"
+              ],
+              [
+                "labia",
+                "labium",
+                "唇は",
+                "名詞・中性複数主格",
+                "abscondunt の主語"
+              ],
+              [
+                "mendacia",
+                "mendax",
+                "偽りを言う",
+                "形容詞・中性複数主格",
+                "labia を修飾"
+              ],
+              [
+                "qui",
+                "qui",
+                "～する者は",
+                "関係代名詞・男性単数主格",
+                "profert の主語"
+              ],
+              [
+                "profert",
+                "profero",
+                "口に出す",
+                "直説法現在・3人称単数",
+                "関係節の述語"
+              ],
+              [
+                "contumeliam",
+                "contumelia",
+                "悪口を",
+                "名詞・女性単数対格",
+                "profert の目的語"
+              ],
+              [
+                "insipiens",
+                "insipiens",
+                "愚かな",
+                "形容詞・単数主格",
+                "関係節が指す人物の述語補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である",
+                "直説法現在・3人称単数",
+                "主語と補語を結ぶ"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "When pride comes, then comes disgrace, but with humility comes wisdom.",
+        "ja": "高慢には軽蔑が伴い 謙遜には知恵が伴う。",
+        "grammar": "then comes disgrace と with humility comes wisdom は倒置。主語 disgrace と wisdom はそれぞれ動詞 comes の後に置かれている。",
+        "language": "en",
+        "ref": "11:2",
+        "version": "NIV",
+        "source": "箴言 11:2（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A2&version=NIV",
+        "words": [
+          [
+            "When",
+            "when",
+            "～するとき",
+            "従属接続詞",
+            "時の従属節を導く"
+          ],
+          [
+            "pride",
+            "pride",
+            "高慢",
+            "名詞・不可算",
+            "時の節の主語"
+          ],
+          [
+            "comes",
+            "come",
+            "来る",
+            "動詞・現在3人称単数",
+            "時の節の述語"
+          ],
+          [
+            "then",
+            "then",
+            "その時",
+            "副詞",
+            "前の時の節を受ける"
+          ],
+          [
+            "comes",
+            "come",
+            "来る",
+            "動詞・現在3人称単数",
+            "主語disgraceに先立つ動詞"
+          ],
+          [
+            "disgrace",
+            "disgrace",
+            "恥辱",
+            "名詞・不可算",
+            "倒置された主語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "対照を示す"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "随伴するものを示す"
+          ],
+          [
+            "humility",
+            "humility",
+            "謙遜",
+            "名詞・不可算",
+            "withの目的語"
+          ],
+          [
+            "comes",
+            "come",
+            "来る",
+            "動詞・現在3人称単数",
+            "主語wisdomに先立つ動詞"
+          ],
+          [
+            "wisdom",
+            "wisdom",
+            "知恵",
+            "名詞・不可算",
+            "倒置された主語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "11:2",
+            "original": "Ubi fuerit superbia, ibi erit et contumelia; ubi autem est humilitas, ibi et sapientia.",
+            "url": "https://ebible.org/latVUC/PRO011.htm",
+            "words": [
+              [
+                "Ubi",
+                "ubi",
+                "～するところには",
+                "接続詞",
+                "場所・場合を表す従属節を導く"
+              ],
+              [
+                "fuerit",
+                "sum",
+                "生じたら",
+                "直説法未来完了・3人称単数",
+                "主節の未来 erit に先立つ出来事"
+              ],
+              [
+                "superbia",
+                "superbia",
+                "高慢が",
+                "名詞・女性単数主格",
+                "fuerit の主語"
+              ],
+              [
+                "ibi",
+                "ibi",
+                "そこに",
+                "副詞",
+                "ubi を受ける場所の副詞"
+              ],
+              [
+                "erit",
+                "sum",
+                "あるだろう",
+                "直説法未来・3人称単数",
+                "主節の述語"
+              ],
+              [
+                "et",
+                "et",
+                "～も",
+                "副詞",
+                "contumelia に添える"
+              ],
+              [
+                "contumelia",
+                "contumelia",
+                "恥辱が",
+                "名詞・女性単数主格",
+                "erit の主語"
+              ],
+              [
+                "ubi",
+                "ubi",
+                "～するところには",
+                "接続詞",
+                "後半の従属節を導く"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方",
+                "接続詞",
+                "高慢と謙遜を対比"
+              ],
+              [
+                "est",
+                "sum",
+                "ある",
+                "直説法現在・3人称単数",
+                "従属節の述語"
+              ],
+              [
+                "humilitas",
+                "humilitas",
+                "謙遜が",
+                "名詞・女性単数主格",
+                "est の主語"
+              ],
+              [
+                "ibi",
+                "ibi",
+                "そこに",
+                "副詞",
+                "ubi を受ける"
+              ],
+              [
+                "et",
+                "et",
+                "～も",
+                "副詞",
+                "sapientia に添える"
+              ],
+              [
+                "sapientia",
+                "sapientia",
+                "知恵が",
+                "名詞・女性単数主格",
+                "省略された est の主語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Good judgment wins favor, but the way of the unfaithful leads to their destruction.",
+        "ja": "見識は優雅さを伴う。欺く者の道は手ごわい。（新共同訳）\n善良な賢い者は恵みを得る、しかし、不信実な者の道は滅びである。（口語訳）",
+        "grammar": "the unfaithful は「不信実な人々」で their の指示対象。後半の主語は way で、leads to は帰結を表す。",
+        "language": "en",
+        "ref": "13:15",
+        "version": "NIV",
+        "source": "箴言 13:15（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A15&version=NIV",
+        "words": [
+          [
+            "Good",
+            "good",
+            "良い",
+            "形容詞",
+            "judgmentを修飾"
+          ],
+          [
+            "judgment",
+            "judgment",
+            "判断力",
+            "名詞・不可算",
+            "winsの主語"
+          ],
+          [
+            "wins",
+            "win",
+            "獲得する",
+            "動詞・現在3人称単数",
+            "前半の述語"
+          ],
+          [
+            "favor",
+            "favor",
+            "好意",
+            "名詞・不可算",
+            "winsの目的語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "対照を示す"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "wayを限定"
+          ],
+          [
+            "way",
+            "way",
+            "道",
+            "名詞・単数",
+            "leadsの主語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "道を歩む人を示す"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "unfaithfulを人々として表す"
+          ],
+          [
+            "unfaithful",
+            "unfaithful",
+            "不誠実な",
+            "形容詞",
+            "ofの目的語となる人々"
+          ],
+          [
+            "leads",
+            "lead",
+            "至らせる",
+            "動詞・現在3人称単数",
+            "後半の述語"
+          ],
+          [
+            "to",
+            "to",
+            "～に",
+            "前置詞",
+            "到達する結果を導く"
+          ],
+          [
+            "their",
+            "they",
+            "彼らの",
+            "所有限定詞",
+            "destructionを限定"
+          ],
+          [
+            "destruction",
+            "destruction",
+            "破滅",
+            "名詞・不可算",
+            "toの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "13:15",
+            "original": "Doctrina bona dabit gratiam; in itinere contemptorum vorago.",
+            "url": "https://ebible.org/latVUC/PRO013.htm",
+            "words": [
+              [
+                "Doctrina",
+                "doctrina",
+                "教えが",
+                "名詞・女性単数主格",
+                "dabit の主語"
+              ],
+              [
+                "bona",
+                "bonus",
+                "良い",
+                "形容詞・女性単数主格",
+                "doctrina を修飾"
+              ],
+              [
+                "dabit",
+                "do",
+                "与える",
+                "直説法未来・3人称単数",
+                "前半の述語"
+              ],
+              [
+                "gratiam",
+                "gratia",
+                "好意を",
+                "名詞・女性単数対格",
+                "dabit の目的語"
+              ],
+              [
+                "in",
+                "in",
+                "～に",
+                "前置詞・奪格支配",
+                "場所を導く"
+              ],
+              [
+                "itinere",
+                "iter",
+                "道",
+                "名詞・中性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "contemptorum",
+                "contemptor",
+                "軽蔑する者たちの",
+                "名詞・男性複数属格",
+                "itinere にかかる"
+              ],
+              [
+                "vorago",
+                "vorago",
+                "深い淵が",
+                "名詞・女性単数主格",
+                "省略された est の主語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Walk with the wise and become wise, for a companion of fools suffers harm.",
+        "ja": "知恵ある者と共に歩けば知恵を得、愚か者と交われば災いに遭う。",
+        "grammar": "Walk と become は並列する命令形。初めの the wise は「知恵ある人々」、次の wise は become の補語。for が後ろから理由を添える。",
+        "language": "en",
+        "ref": "13:20",
+        "version": "NIV",
+        "source": "箴言 13:20（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A20&version=NIV",
+        "words": [
+          [
+            "Walk",
+            "walk",
+            "歩む",
+            "動詞・原形",
+            "最初の命令"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "同伴者を示す"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "wiseを人々として表す"
+          ],
+          [
+            "wise",
+            "wise",
+            "知恵のある",
+            "形容詞",
+            "withの目的語となる人々"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "二つの命令を結ぶ"
+          ],
+          [
+            "become",
+            "become",
+            "～になる",
+            "動詞・原形",
+            "変化を表す動詞"
+          ],
+          [
+            "wise",
+            "wise",
+            "知恵のある",
+            "形容詞",
+            "becomeの主格補語"
+          ],
+          [
+            "for",
+            "for",
+            "というのも",
+            "等位接続詞",
+            "後ろから理由を添える"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "companionを限定"
+          ],
+          [
+            "companion",
+            "companion",
+            "仲間",
+            "名詞・単数",
+            "suffersの主語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "誰の仲間かを示す"
+          ],
+          [
+            "fools",
+            "fool",
+            "愚か者たち",
+            "名詞・複数",
+            "ofの目的語"
+          ],
+          [
+            "suffers",
+            "suffer",
+            "被る",
+            "動詞・現在3人称単数",
+            "理由節の述語"
+          ],
+          [
+            "harm",
+            "harm",
+            "害",
+            "名詞・不可算",
+            "suffersの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "13:20",
+            "original": "Qui cum sapientibus graditur sapiens erit; amicus stultorum similis efficietur.",
+            "url": "https://ebible.org/latVUC/PRO013.htm",
+            "words": [
+              [
+                "Qui",
+                "qui",
+                "～する人は",
+                "関係代名詞・男性単数主格",
+                "graditur の主語"
+              ],
+              [
+                "cum",
+                "cum",
+                "～と共に",
+                "前置詞・奪格支配",
+                "同行者を導く"
+              ],
+              [
+                "sapientibus",
+                "sapiens",
+                "賢者たち",
+                "形容詞の名詞的用法・複数奪格",
+                "cum の目的語"
+              ],
+              [
+                "graditur",
+                "gradior",
+                "歩く",
+                "形式受動態・直説法現在3人称単数",
+                "関係節の述語"
+              ],
+              [
+                "sapiens",
+                "sapiens",
+                "賢く",
+                "形容詞・単数主格",
+                "erit の述語補語"
+              ],
+              [
+                "erit",
+                "sum",
+                "～になる",
+                "直説法未来・3人称単数",
+                "主節の述語"
+              ],
+              [
+                "amicus",
+                "amicus",
+                "友は",
+                "名詞・男性単数主格",
+                "efficietur の主語"
+              ],
+              [
+                "stultorum",
+                "stultus",
+                "愚者たちの",
+                "名詞・男性複数属格",
+                "amicus にかかる"
+              ],
+              [
+                "similis",
+                "similis",
+                "似た者に",
+                "形容詞・単数主格",
+                "efficietur の補語"
+              ],
+              [
+                "efficietur",
+                "efficio",
+                "～になる",
+                "直説法未来受動・3人称単数",
+                "主語の変化を表す"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "All hard work brings a profit, but mere talk leads only to poverty.",
+        "ja": "どのような苦労にも利益がある。口先だけの言葉は欠乏をもたらす。",
+        "grammar": "work と talk は不可算名詞で、それぞれ三人称単数の動詞を伴う。mere「～にすぎない」は話すだけで終わることを表す。",
+        "language": "en",
+        "ref": "14:23",
+        "version": "NIV",
+        "source": "箴言 14:23（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+14%3A23&version=NIV",
+        "words": [
+          [
+            "All",
+            "all",
+            "あらゆる",
+            "数量限定詞",
+            "workの全体を表す"
+          ],
+          [
+            "hard",
+            "hard",
+            "骨の折れる",
+            "形容詞",
+            "workを修飾"
+          ],
+          [
+            "work",
+            "work",
+            "働き",
+            "名詞・不可算",
+            "bringsの主語"
+          ],
+          [
+            "brings",
+            "bring",
+            "もたらす",
+            "動詞・現在3人称単数",
+            "前半の述語"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "profitを限定"
+          ],
+          [
+            "profit",
+            "profit",
+            "利益",
+            "名詞・単数",
+            "bringsの目的語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "対照を示す"
+          ],
+          [
+            "mere",
+            "mere",
+            "単なる",
+            "形容詞",
+            "talkを修飾"
+          ],
+          [
+            "talk",
+            "talk",
+            "口先の言葉",
+            "名詞・不可算",
+            "leadsの主語"
+          ],
+          [
+            "leads",
+            "lead",
+            "至らせる",
+            "動詞・現在3人称単数",
+            "後半の述語"
+          ],
+          [
+            "only",
+            "only",
+            "ただ",
+            "副詞",
+            "結果をpovertyだけに限る"
+          ],
+          [
+            "to",
+            "to",
+            "～に",
+            "前置詞",
+            "帰結を導く"
+          ],
+          [
+            "poverty",
+            "poverty",
+            "貧困",
+            "名詞・不可算",
+            "toの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "14:23",
+            "original": "In omni opere erit abundantia; ubi autem verba sunt plurima, ibi frequenter egestas.",
+            "url": "https://ebible.org/latVUC/PRO014.htm",
+            "words": [
+              [
+                "In",
+                "in",
+                "～において",
+                "前置詞・奪格支配",
+                "仕事の領域を導く"
+              ],
+              [
+                "omni",
+                "omnis",
+                "あらゆる",
+                "形容詞・中性単数奪格",
+                "opere を修飾"
+              ],
+              [
+                "opere",
+                "opus",
+                "仕事",
+                "名詞・中性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "erit",
+                "sum",
+                "あるだろう",
+                "直説法未来・3人称単数",
+                "前節の述語"
+              ],
+              [
+                "abundantia",
+                "abundantia",
+                "豊かさが",
+                "名詞・女性単数主格",
+                "erit の主語"
+              ],
+              [
+                "ubi",
+                "ubi",
+                "～するところでは",
+                "接続詞",
+                "場所・場合を表す節を導く"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方",
+                "接続詞",
+                "仕事と口数を対比"
+              ],
+              [
+                "verba",
+                "verbum",
+                "言葉が",
+                "名詞・中性複数主格",
+                "sunt の主語"
+              ],
+              [
+                "sunt",
+                "sum",
+                "～である",
+                "直説法現在・3人称複数",
+                "主語と補語を結ぶ"
+              ],
+              [
+                "plurima",
+                "plurimus",
+                "非常に多い",
+                "形容詞・最上級・中性複数主格",
+                "verba の述語補語"
+              ],
+              [
+                "ibi",
+                "ibi",
+                "そこには",
+                "副詞",
+                "ubi を受ける"
+              ],
+              [
+                "frequenter",
+                "frequenter",
+                "しばしば",
+                "副詞",
+                "貧困が生じる頻度"
+              ],
+              [
+                "egestas",
+                "egestas",
+                "貧困が",
+                "名詞・女性単数主格",
+                "省略された est の主語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Wisdom’s instruction is to fear the LORD, and humility comes before honor.",
+        "ja": "主を畏れることは諭しと知恵。名誉に先立つのは謙遜。\n主を恐れることは知恵の教訓である、謙遜は、栄誉に先だつ。",
+        "grammar": "Wisdom’s の ’s は所有格。to fear は主語 instruction の内容を説明する不定詞。before は何が先に来るかを示す。",
+        "language": "en",
+        "ref": "15:33",
+        "version": "NIV",
+        "source": "箴言 15:33（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+15%3A33&version=NIV",
+        "words": [
+          [
+            "Wisdom’s",
+            "wisdom",
+            "知恵の",
+            "名詞・単数所有格",
+            "instructionを限定"
+          ],
+          [
+            "instruction",
+            "instruction",
+            "教え",
+            "名詞・単数",
+            "前半の主語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "be動詞・現在3人称単数",
+            "主語と不定詞句を結ぶ"
+          ],
+          [
+            "to",
+            "to",
+            "～すること",
+            "不定詞標識",
+            "不定詞fearの標識"
+          ],
+          [
+            "fear",
+            "fear",
+            "畏れる",
+            "動詞・原形",
+            "instructionの内容"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "LORDを限定"
+          ],
+          [
+            "LORD",
+            "Lord",
+            "主",
+            "名詞・単数",
+            "fearの目的語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "二つの節を結ぶ"
+          ],
+          [
+            "humility",
+            "humility",
+            "謙遜",
+            "名詞・不可算",
+            "comesの主語"
+          ],
+          [
+            "comes",
+            "come",
+            "来る",
+            "動詞・現在3人称単数",
+            "後半の述語"
+          ],
+          [
+            "before",
+            "before",
+            "～の前に",
+            "前置詞",
+            "時間的な順序を表す"
+          ],
+          [
+            "honor",
+            "honor",
+            "名誉",
+            "名詞・不可算",
+            "beforeの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "15:33",
+            "original": "Timor Domini disciplina sapientiæ, et gloriam præcedit humilitas.",
+            "url": "https://ebible.org/latVUC/PRO015.htm",
+            "words": [
+              [
+                "Timor",
+                "timor",
+                "畏れは",
+                "名詞・男性単数主格",
+                "省略された est の主語"
+              ],
+              [
+                "Domini",
+                "Dominus",
+                "主への",
+                "名詞・男性単数属格",
+                "timor の対象を示す属格"
+              ],
+              [
+                "disciplina",
+                "disciplina",
+                "教訓である",
+                "名詞・女性単数主格",
+                "timor の述語補語"
+              ],
+              [
+                "sapientiæ",
+                "sapientia",
+                "知恵の",
+                "名詞・女性単数属格",
+                "disciplina を限定"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの節を結ぶ"
+              ],
+              [
+                "gloriam",
+                "gloria",
+                "栄光に",
+                "名詞・女性単数対格",
+                "præcedit の目的語"
+              ],
+              [
+                "præcedit",
+                "præcedo",
+                "先立つ",
+                "直説法現在・3人称単数",
+                "後節の述語"
+              ],
+              [
+                "humilitas",
+                "humilitas",
+                "謙遜が",
+                "名詞・女性単数主格",
+                "præcedit の主語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "The craving of a sluggard will be the death of him, because his hands refuse to work.",
+        "ja": "怠け者は自分の欲望に殺される。彼の手が働くことを拒むからだ。",
+        "grammar": "be the death of … は「～の命取りになる」。because 以下はその理由。refuse to do は「～することを拒む」。",
+        "language": "en",
+        "ref": "21:25",
+        "version": "NIV",
+        "source": "箴言 21:25（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+21%3A25&version=NIV",
+        "words": [
+          [
+            "The",
+            "the",
+            "その",
+            "定冠詞",
+            "cravingを限定"
+          ],
+          [
+            "craving",
+            "craving",
+            "強い欲求",
+            "名詞・単数",
+            "will beの主語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "欲望の持ち主を示す"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "sluggardを限定"
+          ],
+          [
+            "sluggard",
+            "sluggard",
+            "怠け者",
+            "名詞・単数",
+            "ofの目的語"
+          ],
+          [
+            "will",
+            "will",
+            "～だろう",
+            "助動詞・現在",
+            "beに将来的な帰結を添える"
+          ],
+          [
+            "be",
+            "be",
+            "～である",
+            "動詞・原形",
+            "主語とdeathを結ぶ"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "deathを限定"
+          ],
+          [
+            "death",
+            "death",
+            "死",
+            "名詞・不可算",
+            "主格補語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "命を失う人を示す"
+          ],
+          [
+            "him",
+            "he",
+            "彼を",
+            "人称代名詞・目的格",
+            "sluggardを受ける"
+          ],
+          [
+            "because",
+            "because",
+            "なぜなら",
+            "従属接続詞",
+            "理由の節を導く"
+          ],
+          [
+            "his",
+            "he",
+            "彼の",
+            "所有限定詞",
+            "handsを限定"
+          ],
+          [
+            "hands",
+            "hand",
+            "手",
+            "名詞・複数",
+            "refuseの主語"
+          ],
+          [
+            "refuse",
+            "refuse",
+            "拒む",
+            "動詞・直説法現在",
+            "理由節の述語"
+          ],
+          [
+            "to",
+            "to",
+            "～すること",
+            "不定詞標識",
+            "不定詞の標識"
+          ],
+          [
+            "work",
+            "work",
+            "働く",
+            "動詞・原形",
+            "拒まれる行為を表す"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "21:25",
+            "original": "Desideria occidunt pigrum: noluerunt enim quidquam manus ejus operari.",
+            "url": "https://ebible.org/latVUC/PRO021.htm",
+            "words": [
+              [
+                "Desideria",
+                "desiderium",
+                "欲望が",
+                "名詞・中性複数主格",
+                "occidunt の主語"
+              ],
+              [
+                "occidunt",
+                "occido",
+                "殺す",
+                "直説法現在・3人称複数",
+                "前節の述語"
+              ],
+              [
+                "pigrum",
+                "piger",
+                "怠け者を",
+                "形容詞の名詞的用法・男性単数対格",
+                "occidunt の目的語"
+              ],
+              [
+                "noluerunt",
+                "nolo",
+                "欲しなかった",
+                "直説法完了能動・3人称複数",
+                "不定詞 operari を取る"
+              ],
+              [
+                "enim",
+                "enim",
+                "なぜなら",
+                "接続詞",
+                "前節の理由を導く"
+              ],
+              [
+                "quidquam",
+                "quisquam",
+                "何一つ",
+                "不定代名詞・中性単数対格",
+                "operari の目的語"
+              ],
+              [
+                "manus",
+                "manus",
+                "両手が",
+                "名詞・女性複数主格",
+                "noluerunt の主語"
+              ],
+              [
+                "ejus",
+                "is",
+                "彼の",
+                "指示代名詞・単数属格",
+                "怠け者を指し manus にかかる"
+              ],
+              [
+                "operari",
+                "operor",
+                "働くことを",
+                "形式受動態・現在不定詞",
+                "noluerunt の補語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Do not make friends with a hot-tempered person, do not associate with one easily angered,\nor you may learn their ways and get yourself ensnared.",
+        "ja": "怒りやすい者の友になるな。激しやすい者と交わるな。\n彼らの道に親しんであなたの魂を罠に落としてはならない。",
+        "grammar": "one easily angered は one (who is) easily angered の意。may は learn と get に共通する。get yourself ensnared では過去分詞が落ち込む結果を表す。",
+        "language": "en",
+        "ref": "22:24-25",
+        "version": "NIV",
+        "source": "箴言 22:24-25（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A24-25&version=NIV",
+        "words": [
+          [
+            "Do",
+            "do",
+            "否定を作る",
+            "助動詞・現在",
+            "否定命令を作る"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "makeを否定"
+          ],
+          [
+            "make",
+            "make",
+            "作る",
+            "動詞・原形",
+            "friendsと成句を作る"
+          ],
+          [
+            "friends",
+            "friend",
+            "友達",
+            "名詞・複数",
+            "make friendsの目的語"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "友になる相手を示す"
+          ],
+          [
+            "a",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "personを限定"
+          ],
+          [
+            "hot-tempered",
+            "hot-tempered",
+            "怒りっぽい",
+            "形容詞",
+            "personを修飾"
+          ],
+          [
+            "person",
+            "person",
+            "人",
+            "名詞・単数",
+            "withの目的語"
+          ],
+          [
+            "do",
+            "do",
+            "否定を作る",
+            "助動詞・現在",
+            "否定命令を作る"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "associateを否定"
+          ],
+          [
+            "associate",
+            "associate",
+            "交際する",
+            "動詞・原形",
+            "第2の禁止の動詞"
+          ],
+          [
+            "with",
+            "with",
+            "～と共に",
+            "前置詞",
+            "交際相手を示す"
+          ],
+          [
+            "one",
+            "one",
+            "そのような人",
+            "代名詞",
+            "personの代用語"
+          ],
+          [
+            "easily",
+            "easily",
+            "容易に",
+            "副詞",
+            "angeredを修飾"
+          ],
+          [
+            "angered",
+            "anger",
+            "怒らされた",
+            "過去分詞",
+            "oneを後ろから修飾"
+          ],
+          [
+            "or",
+            "or",
+            "さもないと",
+            "等位接続詞",
+            "望ましくない帰結を導く"
+          ],
+          [
+            "you",
+            "you",
+            "あなたは",
+            "人称代名詞",
+            "may learnの主語"
+          ],
+          [
+            "may",
+            "may",
+            "～するおそれがある",
+            "助動詞・現在",
+            "learnとgetに可能性を添える"
+          ],
+          [
+            "learn",
+            "learn",
+            "身につける",
+            "動詞・原形",
+            "waysを目的語に取る"
+          ],
+          [
+            "their",
+            "they",
+            "彼らの",
+            "所有限定詞",
+            "waysを限定"
+          ],
+          [
+            "ways",
+            "way",
+            "流儀",
+            "名詞・複数",
+            "learnの目的語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "learnとgetを並列"
+          ],
+          [
+            "get",
+            "get",
+            "～の状態にする",
+            "動詞・原形",
+            "目的語と補語を取る"
+          ],
+          [
+            "yourself",
+            "yourself",
+            "自分自身を",
+            "再帰代名詞",
+            "目的語、主語youと同じ人"
+          ],
+          [
+            "ensnared",
+            "ensnare",
+            "罠にかけられた",
+            "過去分詞",
+            "yourselfの結果状態を示す補語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "22:24-25",
+            "original": "24　Noli esse amicus homini iracundo, neque ambules cum viro furioso:\n25　ne forte discas semitas ejus, et sumas scandalum animæ tuæ.",
+            "url": "https://ebible.org/latVUC/PRO022.htm",
+            "words": [
+              [
+                "Noli",
+                "nolo",
+                "～するな",
+                "命令法現在能動・2人称単数",
+                "esse と禁止を作る"
+              ],
+              [
+                "esse",
+                "sum",
+                "～であること",
+                "動詞・現在能動不定詞",
+                "noli に続く不定詞"
+              ],
+              [
+                "amicus",
+                "amicus",
+                "友に",
+                "名詞・男性単数主格",
+                "esse の述語補語"
+              ],
+              [
+                "homini",
+                "homo",
+                "人の",
+                "名詞・男性単数与格",
+                "amicus が取る関係の与格"
+              ],
+              [
+                "iracundo",
+                "iracundus",
+                "怒りっぽい",
+                "形容詞・男性単数与格",
+                "homini を修飾"
+              ],
+              [
+                "neque",
+                "neque",
+                "また～するな",
+                "接続詞",
+                "否定の命令を並べる"
+              ],
+              [
+                "ambules",
+                "ambulo",
+                "歩く",
+                "接続法現在能動・2人称単数",
+                "禁止を示す述語"
+              ],
+              [
+                "cum",
+                "cum",
+                "～と共に",
+                "前置詞・奪格支配",
+                "同行者を導く"
+              ],
+              [
+                "viro",
+                "vir",
+                "男",
+                "名詞・男性単数奪格",
+                "cum の目的語"
+              ],
+              [
+                "furioso",
+                "furiosus",
+                "激しやすい",
+                "形容詞・男性単数奪格",
+                "viro を修飾"
+              ],
+              [
+                "ne",
+                "ne",
+                "～しないように",
+                "接続詞",
+                "否定の目的節を導く"
+              ],
+              [
+                "forte",
+                "forte",
+                "ひょっとして",
+                "副詞",
+                "discas を修飾"
+              ],
+              [
+                "discas",
+                "disco",
+                "覚える",
+                "接続法現在能動・2人称単数",
+                "ne 節の述語"
+              ],
+              [
+                "semitas",
+                "semita",
+                "道を",
+                "名詞・女性複数対格",
+                "discas の目的語"
+              ],
+              [
+                "ejus",
+                "is",
+                "彼の",
+                "指示代名詞・単数属格",
+                "semitas を限定"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの動詞を結ぶ"
+              ],
+              [
+                "sumas",
+                "sumo",
+                "引き受ける",
+                "接続法現在能動・2人称単数",
+                "discas と並ぶ"
+              ],
+              [
+                "scandalum",
+                "scandalum",
+                "つまずきのもとを",
+                "名詞・中性単数対格",
+                "sumas の目的語"
+              ],
+              [
+                "animæ",
+                "anima",
+                "魂に",
+                "名詞・女性単数与格",
+                "不利益を受ける対象"
+              ],
+              [
+                "tuæ",
+                "tuus",
+                "あなたの",
+                "所有形容詞・女性単数与格",
+                "animæ を修飾"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Let someone else praise you, and not your own mouth; an outsider, and not your own lips.",
+        "ja": "自分の口で自分をほめず、他人にほめてもらえ。自分の唇でではなく、異邦人にほめてもらえ。",
+        "grammar": "let＋人＋動詞原形で「人に～させよ」。セミコロン以降には let … praise you が省略されている。someone else と an outsider が対応する。",
+        "language": "en",
+        "ref": "27:2",
+        "version": "NIV",
+        "source": "箴言 27:2（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+27%3A2&version=NIV",
+        "words": [
+          [
+            "Let",
+            "let",
+            "～させる",
+            "動詞・原形",
+            "許容を表す命令形"
+          ],
+          [
+            "someone",
+            "someone",
+            "だれか",
+            "代名詞",
+            "letの目的語・praiseの意味上の主語"
+          ],
+          [
+            "else",
+            "else",
+            "ほかの",
+            "副詞",
+            "someoneを後ろから限定"
+          ],
+          [
+            "praise",
+            "praise",
+            "ほめる",
+            "動詞・原形",
+            "letに続く原形"
+          ],
+          [
+            "you",
+            "you",
+            "あなたを",
+            "人称代名詞",
+            "praiseの目的語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "ほめる主体の対照を導く"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "自分の口を除く"
+          ],
+          [
+            "your",
+            "you",
+            "あなたの",
+            "所有限定詞",
+            "mouthを限定"
+          ],
+          [
+            "own",
+            "own",
+            "自身の",
+            "形容詞",
+            "mouthを強調"
+          ],
+          [
+            "mouth",
+            "mouth",
+            "口",
+            "名詞・単数",
+            "除外されるほめ手"
+          ],
+          [
+            "an",
+            "a",
+            "ある",
+            "不定冠詞・単数",
+            "outsiderを限定"
+          ],
+          [
+            "outsider",
+            "outsider",
+            "他人",
+            "名詞・単数",
+            "省略されたpraiseの意味上の主語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "ほめる主体の対照を導く"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "自分の唇を除く"
+          ],
+          [
+            "your",
+            "you",
+            "あなたの",
+            "所有限定詞",
+            "lipsを限定"
+          ],
+          [
+            "own",
+            "own",
+            "自身の",
+            "形容詞",
+            "lipsを強調"
+          ],
+          [
+            "lips",
+            "lip",
+            "唇",
+            "名詞・複数",
+            "除外されるほめ手"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "27:2",
+            "original": "Laudet te alienus, et non os tuum; extraneus, et non labia tua.",
+            "url": "https://ebible.org/latVUC/PRO027.htm",
+            "words": [
+              [
+                "Laudet",
+                "laudo",
+                "ほめるがよい",
+                "接続法現在能動・3人称単数",
+                "第三者への命令・勧め"
+              ],
+              [
+                "te",
+                "tu",
+                "あなたを",
+                "人称代名詞・単数対格",
+                "laudet の目的語"
+              ],
+              [
+                "alienus",
+                "alienus",
+                "他人が",
+                "形容詞の名詞的用法・男性単数主格",
+                "laudet の主語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "並列を示す"
+              ],
+              [
+                "non",
+                "non",
+                "～でなく",
+                "否定副詞",
+                "次の主語を否定"
+              ],
+              [
+                "os",
+                "os",
+                "口が",
+                "名詞・中性単数主格",
+                "省略された laudet の主語"
+              ],
+              [
+                "tuum",
+                "tuus",
+                "あなたの",
+                "所有形容詞・中性単数主格",
+                "os を修飾"
+              ],
+              [
+                "extraneus",
+                "extraneus",
+                "よその人が",
+                "形容詞の名詞的用法・男性単数主格",
+                "省略された laudet の主語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "並列を示す"
+              ],
+              [
+                "non",
+                "non",
+                "～でなく",
+                "否定副詞",
+                "次の主語を否定"
+              ],
+              [
+                "labia",
+                "labium",
+                "唇が",
+                "名詞・中性複数主格",
+                "省略された「ほめる」の主語"
+              ],
+              [
+                "tua",
+                "tuus",
+                "あなたの",
+                "所有形容詞・中性複数主格",
+                "labia を修飾"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "As iron sharpens iron, so one person sharpens another.",
+        "ja": "鉄は鉄をもって研磨する。人はその友によって研磨される。",
+        "grammar": "As …, so … の相関表現。「鉄が鉄を研ぐように、人も他の人を研ぐ」。二度の sharpens は三人称単数現在。",
+        "language": "en",
+        "ref": "27:17",
+        "version": "NIV",
+        "source": "箴言 27:17（NIV）",
+        "date": "複数の時代の格言集を編集。最終形は捕囚後とする説がある。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Proverbs+27%3A17&version=NIV",
+        "words": [
+          [
+            "As",
+            "as",
+            "～するように",
+            "従属接続詞",
+            "比較の節を導く"
+          ],
+          [
+            "iron",
+            "iron",
+            "鉄",
+            "名詞・不可算",
+            "前半の主語"
+          ],
+          [
+            "sharpens",
+            "sharpen",
+            "研ぐ",
+            "動詞・現在3人称単数",
+            "比喩の節の動詞"
+          ],
+          [
+            "iron",
+            "iron",
+            "鉄",
+            "名詞・不可算",
+            "sharpensの目的語"
+          ],
+          [
+            "so",
+            "so",
+            "そのように",
+            "副詞",
+            "as節に呼応"
+          ],
+          [
+            "one",
+            "one",
+            "一人",
+            "代名詞",
+            "personを数量で限定"
+          ],
+          [
+            "person",
+            "person",
+            "人",
+            "名詞・単数",
+            "後半の主語"
+          ],
+          [
+            "sharpens",
+            "sharpen",
+            "研ぐ",
+            "動詞・現在3人称単数",
+            "後半の述語"
+          ],
+          [
+            "another",
+            "another",
+            "もう一人",
+            "代名詞",
+            "sharpensの目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "27:17",
+            "original": "Ferrum ferro exacuitur, et homo exacuit faciem amici sui.",
+            "url": "https://ebible.org/latVUC/PRO027.htm",
+            "words": [
+              [
+                "Ferrum",
+                "ferrum",
+                "鉄は",
+                "名詞・中性単数主格",
+                "exacuitur の主語"
+              ],
+              [
+                "ferro",
+                "ferrum",
+                "鉄によって",
+                "名詞・中性単数奪格",
+                "手段の奪格"
+              ],
+              [
+                "exacuitur",
+                "exacuo",
+                "研がれる",
+                "直説法現在受動・3人称単数",
+                "前節の述語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの節を結ぶ"
+              ],
+              [
+                "homo",
+                "homo",
+                "人は",
+                "名詞・男性単数主格",
+                "exacuit の主語"
+              ],
+              [
+                "exacuit",
+                "exacuo",
+                "研ぐ",
+                "直説法現在・3人称単数",
+                "後節の述語"
+              ],
+              [
+                "faciem",
+                "facies",
+                "顔を",
+                "名詞・女性単数対格",
+                "exacuit の目的語"
+              ],
+              [
+                "amici",
+                "amicus",
+                "友の",
+                "名詞・男性単数属格",
+                "faciem にかかる"
+              ],
+              [
+                "sui",
+                "suus",
+                "自分の",
+                "再帰所有形容詞・男性単数属格",
+                "amici を修飾。所有者は homo"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "collection": "聖書",
+    "testament": "旧約聖書",
+    "canonOrder": 2
+  }
+]
