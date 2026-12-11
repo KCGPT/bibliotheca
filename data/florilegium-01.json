@@ -1,0 +1,3857 @@
+[
+  {
+    "id": "isaiah",
+    "name": "聖書「イザヤ書」",
+    "collection": "聖書",
+    "native": "Isaiah",
+    "genre": "宗教",
+    "year": -750,
+    "dates": "前8世紀以降、段階的に成立",
+    "quotes": [
+      {
+        "original": "They will beat their swords into plowshares and their spears into pruning hooks.",
+        "ja": "彼らは剣を打ち直して鋤先にし、槍を打ち直して刈り込み鎌にする。",
+        "grammar": "beat A into B は「Aを打ってBに作り変える」。and の後ろは will beat を補って読む。",
+        "language": "en",
+        "ref": "2:4",
+        "version": "NIV（対応部分）",
+        "source": "イザヤ書 2:4（NIV（対応部分））",
+        "date": "前8世紀以降に段階的に成立。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Isaiah+2:4&version=NIV",
+        "words": [
+          [
+            "They",
+            "they",
+            "彼らは",
+            "人称代名詞・主格複数",
+            "文の主語"
+          ],
+          [
+            "will",
+            "will",
+            "～するだろう",
+            "助動詞",
+            "予告を表す"
+          ],
+          [
+            "beat",
+            "beat",
+            "打つ",
+            "他動詞・原形",
+            "剣と槍を鍛え直す動作"
+          ],
+          [
+            "their",
+            "their",
+            "彼らの",
+            "所有限定詞",
+            "swords を限定"
+          ],
+          [
+            "swords",
+            "sword",
+            "剣",
+            "名詞・複数",
+            "beat の目的語"
+          ],
+          [
+            "into",
+            "into",
+            "～へと",
+            "前置詞",
+            "変化の結果を導く"
+          ],
+          [
+            "plowshares",
+            "plowshare",
+            "鋤先",
+            "名詞・複数",
+            "変化後の道具"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "二つの変化を並べる"
+          ],
+          [
+            "their",
+            "their",
+            "彼らの",
+            "所有限定詞",
+            "spears を限定"
+          ],
+          [
+            "spears",
+            "spear",
+            "槍",
+            "名詞・複数",
+            "省略された beat の目的語"
+          ],
+          [
+            "into",
+            "into",
+            "～へと",
+            "前置詞",
+            "槍の変化後の形を導く"
+          ],
+          [
+            "pruning",
+            "prune",
+            "剪定用の",
+            "動詞の -ing 形・名詞的用法",
+            "hooks の用途を限定"
+          ],
+          [
+            "hooks",
+            "hook",
+            "鎌・鉤",
+            "名詞・複数",
+            "pruning hooks で刈り込み鎌"
+          ]
+        ],
+        "bookmarkOriginal": "וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתוֹתֵיהֶם לְמַזְמֵרוֹת",
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "2:4",
+            "original": "Et judicabit gentes, et arguet populos multos; et conflabunt gladios suos in vomeres, et lanceas suas in falces. Non levabit gens contra gentem gladium, nec exercebuntur ultra ad prælium.",
+            "url": "https://ebible.org/latVUC/ISA002.htm",
+            "words": [
+              [
+                "Et",
+                "et",
+                "そして",
+                "接続詞",
+                "前節からつなぐ"
+              ],
+              [
+                "judicabit",
+                "judico",
+                "裁くであろう",
+                "直説法未来・3人称単数",
+                "神の行為を述べる"
+              ],
+              [
+                "gentes",
+                "gens",
+                "諸国民を",
+                "名詞・女性複数対格",
+                "judicabit の目的語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの動詞を結ぶ"
+              ],
+              [
+                "arguet",
+                "arguo",
+                "戒めるであろう",
+                "直説法未来・3人称単数",
+                "主語は神"
+              ],
+              [
+                "populos",
+                "populus",
+                "民を",
+                "名詞・男性複数対格",
+                "arguet の目的語"
+              ],
+              [
+                "multos",
+                "multus",
+                "多くの",
+                "形容詞・男性複数対格",
+                "populos を修飾"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "次の節を導く"
+              ],
+              [
+                "conflabunt",
+                "conflo",
+                "溶かして作り直すだろう",
+                "直説法未来・3人称複数",
+                "諸国民の行為を述べる"
+              ],
+              [
+                "gladios",
+                "gladius",
+                "剣を",
+                "名詞・男性複数対格",
+                "conflabunt の目的語"
+              ],
+              [
+                "suos",
+                "suus",
+                "自分たちの",
+                "再帰所有形容詞・男性複数対格",
+                "gladios を修飾"
+              ],
+              [
+                "in",
+                "in",
+                "～へと",
+                "前置詞・対格支配",
+                "変化の結果を導く"
+              ],
+              [
+                "vomeres",
+                "vomer",
+                "鋤の刃に",
+                "名詞・男性複数対格",
+                "in の目的語"
+              ],
+              [
+                "et",
+                "et",
+                "また",
+                "接続詞",
+                "二つの変化を並列"
+              ],
+              [
+                "lanceas",
+                "lancea",
+                "槍を",
+                "名詞・女性複数対格",
+                "省略された conflabunt の目的語"
+              ],
+              [
+                "suas",
+                "suus",
+                "自分たちの",
+                "再帰所有形容詞・女性複数対格",
+                "lanceas を修飾"
+              ],
+              [
+                "in",
+                "in",
+                "～へと",
+                "前置詞・対格支配",
+                "変化の結果を導く"
+              ],
+              [
+                "falces",
+                "falx",
+                "鎌に",
+                "名詞・女性複数対格",
+                "in の目的語"
+              ],
+              [
+                "Non",
+                "non",
+                "～ない",
+                "否定副詞",
+                "levabit を否定"
+              ],
+              [
+                "levabit",
+                "levo",
+                "振り上げるだろう",
+                "直説法未来・3人称単数",
+                "後半の述語"
+              ],
+              [
+                "gens",
+                "gens",
+                "民族は",
+                "名詞・女性単数主格",
+                "levabit の主語"
+              ],
+              [
+                "contra",
+                "contra",
+                "～に対して",
+                "前置詞・対格支配",
+                "敵対する対象を示す"
+              ],
+              [
+                "gentem",
+                "gens",
+                "民族",
+                "名詞・女性単数対格",
+                "contra の目的語"
+              ],
+              [
+                "gladium",
+                "gladius",
+                "剣を",
+                "名詞・男性単数対格",
+                "levabit の目的語"
+              ],
+              [
+                "nec",
+                "nec",
+                "また～ない",
+                "接続詞",
+                "否定の節を並列"
+              ],
+              [
+                "exercebuntur",
+                "exerceo",
+                "訓練を受けるだろう",
+                "直説法未来受動・3人称複数",
+                "戦いの訓練を表す"
+              ],
+              [
+                "ultra",
+                "ultra",
+                "これ以上",
+                "副詞",
+                "否定とともに「もはや～ない」"
+              ],
+              [
+                "ad",
+                "ad",
+                "～のために",
+                "前置詞・対格支配",
+                "訓練の目的を示す"
+              ],
+              [
+                "prælium",
+                "prælium",
+                "戦い",
+                "名詞・中性単数対格",
+                "ad の目的語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "This is what the Sovereign LORD, the Holy One of Israel, says:\n“In repentance and rest is your salvation,\nin quietness and trust is your strength,\nbut you would have none of it.”",
+        "ja": "まことに、イスラエルの聖なる方 わが主なる神は、こう言われた。「お前たちは、立ち帰って 静かにしているならば救われる。安らかに信頼していることにこそ力がある」と。しかし、お前たちはそれを望まなかった。",
+        "grammar": "what … says は「～が言うこと」。the Holy One of Israel は the Sovereign LORD の同格。並行する二つの in 句を前に出し、それぞれ主語 salvation・strength を後置した。would have none of it は「どうしても受け入れようとしなかった」。",
+        "language": "en",
+        "ref": "30:15",
+        "version": "NIV",
+        "source": "イザヤ書 30:15（NIV）",
+        "date": "前8世紀以降に段階的に成立。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Isaiah+30%3A15&version=NIV",
+        "words": [
+          [
+            "This",
+            "this",
+            "これ",
+            "指示代名詞",
+            "導入文の主語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "be動詞・現在3人称単数",
+            "主語とwhat節を結ぶ"
+          ],
+          [
+            "what",
+            "what",
+            "～すること",
+            "先行詞を含む関係代名詞",
+            "saysの目的語を含む関係詞"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "LORDを限定"
+          ],
+          [
+            "Sovereign",
+            "sovereign",
+            "主権をもつ",
+            "形容詞",
+            "LORDを修飾"
+          ],
+          [
+            "LORD",
+            "Lord",
+            "主",
+            "名詞・単数",
+            "saysの主語"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "Holy Oneを限定"
+          ],
+          [
+            "Holy",
+            "holy",
+            "聖なる",
+            "形容詞",
+            "Oneを修飾"
+          ],
+          [
+            "One",
+            "one",
+            "方",
+            "代名詞・単数",
+            "LORDと同格の呼称"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "聖なる方の属する民を示す"
+          ],
+          [
+            "Israel",
+            "Israel",
+            "イスラエル",
+            "固有名詞",
+            "ofの目的語"
+          ],
+          [
+            "says",
+            "say",
+            "言われる",
+            "動詞・現在3人称単数",
+            "what節の述語"
+          ],
+          [
+            "In",
+            "in",
+            "～の中に",
+            "前置詞",
+            "救いのありかを示す"
+          ],
+          [
+            "repentance",
+            "repentance",
+            "立ち帰り",
+            "名詞・不可算",
+            "inの目的語の一部"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "repentanceとrestを結ぶ"
+          ],
+          [
+            "rest",
+            "rest",
+            "安息",
+            "名詞・不可算",
+            "inの目的語の一部"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "be動詞・現在3人称単数",
+            "主語salvationに先立つ動詞"
+          ],
+          [
+            "your",
+            "you",
+            "あなたの",
+            "所有限定詞",
+            "salvationを限定"
+          ],
+          [
+            "salvation",
+            "salvation",
+            "救い",
+            "名詞・不可算",
+            "倒置された主語"
+          ],
+          [
+            "in",
+            "in",
+            "～の中に",
+            "前置詞",
+            "力のありかを示す"
+          ],
+          [
+            "quietness",
+            "quietness",
+            "静けさ",
+            "名詞・不可算",
+            "inの目的語の一部"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "quietnessとtrustを結ぶ"
+          ],
+          [
+            "trust",
+            "trust",
+            "信頼",
+            "名詞・不可算",
+            "inの目的語の一部"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "be動詞・現在3人称単数",
+            "主語strengthに先立つ動詞"
+          ],
+          [
+            "your",
+            "you",
+            "あなたの",
+            "所有限定詞",
+            "strengthを限定"
+          ],
+          [
+            "strength",
+            "strength",
+            "力",
+            "名詞・不可算",
+            "倒置された主語"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "拒絶との対照を示す"
+          ],
+          [
+            "you",
+            "you",
+            "あなたは",
+            "人称代名詞",
+            "最後の節の主語"
+          ],
+          [
+            "would",
+            "will",
+            "～しようとした",
+            "法助動詞・過去形",
+            "過去の態度・意志を表す"
+          ],
+          [
+            "have",
+            "have",
+            "受け入れる",
+            "動詞・原形",
+            "noneを目的語に取る"
+          ],
+          [
+            "none",
+            "none",
+            "何一つ～ない",
+            "代名詞",
+            "haveの目的語"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "拒む対象を導く"
+          ],
+          [
+            "it",
+            "it",
+            "それ",
+            "代名詞",
+            "勧めの内容を指す"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "30:15",
+            "original": "Quia hæc dicit Dominus Deus, Sanctus Israël: Si revertamini et quiescatis, salvi eritis; in silentio et in spe erit fortitudo vestra. Et noluistis,",
+            "url": "https://ebible.org/latVUC/ISA030.htm",
+            "words": [
+              [
+                "Quia",
+                "quia",
+                "というのも",
+                "接続詞",
+                "理由の説明を導く"
+              ],
+              [
+                "hæc",
+                "hic",
+                "これらのことを",
+                "指示代名詞・中性複数対格",
+                "dicit の目的語"
+              ],
+              [
+                "dicit",
+                "dico",
+                "言われる",
+                "直説法現在・3人称単数",
+                "引用を導く述語"
+              ],
+              [
+                "Dominus",
+                "Dominus",
+                "主は",
+                "名詞・男性単数主格",
+                "dicit の主語"
+              ],
+              [
+                "Deus",
+                "Deus",
+                "神",
+                "名詞・男性単数主格",
+                "Dominus と同格"
+              ],
+              [
+                "Sanctus",
+                "sanctus",
+                "聖なる方",
+                "形容詞の名詞的用法・男性単数主格",
+                "Dominus Deus と同格"
+              ],
+              [
+                "Israël",
+                "Israël",
+                "イスラエルの",
+                "固有名詞・不変化（属格相当）",
+                "Sanctus を限定"
+              ],
+              [
+                "Si",
+                "si",
+                "もし",
+                "接続詞",
+                "条件節を導く"
+              ],
+              [
+                "revertamini",
+                "revertor",
+                "立ち帰るなら",
+                "形式受動態・接続法現在2人称複数",
+                "条件節の述語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの条件を結ぶ"
+              ],
+              [
+                "quiescatis",
+                "quiesco",
+                "安らぐなら",
+                "接続法現在能動・2人称複数",
+                "revertamini と並列"
+              ],
+              [
+                "salvi",
+                "salvus",
+                "救われた状態に",
+                "形容詞・男性複数主格",
+                "eritis の述語補語"
+              ],
+              [
+                "eritis",
+                "sum",
+                "～となるだろう",
+                "直説法未来・2人称複数",
+                "条件に対応する帰結"
+              ],
+              [
+                "in",
+                "in",
+                "～のうちに",
+                "前置詞・奪格支配",
+                "力のよりどころを導く"
+              ],
+              [
+                "silentio",
+                "silentium",
+                "静けさ",
+                "名詞・中性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "et",
+                "et",
+                "そして",
+                "接続詞",
+                "二つの前置詞句を結ぶ"
+              ],
+              [
+                "in",
+                "in",
+                "～のうちに",
+                "前置詞・奪格支配",
+                "第二のよりどころを導く"
+              ],
+              [
+                "spe",
+                "spes",
+                "希望",
+                "名詞・女性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "erit",
+                "sum",
+                "あるだろう",
+                "直説法未来・3人称単数",
+                "後半の述語"
+              ],
+              [
+                "fortitudo",
+                "fortitudo",
+                "力が",
+                "名詞・女性単数主格",
+                "erit の主語"
+              ],
+              [
+                "vestra",
+                "vester",
+                "あなたがたの",
+                "所有形容詞・女性単数主格",
+                "fortitudo を修飾"
+              ],
+              [
+                "Et",
+                "et",
+                "それなのに",
+                "接続詞",
+                "応答を前の言葉に続ける"
+              ],
+              [
+                "noluistis",
+                "nolo",
+                "あなたがたは望まなかった",
+                "直説法完了能動・2人称複数",
+                "人々の拒否を示す"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "testament": "旧約聖書",
+    "canonOrder": 6
+  },
+  {
+    "id": "confucius",
+    "name": "孔子",
+    "native": "孔丘 · Kǒng Qiū",
+    "genre": "思想",
+    "year": -551,
+    "dates": "前551年頃 – 前479年（月日には異説）",
+    "quotes": [
+      {
+        "original": "君子欲訥於言而敏於行。",
+        "ja": "君子は、言葉には慎み深く、行いには機敏でありたいと願う。",
+        "grammar": "欲は後続する二つの述語をまとめて受ける。「訥於言」と「敏於行」が而を挟んで対になり、於はそれぞれ「～の点で」という範囲を示す。",
+        "source": "『論語』里仁篇 第24章",
+        "date": "前5～前3世紀頃に段階的に編纂",
+        "url": "https://ctext.org/analects/li-ren"
+      },
+      {
+        "original": "君子恥其言而過其行。",
+        "ja": "君子は、自分の言葉が実際の行いを越えることを恥じる。",
+        "grammar": "恥は「～を恥じる」。二つの其はともに君子自身を指す。ここでは「其言が其行を過ぐ」と読み、言行の開きを恥じる意に取る。異なる訓読もある。",
+        "source": "『論語』憲問篇「君子恥其言」章",
+        "date": "前5～前3世紀頃に段階的に編纂",
+        "url": "https://ctext.org/analects/xian-wen"
+      },
+      {
+        "original": "先行其言而後從之。",
+        "ja": "まず言おうとすることを実行し、そのあとで言葉を行いに従わせる。",
+        "grammar": "先と後が行為の順序を示す。行は動詞、其言はその目的語。之は先に行った事柄を受ける。子貢が君子について問うたのに答えた句。",
+        "source": "『論語』為政篇 第13章",
+        "date": "前5～前3世紀頃に段階的に編纂",
+        "url": "https://ctext.org/analects/wei-zheng"
+      },
+      {
+        "original": "五十而知天命。",
+        "ja": "五十歳で、天が自分に命じたものを知った。",
+        "grammar": "五十の後に年齢を表す語が省かれている。而は年齢とそのとき至った境地を結ぶ。知が動詞、天命が目的語。孔子が自分の生を振り返る一節。",
+        "source": "『論語』為政篇 第4章（抜粋）",
+        "date": "前5～前3世紀頃に段階的に編纂",
+        "url": "https://ctext.org/analects/wei-zheng"
+      }
+    ]
+  },
+  {
+    "id": "plato",
+    "name": "プラトン",
+    "native": "Πλάτων",
+    "genre": "哲学",
+    "year": -428,
+    "dates": "前428/427年頃 – 前348/347年頃",
+    "quotes": [
+      {
+        "original": "ἕωσπερ ἂν ἐμπνέω καὶ οἷός τε ὦ, οὐ μὴ παύσωμαι φιλοσοφῶν",
+        "ja": "息があり、その力がある限り、私は決して哲学することをやめない。",
+        "grammar": "ἕωσπερ ἄν と接続法は「～する限り」。ὦ は εἰμί の接続法一人称単数。οὐ μή とアオリスト接続法 παύσωμαι が未来についての強い否定を示す。φιλοσοφῶν は「やめる」行為を補う現在分詞。",
+        "source": "『ソクラテスの弁明』29d（ソクラテスの発言・抜粋）",
+        "date": "前399年の裁判後、前4世紀前半に成立と推定",
+        "url": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=9&text_id=104"
+      },
+      {
+        "original": "οὐκ ἐκ χρημάτων ἀρετὴ γίγνεται, ἀλλʼ ἐξ ἀρετῆς χρήματα καὶ τὰ ἄλλα ἀγαθὰ τοῖς ἀνθρώποις ἅπαντα καὶ ἰδίᾳ καὶ δημοσίᾳ.",
+        "ja": "富から徳が生じるのではない。徳から富も、ほかのあらゆる善いものも、人々にとって私生活でも公の生活でも生じるのだ。",
+        "grammar": "ἐκ（母音前では ἐξ）と属格が起源を示す。ἀρετή は前半の主語。後半では χρήματα 以下が主語になり、動詞を前半から補う。ἰδίᾳ と δημοσίᾳ は副詞的に対をなす。",
+        "source": "『ソクラテスの弁明』30b（ソクラテスの発言）",
+        "date": "前399年の裁判後、前4世紀前半に成立と推定",
+        "url": "https://texts.alpheios.net/text/urn%3Acts%3AgreekLit%3Atlg0059.tlg002.perseus-grc2/passage/27-31"
+      }
+    ]
+  },
+  {
+    "id": "aristotle",
+    "name": "アリストテレス",
+    "native": "Ἀριστοτέλης",
+    "genre": "哲学",
+    "year": -384,
+    "dates": "前384年 – 前322年（月日不詳）",
+    "quotes": [
+      {
+        "original": "Διὰ γὰρ τὸ θαυμάζειν οἱ ἄνθρωποι καὶ νῦν καὶ τὸ πρῶτον ἤρξαντο φιλοσοφεῖν",
+        "ja": "というのも、人間が哲学し始めたのは、今も、そもそもの初めにも、驚くことによってだからである。",
+        "grammar": "διά と対格は原因。τὸ θαυμάζειν は冠詞で名詞化した不定詞「驚くこと」。ἤρξαντο は ἄρχομαι のアオリスト中動相三人称複数で、φιλοσοφεῖν が何を始めたかを表す。",
+        "source": "『形而上学』第1巻第2章 982b12–13（抜粋）",
+        "date": "前4世紀成立、正確な執筆年は不詳",
+        "url": "https://jurclass.de/jurclass/griechisch/texte/aristot_txt_met_983b%2B982b.html"
+      }
+    ]
+  },
+  {
+    "id": "epicurus",
+    "name": "エピクロス",
+    "native": "Ἐπίκουρος",
+    "genre": "哲学",
+    "year": -341,
+    "dates": "前341年 – 前270年",
+    "quotes": [
+      {
+        "original": "λάθε βιώσας",
+        "ja": "人目につかずに生きよ。",
+        "grammar": "λάθε は λανθάνω「気づかれずにいる」の第二アオリスト命令法・単数。βιώσας は βιόω「生きる」のアオリスト能動分詞・男性単数主格。二語を合わせて「生きることにおいて、人に気づかれずにいよ」。",
+        "source": "エピクロス伝承断片551（Usener版）。プルタルコス『「隠れて生きよ」は正しいか』に伝わる",
+        "date": "格言の発表年不詳。プルタルコスによる伝承は後1～2世紀",
+        "url": "https://api.pageplace.de/preview/DT0400.9789461660190_A36189814/preview-9789461660190_A36189814.pdf"
+      }
+    ]
+  },
+  {
+    "id": "song-of-songs",
+    "name": "聖書「雅歌」",
+    "collection": "聖書",
+    "native": "Song of Songs",
+    "genre": "宗教",
+    "year": -300,
+    "dates": "前4～前3世紀頃に編集との説（作者不詳）",
+    "quotes": [
+      {
+        "original": "Your neck is like an ivory tower.",
+        "ja": "あなたの首は象牙の塔のようだ。",
+        "grammar": "be like の後に比喩の対象を置く。ivory は物質名詞で tower を修飾する。",
+        "language": "en",
+        "ref": "7:4",
+        "version": "NIV（対応部分）",
+        "source": "雅歌 7:4（NIV（対応部分））",
+        "date": "前4～前3世紀頃に編集との説（作者不詳） 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=Song+of+Songs+7:4&version=NIV",
+        "words": [
+          [
+            "Your",
+            "your",
+            "あなたの",
+            "所有限定詞",
+            "neck を限定"
+          ],
+          [
+            "neck",
+            "neck",
+            "首",
+            "名詞・単数",
+            "主語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在三人称単数",
+            "主語と補語を結ぶ"
+          ],
+          [
+            "like",
+            "like",
+            "～のような",
+            "前置詞",
+            "類似の対象を導く"
+          ],
+          [
+            "an",
+            "a",
+            "一つの",
+            "不定冠詞",
+            "ivory tower を限定"
+          ],
+          [
+            "ivory",
+            "ivory",
+            "象牙",
+            "名詞・修飾用法",
+            "tower の素材を表す"
+          ],
+          [
+            "tower",
+            "tower",
+            "塔",
+            "名詞・単数",
+            "like の目的語"
+          ]
+        ],
+        "bookmarkOriginal": "צַוָּארֵךְ כְּמִגְדַּל הַשֵּׁן",
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "7:4",
+            "original": "Collum tuum sicut turris eburnea; oculi tui sicut piscinæ in Hesebon quæ sunt in porta filiæ multitudinis. Nasus tuus sicut turris Libani, quæ respicit contra Damascum.",
+            "url": "https://ebible.org/latVUC/SOL007.htm",
+            "words": [
+              [
+                "Collum",
+                "collum",
+                "首は",
+                "名詞・中性単数主格",
+                "省略された est の主語"
+              ],
+              [
+                "tuum",
+                "tuus",
+                "あなたの",
+                "所有形容詞・中性単数主格",
+                "collum を修飾"
+              ],
+              [
+                "sicut",
+                "sicut",
+                "～のようだ",
+                "比較の接続詞",
+                "比喩を導く"
+              ],
+              [
+                "turris",
+                "turris",
+                "塔",
+                "名詞・女性単数主格",
+                "比較対象"
+              ],
+              [
+                "eburnea",
+                "eburneus",
+                "象牙の",
+                "形容詞・女性単数主格",
+                "turris を修飾"
+              ],
+              [
+                "oculi",
+                "oculus",
+                "目は",
+                "名詞・男性複数主格",
+                "省略された sunt の主語"
+              ],
+              [
+                "tui",
+                "tuus",
+                "あなたの",
+                "所有形容詞・男性複数主格",
+                "oculi を修飾"
+              ],
+              [
+                "sicut",
+                "sicut",
+                "～のようだ",
+                "比較の接続詞",
+                "比喩を導く"
+              ],
+              [
+                "piscinæ",
+                "piscina",
+                "池のよう",
+                "女性名詞・複数主格",
+                "oculi の比較対象"
+              ],
+              [
+                "in",
+                "in",
+                "～にある",
+                "前置詞・奪格支配",
+                "所在地を導く"
+              ],
+              [
+                "Hesebon",
+                "Hesebon",
+                "ヘシュボン",
+                "地名・不変化（奪格相当）",
+                "in の目的語"
+              ],
+              [
+                "quæ",
+                "qui",
+                "それらは",
+                "関係代名詞・女性複数主格",
+                "piscinæ を受け、sunt の主語"
+              ],
+              [
+                "sunt",
+                "sum",
+                "ある",
+                "直説法現在・3人称複数",
+                "関係節の述語"
+              ],
+              [
+                "in",
+                "in",
+                "～の所に",
+                "前置詞・奪格支配",
+                "場所を示す"
+              ],
+              [
+                "porta",
+                "porta",
+                "門",
+                "名詞・女性単数奪格",
+                "in の目的語"
+              ],
+              [
+                "filiæ",
+                "filia",
+                "娘の",
+                "名詞・女性単数属格",
+                "porta を限定"
+              ],
+              [
+                "multitudinis",
+                "multitudo",
+                "群衆の",
+                "名詞・女性単数属格",
+                "filiæ にかかる"
+              ],
+              [
+                "Nasus",
+                "nasus",
+                "鼻は",
+                "名詞・男性単数主格",
+                "省略された est の主語"
+              ],
+              [
+                "tuus",
+                "tuus",
+                "あなたの",
+                "所有形容詞・男性単数主格",
+                "nasus を修飾"
+              ],
+              [
+                "sicut",
+                "sicut",
+                "～のようだ",
+                "比較の接続詞",
+                "比喩を導く"
+              ],
+              [
+                "turris",
+                "turris",
+                "塔",
+                "名詞・女性単数主格",
+                "比較対象"
+              ],
+              [
+                "Libani",
+                "Libanus",
+                "レバノンの",
+                "名詞・男性単数属格",
+                "turris を限定"
+              ],
+              [
+                "quæ",
+                "qui",
+                "それは",
+                "関係代名詞・女性単数主格",
+                "turris を受け、respicit の主語"
+              ],
+              [
+                "respicit",
+                "respicio",
+                "向いている",
+                "直説法現在・3人称単数",
+                "関係節の述語"
+              ],
+              [
+                "contra",
+                "contra",
+                "～の方を",
+                "前置詞・対格支配",
+                "向かう方角を示す"
+              ],
+              [
+                "Damascum",
+                "Damascus",
+                "ダマスコ",
+                "地名・女性単数対格",
+                "contra の目的語"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "testament": "旧約聖書",
+    "canonOrder": 4
+  },
+  {
+    "id": "james",
+    "name": "聖書「ヤコブの手紙」",
+    "collection": "聖書",
+    "native": "Letter of James",
+    "genre": "宗教",
+    "year": 85,
+    "dates": "後1世紀頃（著者・成立年には異説）",
+    "quotes": [
+      {
+        "original": "As the body without the spirit is dead, so faith without deeds is dead.",
+        "ja": "魂のない肉体が死んだものであるように、行いを伴わない信仰は死んだものです。",
+        "grammar": "as A, so B で二つの命題を類比する。without the spirit と without deeds はそれぞれ主語の body と faith を限定する。",
+        "language": "en",
+        "ref": "2:26",
+        "version": "NIV",
+        "source": "ヤコブの手紙 2:26（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+2%3A26&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%202%3A26&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "As",
+            "as",
+            "～するように",
+            "従属接続詞",
+            "so と呼応して比較の基準となる節を導く"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "body",
+            "body",
+            "体",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "without",
+            "without",
+            "～なしに",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "spirit",
+            "spirit",
+            "霊",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "dead",
+            "dead",
+            "死んだ",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "so",
+            "so",
+            "そのように",
+            "副詞",
+            "動作や節に意味を添える"
+          ],
+          [
+            "faith",
+            "faith",
+            "信仰",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "without",
+            "without",
+            "～なしに",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "deeds",
+            "deed",
+            "行い",
+            "名詞・複数",
+            "複数の人・ものを表す名詞句の中心"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "dead",
+            "dead",
+            "死んだ",
+            "形容詞",
+            "状態・性質を表す"
+          ]
+        ],
+        "bookmarkOriginal": "ὥσπερ γὰρ τὸ σῶμα χωρὶς πνεύματος νεκρόν ἐστιν, οὕτως καὶ ἡ πίστις χωρὶς ἔργων νεκρά ἐστιν.",
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "2:26",
+            "original": "Sicut enim corpus sine spiritu mortuum est, ita et fides sine operibus mortua est.",
+            "url": "https://ebible.org/latVUC/JAM002.htm",
+            "words": [
+              [
+                "Sicut",
+                "sicut",
+                "ちょうど～のように",
+                "接続詞",
+                "比較の基準を導く"
+              ],
+              [
+                "enim",
+                "enim",
+                "実に、なぜなら",
+                "後置接続詞",
+                "前文に根拠を添える"
+              ],
+              [
+                "corpus",
+                "corpus",
+                "身体は",
+                "名詞・中性単数主格",
+                "mortuum est の主語"
+              ],
+              [
+                "sine",
+                "sine",
+                "～なしに",
+                "前置詞・奪格支配",
+                "欠けているものを導く"
+              ],
+              [
+                "spiritu",
+                "spiritus",
+                "霊、息",
+                "名詞・男性単数奪格",
+                "sine の目的語"
+              ],
+              [
+                "mortuum",
+                "mortuus",
+                "死んでいる",
+                "形容詞（分詞由来）・中性単数主格",
+                "corpus に一致する補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である、存在する",
+                "動詞・直説法現在3人称単数",
+                "主語の状態または存在を述べる"
+              ],
+              [
+                "ita",
+                "ita",
+                "そのように",
+                "指示副詞",
+                "sicut の比較を受ける"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "fides",
+                "fides",
+                "信仰は",
+                "名詞・女性単数主格",
+                "mortua est の主語"
+              ],
+              [
+                "sine",
+                "sine",
+                "～なしに",
+                "前置詞・奪格支配",
+                "欠けているものを導く"
+              ],
+              [
+                "operibus",
+                "opus",
+                "行い",
+                "名詞・中性複数奪格",
+                "前置詞が支配する名詞"
+              ],
+              [
+                "mortua",
+                "mortuus",
+                "死んでいる",
+                "形容詞（分詞由来）・女性単数主格",
+                "fides に一致する補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である、存在する",
+                "動詞・直説法現在3人称単数",
+                "主語の状態または存在を述べる"
+              ]
+            ]
+          },
+          {
+            "original": "For as the body without the spirit is dead, so faith without works is dead also.",
+            "ja": "魂のない肉体が死んだものであるように、行いを伴わない信仰は死んだものです。",
+            "grammar": "For は先行する議論の理由を示す。as … so … で肉体と信仰を並べる。works は信仰が行為に現れた「わざ・行い」を表す。",
+            "language": "en",
+            "ref": "2:26",
+            "version": "KJV",
+            "source": "ヤコブの手紙 2:26（KJV）",
+            "date": "後1世紀頃。著者・成立年には異説。",
+            "url": "https://www.biblegateway.com/passage/?search=James+2%3A26&version=KJV",
+            "words": [
+              [
+                "For",
+                "for",
+                "なぜなら",
+                "理由を示す接続詞",
+                "前に述べた主張の根拠を導く"
+              ],
+              [
+                "as",
+                "as",
+                "～するように",
+                "従属接続詞",
+                "so と呼応して比較の基準となる節を導く"
+              ],
+              [
+                "the",
+                "the",
+                "その",
+                "冠詞",
+                "直後の名詞句を限定する"
+              ],
+              [
+                "body",
+                "body",
+                "体",
+                "名詞・単数",
+                "名詞句の中心"
+              ],
+              [
+                "without",
+                "without",
+                "～なしに",
+                "前置詞",
+                "後続する名詞句を取り、前置詞句を作る"
+              ],
+              [
+                "the",
+                "the",
+                "その",
+                "冠詞",
+                "直後の名詞句を限定する"
+              ],
+              [
+                "spirit",
+                "spirit",
+                "霊",
+                "名詞・単数",
+                "名詞句の中心"
+              ],
+              [
+                "is",
+                "be",
+                "～である",
+                "動詞・現在3人称単数",
+                "述語を構成する"
+              ],
+              [
+                "dead",
+                "dead",
+                "死んだ",
+                "形容詞",
+                "状態・性質を表す"
+              ],
+              [
+                "so",
+                "so",
+                "そのように",
+                "副詞",
+                "動作や節に意味を添える"
+              ],
+              [
+                "faith",
+                "faith",
+                "信仰",
+                "名詞・単数",
+                "名詞句の中心"
+              ],
+              [
+                "without",
+                "without",
+                "～なしに",
+                "前置詞",
+                "後続する名詞句を取り、前置詞句を作る"
+              ],
+              [
+                "works",
+                "work",
+                "わざ",
+                "名詞・複数",
+                "複数の人・ものを表す名詞句の中心"
+              ],
+              [
+                "is",
+                "be",
+                "～である",
+                "動詞・現在3人称単数",
+                "述語を構成する"
+              ],
+              [
+                "dead",
+                "dead",
+                "死んだ",
+                "形容詞",
+                "状態・性質を表す"
+              ],
+              [
+                "also",
+                "also",
+                "同様に",
+                "副詞",
+                "動作や節に意味を添える"
+              ]
+            ]
+          },
+          {
+            "original": "ὥσπερ γὰρ τὸ σῶμα χωρὶς πνεύματος νεκρόν ἐστιν, οὕτως καὶ ἡ πίστις χωρὶς ἔργων νεκρά ἐστιν.",
+            "ja": "息を欠いた体が死んでいるように、行いを欠いた信仰も死んでいる。",
+            "grammar": "ὥσπερ … οὕτως καί が「ちょうど～のように、同じく…も」と比較する。χωρίς は属格を要求し、πνεύματος は単数、ἔργων は複数。νεκρόν と νεκρά はそれぞれ中性の σῶμα と女性の πίστις に一致する。",
+            "source": "新約聖書『ヤコブの手紙』2章26節（Nestle 1904）",
+            "date": "後1世紀頃。ヤコブ本人の著作とする説と後代の著作とする説がある",
+            "url": "https://biblehub.com/texts/james/2-26.htm",
+            "ref": "2:26",
+            "version": "ギリシア語原文",
+            "language": "grc"
+          }
+        ]
+      },
+      {
+        "original": "In the same way, faith by itself, if it is not accompanied by action, is dead.",
+        "ja": "信仰も同じである。行いを伴わなければ、それだけでは死んでいる。",
+        "grammar": "主節は faith … is dead。最初の is は if 節の受動態を、二つ目は主節の述語を作る。",
+        "language": "en",
+        "ref": "2:17",
+        "version": "NIV（対応部分）",
+        "source": "ヤコブの手紙 2:17（NIV（対応部分））",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+2:17&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%202%3A17&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "In",
+            "in",
+            "～の仕方で",
+            "前置詞",
+            "比較の句を導く"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "way を限定"
+          ],
+          [
+            "same",
+            "same",
+            "同じ",
+            "形容詞",
+            "way を修飾"
+          ],
+          [
+            "way",
+            "way",
+            "仕方",
+            "名詞・単数",
+            "前文との類比を表す"
+          ],
+          [
+            "faith",
+            "faith",
+            "信仰",
+            "名詞",
+            "主節の主語"
+          ],
+          [
+            "by",
+            "by",
+            "～だけで",
+            "前置詞",
+            "by itself を作る"
+          ],
+          [
+            "itself",
+            "itself",
+            "それ自体",
+            "再帰代名詞",
+            "faith を指す"
+          ],
+          [
+            "if",
+            "if",
+            "もし",
+            "従属接続詞",
+            "条件節を導く"
+          ],
+          [
+            "it",
+            "it",
+            "それは",
+            "人称代名詞・主格",
+            "faith を受ける"
+          ],
+          [
+            "is",
+            "be",
+            "～される",
+            "助動詞・現在三人称単数",
+            "accompanied と受動態を作る"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "否定副詞",
+            "伴われることを否定"
+          ],
+          [
+            "accompanied",
+            "accompany",
+            "伴われる",
+            "動詞・過去分詞",
+            "条件節の受動態の中心"
+          ],
+          [
+            "by",
+            "by",
+            "～によって",
+            "前置詞",
+            "伴うものを示す"
+          ],
+          [
+            "action",
+            "action",
+            "行い",
+            "名詞",
+            "by の目的語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在三人称単数",
+            "主節の繋辞"
+          ],
+          [
+            "dead",
+            "dead",
+            "死んだ",
+            "形容詞",
+            "faith の状態を表す補語"
+          ]
+        ],
+        "bookmarkOriginal": "οὕτως καὶ ἡ πίστις, ἐὰν μὴ ἔχῃ ἔργα, νεκρά ἐστιν καθ’ ἑαυτήν.",
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "2:17",
+            "original": "Sic et fides, si non habeat opera, mortua est in semetipsa.",
+            "url": "https://ebible.org/latVUC/JAM002.htm",
+            "words": [
+              [
+                "Sic",
+                "sic",
+                "このように",
+                "副詞",
+                "先行する例を受ける"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "fides",
+                "fides",
+                "信仰は",
+                "名詞・女性単数主格",
+                "mortua est の主語"
+              ],
+              [
+                "si",
+                "si",
+                "もし～なら",
+                "従属接続詞",
+                "条件節を導く"
+              ],
+              [
+                "non",
+                "non",
+                "～ない",
+                "否定副詞",
+                "述語を否定"
+              ],
+              [
+                "habeat",
+                "habeo",
+                "持つ",
+                "動詞・接続法現在能動3人称単数",
+                "si 条件節の述語"
+              ],
+              [
+                "opera",
+                "opus",
+                "行いを",
+                "名詞・中性複数対格",
+                "持つものを示す"
+              ],
+              [
+                "mortua",
+                "mortuus",
+                "死んでいる",
+                "形容詞（分詞由来）・女性単数主格",
+                "fides に一致する補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である、存在する",
+                "動詞・直説法現在3人称単数",
+                "主語の状態または存在を述べる"
+              ],
+              [
+                "in",
+                "in",
+                "～の中で、～に",
+                "前置詞",
+                "場所・状態などを表す句を導く"
+              ],
+              [
+                "semetipsa",
+                "semetipse",
+                "それ自体において",
+                "強意の再帰代名詞・女性単数奪格",
+                "in の目的語で fides を指す"
+              ]
+            ]
+          },
+          {
+            "original": "οὕτως καὶ ἡ πίστις, ἐὰν μὴ ἔχῃ ἔργα, νεκρά ἐστιν καθ’ ἑαυτήν.",
+            "ja": "信仰も同じである。行いを持たなければ、それだけでは死んでいる。",
+            "grammar": "ἐὰν μή と接続法 ἔχῃ が「もし～を持たなければ」。ἔργα は目的語で対格複数。καθ’ ἑαυτήν は κατά と女性単数の再帰代名詞で、信仰を単独で取り出す表現。",
+            "source": "新約聖書『ヤコブの手紙』2章17節（Nestle 1904）",
+            "date": "後1世紀頃。ヤコブ本人の著作とする説と後代の著作とする説がある",
+            "url": "https://www.cnbible.com/texts/james/2-17.htm",
+            "ref": "2:17",
+            "version": "ギリシア語原文",
+            "language": "grc"
+          }
+        ]
+      },
+      {
+        "original": "Show me your faith without deeds, and I will show you my faith by my deeds.",
+        "ja": "行いなしに、あなたの信仰を私に示してください。私は行いによって私の信仰をあなたに示しましょう。",
+        "grammar": "show＋人＋もの の二重目的語構文を繰り返し、without と by を対照させる。",
+        "language": "en",
+        "ref": "2:18",
+        "version": "NIV（対応部分）",
+        "source": "ヤコブの手紙 2:18（NIV（対応部分））",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+2:18&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%202%3A18&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "Show",
+            "show",
+            "示せ",
+            "動詞・命令形",
+            "人に何かを示すことを命じる"
+          ],
+          [
+            "me",
+            "I",
+            "私に",
+            "人称代名詞・目的格",
+            "間接目的語"
+          ],
+          [
+            "your",
+            "your",
+            "あなたの",
+            "所有限定詞",
+            "faith を限定"
+          ],
+          [
+            "faith",
+            "faith",
+            "信仰",
+            "名詞",
+            "直接目的語"
+          ],
+          [
+            "without",
+            "without",
+            "～なしに",
+            "前置詞",
+            "伴わないものを示す"
+          ],
+          [
+            "deeds",
+            "deed",
+            "行い",
+            "名詞・複数",
+            "without の目的語"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "二つの節を結ぶ"
+          ],
+          [
+            "I",
+            "I",
+            "私は",
+            "人称代名詞・主格",
+            "後半の主語"
+          ],
+          [
+            "will",
+            "will",
+            "～しよう",
+            "助動詞",
+            "話者の意志を表す"
+          ],
+          [
+            "show",
+            "show",
+            "示す",
+            "他動詞・原形",
+            "後半の述語"
+          ],
+          [
+            "you",
+            "you",
+            "あなたに",
+            "人称代名詞・目的格",
+            "間接目的語"
+          ],
+          [
+            "my",
+            "my",
+            "私の",
+            "所有限定詞",
+            "faith を限定"
+          ],
+          [
+            "faith",
+            "faith",
+            "信仰",
+            "名詞",
+            "直接目的語"
+          ],
+          [
+            "by",
+            "by",
+            "～によって",
+            "前置詞",
+            "信仰を示す手段を導く"
+          ],
+          [
+            "my",
+            "my",
+            "私の",
+            "所有限定詞",
+            "deeds を限定"
+          ],
+          [
+            "deeds",
+            "deed",
+            "行い",
+            "名詞・複数",
+            "by の目的語"
+          ]
+        ],
+        "bookmarkOriginal": "δεῖξόν μοι τὴν πίστιν σου χωρὶς τῶν ἔργων, κἀγώ σοι δείξω ἐκ τῶν ἔργων μου τὴν πίστιν.",
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "2:18",
+            "original": "Sed dicet quis: Tu fidem habes, et ego opera habeo: ostende mihi fidem tuam sine operibus: et ego ostendam tibi ex operibus fidem meam.",
+            "url": "https://ebible.org/latVUC/JAM002.htm",
+            "words": [
+              [
+                "Sed",
+                "sed",
+                "しかし、むしろ",
+                "等位接続詞",
+                "前後の内容を対比"
+              ],
+              [
+                "dicet",
+                "dico",
+                "言うだろう",
+                "動詞・直説法未来能動3人称単数",
+                "発言を導く"
+              ],
+              [
+                "quis",
+                "quis",
+                "だれか、何か",
+                "不定代名詞・男性単数主格",
+                "不特定の主語を表す"
+              ],
+              [
+                "Tu",
+                "tu",
+                "あなたは",
+                "人称代名詞・2人称単数主格",
+                "ego と対比される主語"
+              ],
+              [
+                "fidem",
+                "fides",
+                "信仰を",
+                "名詞・女性単数対格",
+                "動詞の直接目的語"
+              ],
+              [
+                "habes",
+                "habeo",
+                "あなたは持つ",
+                "動詞・直説法現在能動2人称単数",
+                "tu の述語"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "ego",
+                "ego",
+                "私は",
+                "人称代名詞・1人称単数主格",
+                "述語の主語を明示"
+              ],
+              [
+                "opera",
+                "opus",
+                "行いを",
+                "名詞・中性複数対格",
+                "持つものを示す"
+              ],
+              [
+                "habeo",
+                "habeo",
+                "私は持つ",
+                "動詞・直説法現在能動1人称単数",
+                "ego の述語"
+              ],
+              [
+                "ostende",
+                "ostendo",
+                "見せなさい",
+                "動詞・命令法現在能動2人称単数",
+                "相手に信仰を示すよう促す"
+              ],
+              [
+                "mihi",
+                "ego",
+                "私に",
+                "人称代名詞・1人称単数与格",
+                "ostende の相手"
+              ],
+              [
+                "fidem",
+                "fides",
+                "信仰を",
+                "名詞・女性単数対格",
+                "動詞の直接目的語"
+              ],
+              [
+                "tuam",
+                "tuus",
+                "あなたの",
+                "所有形容詞・女性単数対格",
+                "fidem に一致"
+              ],
+              [
+                "sine",
+                "sine",
+                "～なしに",
+                "前置詞・奪格支配",
+                "欠けているものを導く"
+              ],
+              [
+                "operibus",
+                "opus",
+                "行い",
+                "名詞・中性複数奪格",
+                "前置詞が支配する名詞"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "ego",
+                "ego",
+                "私は",
+                "人称代名詞・1人称単数主格",
+                "述語の主語を明示"
+              ],
+              [
+                "ostendam",
+                "ostendo",
+                "私は示そう",
+                "動詞・直説法未来能動1人称単数",
+                "直前の命令に応じる意思を示す"
+              ],
+              [
+                "tibi",
+                "tu",
+                "あなたに",
+                "人称代名詞・2人称単数与格",
+                "ostendam の相手"
+              ],
+              [
+                "ex",
+                "ex",
+                "～から",
+                "前置詞・奪格支配",
+                "出所・根拠を導く"
+              ],
+              [
+                "operibus",
+                "opus",
+                "行い",
+                "名詞・中性複数奪格",
+                "前置詞が支配する名詞"
+              ],
+              [
+                "fidem",
+                "fides",
+                "信仰を",
+                "名詞・女性単数対格",
+                "動詞の直接目的語"
+              ],
+              [
+                "meam",
+                "meus",
+                "私の",
+                "所有形容詞・女性単数対格",
+                "fidem に一致"
+              ]
+            ]
+          },
+          {
+            "original": "δεῖξόν μοι τὴν πίστιν σου χωρὶς τῶν ἔργων, κἀγώ σοι δείξω ἐκ τῶν ἔργων μου τὴν πίστιν.",
+            "ja": "あなたの信仰を、行いを抜きに私に示してほしい。私は、私の行いを通して、あなたに信仰を示そう。",
+            "grammar": "δεῖξον は δείκνυμι のアオリスト命令法二人称単数、δείξω は未来一人称単数。μοι と σοι が示す相手を入れ替え、χωρίς「～なしに」と ἐκ「～から」の対照を際立たせる。κἀγώ は καὶ ἐγώ の融合形。",
+            "source": "新約聖書『ヤコブの手紙』2章18節（後半・Nestle 1904）",
+            "date": "後1世紀頃。ヤコブ本人の著作とする説と後代の著作とする説がある",
+            "url": "https://openbible.com/text/james/2-18.htm",
+            "ref": "2:18",
+            "version": "ギリシア語原文",
+            "language": "grc"
+          }
+        ]
+      },
+      {
+        "original": "Blessed is the one who perseveres under trial because, having stood the test, that person will receive the crown of life that the Lord has promised to those who love him.",
+        "ja": "試練を耐え忍ぶ人は幸いです。その人は適格者と認められ、神を愛する人々に約束された命の冠をいただくからです。",
+        "grammar": "Blessed is the one は述語を先頭に置いた倒置。having stood the test は受け取る時に先立つ経験を示す完了分詞構文。関係節 that the Lord has promised が crown of life を修飾する。",
+        "language": "en",
+        "ref": "1:12",
+        "version": "NIV",
+        "source": "ヤコブの手紙 1:12（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+1%3A12&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%201%3A12&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "Blessed",
+            "blessed",
+            "幸いな",
+            "形容詞",
+            "文頭に置かれた主語補語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "one",
+            "one",
+            "～する人",
+            "代名詞",
+            "後続の who 節によって意味を限定される"
+          ],
+          [
+            "who",
+            "who",
+            "～する人",
+            "関係代名詞",
+            "後続する関係節の主語"
+          ],
+          [
+            "perseveres",
+            "persevere",
+            "耐え抜く",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "under",
+            "under",
+            "～のもとで",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "trial",
+            "trial",
+            "試練",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "because",
+            "because",
+            "なぜなら",
+            "従属接続詞",
+            "従属節を導く"
+          ],
+          [
+            "having",
+            "have",
+            "すでに～した",
+            "完了の助動詞・現在分詞",
+            "stood と完了分詞構文を作る"
+          ],
+          [
+            "stood",
+            "stand",
+            "耐えた",
+            "動詞・過去分詞",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "test",
+            "test",
+            "試験",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "that",
+            "that",
+            "その",
+            "指示限定詞",
+            "person を限定する"
+          ],
+          [
+            "person",
+            "person",
+            "人",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "will",
+            "will",
+            "～するだろう",
+            "法助動詞",
+            "後続の動詞原形に時・様相を加える"
+          ],
+          [
+            "receive",
+            "receive",
+            "受ける",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "crown",
+            "crown",
+            "冠",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "life",
+            "life",
+            "命",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "that",
+            "that",
+            "～したところの",
+            "関係代名詞",
+            "promise の目的語として先行詞 the crown of life を受ける"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "Lord",
+            "lord",
+            "主",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "has",
+            "have",
+            "～してきた",
+            "完了の助動詞・現在",
+            "後続の過去分詞と現在完了を作る"
+          ],
+          [
+            "promised",
+            "promise",
+            "約束した",
+            "動詞・過去分詞",
+            "述語を構成する"
+          ],
+          [
+            "to",
+            "to",
+            "～へ",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "those",
+            "those",
+            "それらの人",
+            "指示詞",
+            "話題の事柄・対象を指す"
+          ],
+          [
+            "who",
+            "who",
+            "～する人",
+            "関係代名詞",
+            "後続する関係節の主語"
+          ],
+          [
+            "love",
+            "love",
+            "愛する",
+            "動詞・基本形",
+            "one another や him / the world を目的語とする"
+          ],
+          [
+            "him",
+            "he",
+            "彼を",
+            "代名詞・目的格",
+            "動詞または前置詞の目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "1:12",
+            "original": "Beatus vir qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitæ, quam repromisit Deus diligentibus se.",
+            "url": "https://ebible.org/latVUC/JAM001.htm",
+            "words": [
+              [
+                "Beatus",
+                "beatus",
+                "幸いな",
+                "形容詞・男性単数主格",
+                "vir の述語形容詞、est は省略"
+              ],
+              [
+                "vir",
+                "vir",
+                "人は",
+                "名詞・男性単数主格",
+                "幸いだと述べられる主語"
+              ],
+              [
+                "qui",
+                "qui",
+                "～する人は",
+                "関係代名詞・男性単数主格",
+                "関係節の主語"
+              ],
+              [
+                "suffert",
+                "suffero",
+                "耐え忍ぶ",
+                "動詞・直説法現在能動3人称単数",
+                "関係節の述語"
+              ],
+              [
+                "tentationem",
+                "tentatio",
+                "試練を",
+                "名詞・女性単数対格",
+                "suffert の目的語"
+              ],
+              [
+                "quoniam",
+                "quoniam",
+                "なぜなら～だから",
+                "従属接続詞",
+                "理由節を導く"
+              ],
+              [
+                "cum",
+                "cum",
+                "～の時に",
+                "従属接続詞",
+                "時を表す節を導く"
+              ],
+              [
+                "probatus",
+                "probo",
+                "試され、認められた",
+                "完了受動分詞・男性単数主格",
+                "fuerit と完了受動を表す"
+              ],
+              [
+                "fuerit",
+                "sum",
+                "～された後に",
+                "動詞・未来完了／接続法完了の同形・3人称単数",
+                "完了受動分詞と先行する事態を表す"
+              ],
+              [
+                "accipiet",
+                "accipio",
+                "受け取るだろう",
+                "動詞・直説法未来能動3人称単数",
+                "試練に耐える人の未来を述べる"
+              ],
+              [
+                "coronam",
+                "corona",
+                "冠を",
+                "名詞・女性単数対格",
+                "accipiet の目的語"
+              ],
+              [
+                "vitæ",
+                "vita",
+                "命の、生活の",
+                "名詞・女性単数属格",
+                "先行する名詞を限定"
+              ],
+              [
+                "quam",
+                "qui",
+                "それを",
+                "関係代名詞・女性単数対格",
+                "coronam を受け repromisit の目的語"
+              ],
+              [
+                "repromisit",
+                "repromitto",
+                "約束した",
+                "動詞・直説法完了能動3人称単数",
+                "Deus の行為"
+              ],
+              [
+                "Deus",
+                "Deus",
+                "神は",
+                "名詞・男性単数主格",
+                "動詞の主語"
+              ],
+              [
+                "diligentibus",
+                "diligo",
+                "愛する人々に",
+                "現在能動分詞・複数与格",
+                "約束の受け手を示す"
+              ],
+              [
+                "se",
+                "sui",
+                "ご自身を",
+                "再帰代名詞・対格",
+                "diligentibus の目的語、Deus を指す"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Then, after desire has conceived, it gives birth to sin; and sin, when it is full-grown, gives birth to death.",
+        "ja": "そして、欲望ははらんで罪を生み、罪が熟して死を生みます。",
+        "grammar": "desire と sin を母に見立て、give birth to を繰り返す。最初の it は desire、次の it は sin を受ける。after 節と when 節が各段階の時を示す。",
+        "language": "en",
+        "ref": "1:15",
+        "version": "NIV",
+        "source": "ヤコブの手紙 1:15（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+1%3A15&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%201%3A15&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "Then",
+            "then",
+            "その時・それゆえ",
+            "副詞",
+            "動作や節に意味を添える"
+          ],
+          [
+            "after",
+            "after",
+            "～したあとで",
+            "従属接続詞",
+            "desire has conceived の時間節を導く"
+          ],
+          [
+            "desire",
+            "desire",
+            "欲望",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "has",
+            "have",
+            "～してきた",
+            "完了の助動詞・現在",
+            "後続の過去分詞と現在完了を作る"
+          ],
+          [
+            "conceived",
+            "conceive",
+            "はらんだ",
+            "動詞・過去分詞",
+            "述語を構成する"
+          ],
+          [
+            "it",
+            "it",
+            "それ",
+            "人称代名詞",
+            "前に述べた事柄を受ける"
+          ],
+          [
+            "gives",
+            "give",
+            "与える",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "birth",
+            "birth",
+            "誕生",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "to",
+            "to",
+            "～を",
+            "前置詞",
+            "give birth to ～ で「～を生む」"
+          ],
+          [
+            "sin",
+            "sin",
+            "罪",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "前後の同格の語句・節を結ぶ"
+          ],
+          [
+            "sin",
+            "sin",
+            "罪",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "when",
+            "when",
+            "～するとき",
+            "従属接続詞",
+            "従属節を導く"
+          ],
+          [
+            "it",
+            "it",
+            "それ",
+            "人称代名詞",
+            "前に述べた事柄を受ける"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "full-grown",
+            "full-grown",
+            "成熟した",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "gives",
+            "give",
+            "与える",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "birth",
+            "birth",
+            "誕生",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "to",
+            "to",
+            "～へ",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "death",
+            "death",
+            "死",
+            "名詞・単数",
+            "名詞句の中心"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "1:15",
+            "original": "Deinde concupiscentia cum conceperit, parit peccatum: peccatum vero cum consummatum fuerit, generat mortem.",
+            "url": "https://ebible.org/latVUC/JAM001.htm",
+            "words": [
+              [
+                "Deinde",
+                "deinde",
+                "それから",
+                "時の副詞",
+                "次の段階を示す"
+              ],
+              [
+                "concupiscentia",
+                "concupiscentia",
+                "欲望は",
+                "名詞・女性単数主格",
+                "欲望を文の主語または説明語とする"
+              ],
+              [
+                "cum",
+                "cum",
+                "～の時に",
+                "従属接続詞",
+                "時を表す節を導く"
+              ],
+              [
+                "conceperit",
+                "concipio",
+                "身ごもると",
+                "動詞・接続法完了能動3人称単数",
+                "cum 節で出産に先行する段階を表す"
+              ],
+              [
+                "parit",
+                "pario",
+                "産む",
+                "動詞・直説法現在能動3人称単数",
+                "concupiscentia の述語"
+              ],
+              [
+                "peccatum",
+                "peccatum",
+                "罪を",
+                "名詞・中性単数対格",
+                "parit の目的語"
+              ],
+              [
+                "peccatum",
+                "peccatum",
+                "罪は",
+                "名詞・中性単数主格",
+                "generat の主語"
+              ],
+              [
+                "vero",
+                "vero",
+                "そして一方",
+                "後置接続詞",
+                "罪の段階へ話を進める"
+              ],
+              [
+                "cum",
+                "cum",
+                "～の時に",
+                "従属接続詞",
+                "時を表す節を導く"
+              ],
+              [
+                "consummatum",
+                "consummo",
+                "完成した",
+                "完了受動分詞・中性単数主格",
+                "peccatum に一致し fuerit と節の述語に"
+              ],
+              [
+                "fuerit",
+                "sum",
+                "～された後に",
+                "動詞・未来完了／接続法完了の同形・3人称単数",
+                "完了受動分詞と先行する事態を表す"
+              ],
+              [
+                "generat",
+                "genero",
+                "生み出す",
+                "動詞・直説法現在能動3人称単数",
+                "peccatum の述語"
+              ],
+              [
+                "mortem",
+                "mors",
+                "死を",
+                "名詞・女性単数対格",
+                "generat の目的語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "Everyone should be quick to listen, slow to speak and slow to become angry.",
+        "ja": "だれでも、聞くのに早く、話すのに遅く、また怒るのに遅いようにしなさい。",
+        "grammar": "quick to listen、slow to speak、slow to become angry の三つの形容詞句が should be の補語として並ぶ。become angry は状態変化を表す。ご提示の引用は節の後半。",
+        "language": "en",
+        "ref": "1:19",
+        "version": "NIV",
+        "source": "ヤコブの手紙 1:19（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+1%3A19&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%201%3A19&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "Everyone",
+            "everyone",
+            "だれもが",
+            "不定代名詞",
+            "人・ものを一般的に指す"
+          ],
+          [
+            "should",
+            "should",
+            "～すべきである",
+            "法助動詞",
+            "後続の動詞原形に時・様相を加える"
+          ],
+          [
+            "be",
+            "be",
+            "～である",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "quick",
+            "quick",
+            "すばやい",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "to",
+            "to",
+            "～する",
+            "不定詞標識",
+            "動詞原形を導いて不定詞句を作る"
+          ],
+          [
+            "listen",
+            "listen",
+            "聞く",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "slow",
+            "slow",
+            "遅い",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "to",
+            "to",
+            "～する",
+            "不定詞標識",
+            "動詞原形を導いて不定詞句を作る"
+          ],
+          [
+            "speak",
+            "speak",
+            "話す",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "前後の同格の語句・節を結ぶ"
+          ],
+          [
+            "slow",
+            "slow",
+            "遅い",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "to",
+            "to",
+            "～する",
+            "不定詞標識",
+            "動詞原形を導いて不定詞句を作る"
+          ],
+          [
+            "become",
+            "become",
+            "～になる",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "angry",
+            "angry",
+            "怒った",
+            "形容詞",
+            "状態・性質を表す"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "1:19",
+            "original": "Scitis, fratres mei dilectissimi. Sit autem omnis homo velox ad audiendum: tardus autem ad loquendum, et tardus ad iram.",
+            "url": "https://ebible.org/latVUC/JAM001.htm",
+            "words": [
+              [
+                "Scitis",
+                "scio",
+                "あなたがたは知っている",
+                "動詞・直説法現在能動2人称複数",
+                "兄弟たちへの呼びかけに先立つ述語"
+              ],
+              [
+                "fratres",
+                "frater",
+                "兄弟たちよ",
+                "名詞・男性複数呼格",
+                "読者への呼びかけ"
+              ],
+              [
+                "mei",
+                "meus",
+                "私の",
+                "所有形容詞・男性複数呼格",
+                "fratres に一致"
+              ],
+              [
+                "dilectissimi",
+                "dilectus",
+                "最愛の",
+                "最上級形容詞・男性複数呼格",
+                "fratres に一致"
+              ],
+              [
+                "Sit",
+                "sum",
+                "～であるように",
+                "動詞・接続法現在3人称単数",
+                "勧告を表す"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方、また",
+                "後置接続詞",
+                "前の文・句と結ぶ"
+              ],
+              [
+                "omnis",
+                "omnis",
+                "すべての",
+                "形容詞・単数主格",
+                "後続する主語を限定"
+              ],
+              [
+                "homo",
+                "homo",
+                "人は",
+                "名詞・男性単数主格",
+                "節の主語"
+              ],
+              [
+                "velox",
+                "velox",
+                "速い、進んで行う",
+                "形容詞・男性単数主格",
+                "homo の補語"
+              ],
+              [
+                "ad",
+                "ad",
+                "～へ、～のために",
+                "前置詞・対格支配",
+                "目的・方向を導く"
+              ],
+              [
+                "audiendum",
+                "audio",
+                "聞くこと",
+                "動名詞・単数対格",
+                "ad の目的語"
+              ],
+              [
+                "tardus",
+                "tardus",
+                "遅い、慎重な",
+                "形容詞・男性単数主格",
+                "homo の補語、velox と対比"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方、また",
+                "後置接続詞",
+                "前の文・句と結ぶ"
+              ],
+              [
+                "ad",
+                "ad",
+                "～へ、～のために",
+                "前置詞・対格支配",
+                "目的・方向を導く"
+              ],
+              [
+                "loquendum",
+                "loquor",
+                "話すこと",
+                "形式受動態動詞の動名詞・単数対格",
+                "ad の目的語"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "tardus",
+                "tardus",
+                "遅い、慎重な",
+                "形容詞・男性単数主格",
+                "homo の補語、velox と対比"
+              ],
+              [
+                "ad",
+                "ad",
+                "～へ、～のために",
+                "前置詞・対格支配",
+                "目的・方向を導く"
+              ],
+              [
+                "iram",
+                "ira",
+                "怒りを",
+                "名詞・女性単数対格",
+                "ad の目的語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "but no human being can tame the tongue. It is a restless evil, full of deadly poison.",
+        "ja": "しかし、舌を制することのできる人は一人もいない。舌は、疲れを知らない悪で、死をもたらす毒に満ちています。",
+        "grammar": "no human being が全面否定の主語。full of … は主語 It（舌）を補足して毒の性質を述べる。ご提示の和訳に含まれなかった冒頭文は学習用の訳を補った。",
+        "language": "en",
+        "ref": "3:8",
+        "version": "NIV",
+        "source": "ヤコブの手紙 3:8（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+3%3A8&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%203%3A8&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "前後の同格の語句・節を結ぶ"
+          ],
+          [
+            "no",
+            "no",
+            "一人も～ない",
+            "否定限定詞",
+            "human being の範囲を否定する"
+          ],
+          [
+            "human",
+            "human",
+            "人間の",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "being",
+            "being",
+            "人",
+            "名詞・単数",
+            "human being 全体で can tame の主語"
+          ],
+          [
+            "can",
+            "can",
+            "～できる",
+            "法助動詞",
+            "後続の動詞原形に時・様相を加える"
+          ],
+          [
+            "tame",
+            "tame",
+            "制御する",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "tongue",
+            "tongue",
+            "舌",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "It",
+            "it",
+            "それ",
+            "人称代名詞",
+            "前に述べた事柄を受ける"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "a",
+            "a",
+            "一つの",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "restless",
+            "restless",
+            "絶えず活動する",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "evil",
+            "evil",
+            "悪",
+            "名詞・単数",
+            "a restless evil が舌を説明する補語"
+          ],
+          [
+            "full",
+            "full",
+            "満ちた",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "deadly",
+            "deadly",
+            "死に至る",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "poison",
+            "poison",
+            "毒",
+            "名詞・単数",
+            "名詞句の中心"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "3:8",
+            "original": "linguam autem nullus hominum domare potest: inquietum malum, plena veneno mortifero.",
+            "url": "https://ebible.org/latVUC/JAM003.htm",
+            "words": [
+              [
+                "linguam",
+                "lingua",
+                "舌を",
+                "名詞・女性単数対格",
+                "domare の目的語"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方、また",
+                "後置接続詞",
+                "前の文・句と結ぶ"
+              ],
+              [
+                "nullus",
+                "nullus",
+                "だれも～ない",
+                "代名詞的形容詞・男性単数主格",
+                "potest の主語"
+              ],
+              [
+                "hominum",
+                "homo",
+                "人々のうちで",
+                "名詞・男性複数属格",
+                "nullus に伴う部分属格"
+              ],
+              [
+                "domare",
+                "domo",
+                "飼いならす",
+                "動詞・現在能動不定詞",
+                "potest の補語"
+              ],
+              [
+                "potest",
+                "possum",
+                "できる",
+                "動詞・直説法現在3人称単数",
+                "nullus とともに不可能を表す"
+              ],
+              [
+                "inquietum",
+                "inquietus",
+                "落ち着かない",
+                "形容詞・中性単数主格",
+                "malum に一致"
+              ],
+              [
+                "malum",
+                "malum",
+                "悪",
+                "名詞・中性単数主格",
+                "舌についての名詞述語、est は省略"
+              ],
+              [
+                "plena",
+                "plenus",
+                "満ちた",
+                "形容詞・女性単数主格",
+                "省略された lingua に一致"
+              ],
+              [
+                "veneno",
+                "venenum",
+                "毒で",
+                "名詞・中性単数奪格",
+                "plena の内容を示す"
+              ],
+              [
+                "mortifero",
+                "mortifer",
+                "死をもたらす",
+                "形容詞・中性単数奪格",
+                "veneno に一致"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "When you ask, you do not receive, because you ask with wrong motives, that you may spend what you get on your pleasures.",
+        "ja": "願い求めても、与えられないのは、自分の楽しみのために使おうと、間違った動機で願い求めるからです。",
+        "grammar": "because が理由、that … may が目的を表す。what you get は関係代名詞 what の名詞節で spend の目的語。spend A on B で「AをBに費やす」。",
+        "language": "en",
+        "ref": "4:3",
+        "version": "NIV",
+        "source": "ヤコブの手紙 4:3（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+4%3A3&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%204%3A3&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "When",
+            "when",
+            "～するとき",
+            "従属接続詞",
+            "従属節を導く"
+          ],
+          [
+            "you",
+            "you",
+            "あなたがたは",
+            "人称代名詞・主格",
+            "後続する述語の主語"
+          ],
+          [
+            "ask",
+            "ask",
+            "求める",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "you",
+            "you",
+            "あなたがたは",
+            "人称代名詞・主格",
+            "後続する述語の主語"
+          ],
+          [
+            "do",
+            "do",
+            "～しない",
+            "助動詞・基本形",
+            "not とともに後続の動詞を否定する"
+          ],
+          [
+            "not",
+            "not",
+            "～ない",
+            "副詞",
+            "動作や節に意味を添える"
+          ],
+          [
+            "receive",
+            "receive",
+            "受ける",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "because",
+            "because",
+            "なぜなら",
+            "従属接続詞",
+            "従属節を導く"
+          ],
+          [
+            "you",
+            "you",
+            "あなたがたは",
+            "人称代名詞・主格",
+            "後続する述語の主語"
+          ],
+          [
+            "ask",
+            "ask",
+            "求める",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "with",
+            "with",
+            "～を伴って",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "wrong",
+            "wrong",
+            "誤った",
+            "形容詞",
+            "状態・性質を表す"
+          ],
+          [
+            "motives",
+            "motive",
+            "動機",
+            "名詞・複数",
+            "複数の人・ものを表す名詞句の中心"
+          ],
+          [
+            "that",
+            "that",
+            "～するために",
+            "従属接続詞",
+            "目的を表す節を導く"
+          ],
+          [
+            "you",
+            "you",
+            "あなたがたは",
+            "人称代名詞・主格",
+            "後続する述語の主語"
+          ],
+          [
+            "may",
+            "may",
+            "～できるように",
+            "法助動詞",
+            "後続の動詞原形に時・様相を加える"
+          ],
+          [
+            "spend",
+            "spend",
+            "費やす",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "what",
+            "what",
+            "～するもの",
+            "関係代名詞",
+            "先行詞を含み、what you get 全体で spend の目的語"
+          ],
+          [
+            "you",
+            "you",
+            "あなたがたは",
+            "人称代名詞・主格",
+            "後続する述語の主語"
+          ],
+          [
+            "get",
+            "get",
+            "得る",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "on",
+            "on",
+            "～の上に",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "your",
+            "your",
+            "あなたがたの",
+            "所有限定詞",
+            "後続する名詞の所有者を示す"
+          ],
+          [
+            "pleasures",
+            "pleasure",
+            "楽しみ",
+            "名詞・複数",
+            "複数の人・ものを表す名詞句の中心"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "4:3",
+            "original": "Petitis, et non accipitis: eo quod male petatis: ut in concupiscentiis vestris insumatis.",
+            "url": "https://ebible.org/latVUC/JAM004.htm",
+            "words": [
+              [
+                "Petitis",
+                "peto",
+                "あなたがたは求める",
+                "動詞・直説法現在能動2人称複数",
+                "文の述語"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "non",
+                "non",
+                "～ない",
+                "否定副詞",
+                "述語を否定"
+              ],
+              [
+                "accipitis",
+                "accipio",
+                "あなたがたは受け取る",
+                "動詞・直説法現在能動2人称複数",
+                "non とともに結果を述べる"
+              ],
+              [
+                "eo",
+                "is",
+                "そのために",
+                "指示代名詞・中性単数奪格",
+                "eo quod で理由を導く"
+              ],
+              [
+                "quod",
+                "quod",
+                "～という理由で",
+                "従属接続詞",
+                "eo quod が理由節を導く"
+              ],
+              [
+                "male",
+                "male",
+                "悪い仕方で",
+                "副詞",
+                "petatis を修飾"
+              ],
+              [
+                "petatis",
+                "peto",
+                "あなたがたが求める",
+                "動詞・接続法現在能動2人称複数",
+                "理由を表す節の述語"
+              ],
+              [
+                "ut",
+                "ut",
+                "～するように",
+                "従属接続詞",
+                "接続法の目的節を導く"
+              ],
+              [
+                "in",
+                "in",
+                "～の中で、～に",
+                "前置詞",
+                "場所・状態などを表す句を導く"
+              ],
+              [
+                "concupiscentiis",
+                "concupiscentia",
+                "欲望のために",
+                "名詞・女性複数奪格",
+                "in の目的語"
+              ],
+              [
+                "vestris",
+                "vester",
+                "あなたがたの",
+                "所有形容詞・女性複数奪格",
+                "concupiscentiis に一致"
+              ],
+              [
+                "insumatis",
+                "insumo",
+                "費やす",
+                "動詞・接続法現在能動2人称複数",
+                "ut 目的節の述語"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "God opposes the proud but shows favor to the humble.",
+        "ja": "神は、高慢な者を敵とし、謙遜な者には恵みをお与えになる。",
+        "grammar": "the＋形容詞の the proud と the humble はそれぞれ高慢な人々、謙遜な人々を指す。主語 God に対する二つの動詞を but が結ぶ。節中の引用部分。",
+        "language": "en",
+        "ref": "4:6",
+        "version": "NIV",
+        "source": "ヤコブの手紙 4:6（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+4%3A6&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%204%3A6&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "God",
+            "God",
+            "神",
+            "固有名詞",
+            "人物・神を名指す"
+          ],
+          [
+            "opposes",
+            "oppose",
+            "敵対する",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "proud",
+            "proud",
+            "高慢な",
+            "形容詞",
+            "the と一体でその性質をもつ人々を指す"
+          ],
+          [
+            "but",
+            "but",
+            "しかし",
+            "等位接続詞",
+            "前後の同格の語句・節を結ぶ"
+          ],
+          [
+            "shows",
+            "show",
+            "示す",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "favor",
+            "favor",
+            "恵み",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "to",
+            "to",
+            "～へ",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "humble",
+            "humble",
+            "謙遜な",
+            "形容詞",
+            "the と一体でその性質をもつ人々を指す"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "4:6",
+            "original": "majorem autem dat gratiam. Propter quod dicit: Deus superbis resistit, humilibus autem dat gratiam.",
+            "url": "https://ebible.org/latVUC/JAM004.htm",
+            "words": [
+              [
+                "majorem",
+                "magnus",
+                "より大きな",
+                "比較級 major・女性単数対格",
+                "gratiam を修飾"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方、また",
+                "後置接続詞",
+                "前の文・句と結ぶ"
+              ],
+              [
+                "dat",
+                "do",
+                "与える",
+                "動詞・直説法現在能動3人称単数",
+                "gratiam を目的語とする"
+              ],
+              [
+                "gratiam",
+                "gratia",
+                "恵みを",
+                "名詞・女性単数対格",
+                "与える対象"
+              ],
+              [
+                "Propter",
+                "propter",
+                "～のゆえに",
+                "前置詞・対格支配",
+                "理由を導く"
+              ],
+              [
+                "quod",
+                "qui",
+                "そのことのゆえに",
+                "関係代名詞・中性単数対格",
+                "propter の目的語、前文を受ける"
+              ],
+              [
+                "dicit",
+                "dico",
+                "言う",
+                "動詞・直説法現在能動3人称単数",
+                "引用を導く"
+              ],
+              [
+                "Deus",
+                "Deus",
+                "神は",
+                "名詞・男性単数主格",
+                "動詞の主語"
+              ],
+              [
+                "superbis",
+                "superbus",
+                "高慢な人々に",
+                "形容詞の名詞的用法・複数与格",
+                "resistit の相手"
+              ],
+              [
+                "resistit",
+                "resisto",
+                "抵抗する、立ち向かう",
+                "動詞・直説法現在能動3人称単数",
+                "与格 superbis を取る"
+              ],
+              [
+                "humilibus",
+                "humilis",
+                "謙遜な人々に",
+                "形容詞の名詞的用法・複数与格",
+                "恵みを受ける者を示す"
+              ],
+              [
+                "autem",
+                "autem",
+                "一方、また",
+                "後置接続詞",
+                "前の文・句と結ぶ"
+              ],
+              [
+                "dat",
+                "do",
+                "与える",
+                "動詞・直説法現在能動3人称単数",
+                "gratiam を目的語とする"
+              ],
+              [
+                "gratiam",
+                "gratia",
+                "恵みを",
+                "名詞・女性単数対格",
+                "与える対象"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "original": "If anyone, then, knows the good they ought to do and doesn’t do it, it is sin for them.",
+        "ja": "人がなすべき善を知りながら、それを行わないのは、その人にとって罪です。",
+        "grammar": "if 節の主語 anyone を they / them が単数の意味で受ける。the good they ought to do は関係代名詞を省いた名詞句。最初の it は善、後の it は善を行わないことを指す。",
+        "language": "en",
+        "ref": "4:17",
+        "version": "NIV",
+        "source": "ヤコブの手紙 4:17（NIV）",
+        "date": "後1世紀頃。著者・成立年には異説。 英訳はNIV 2011年版。",
+        "url": "https://www.biblegateway.com/passage/?search=James+4%3A17&version=NIV",
+        "originalUrl": "https://www.biblegateway.com/passage/?search=James%204%3A17&version=SBLGNT",
+        "originalLabel": "ギリシア語原文",
+        "words": [
+          [
+            "If",
+            "if",
+            "もし～なら",
+            "従属接続詞",
+            "従属節を導く"
+          ],
+          [
+            "anyone",
+            "anyone",
+            "誰か",
+            "不定代名詞",
+            "人・ものを一般的に指す"
+          ],
+          [
+            "then",
+            "then",
+            "その時・それゆえ",
+            "副詞",
+            "動作や節に意味を添える"
+          ],
+          [
+            "knows",
+            "know",
+            "知る",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "冠詞",
+            "直後の名詞句を限定する"
+          ],
+          [
+            "good",
+            "good",
+            "善",
+            "形容詞の名詞用法",
+            "the good 全体で knows の目的語"
+          ],
+          [
+            "they",
+            "they",
+            "彼らは",
+            "代名詞・主格",
+            "述語の主語"
+          ],
+          [
+            "ought",
+            "ought",
+            "～すべきである",
+            "法助動詞",
+            "後続の動詞原形に時・様相を加える"
+          ],
+          [
+            "to",
+            "to",
+            "～する",
+            "不定詞標識",
+            "動詞原形を導いて不定詞句を作る"
+          ],
+          [
+            "do",
+            "do",
+            "行う",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "and",
+            "and",
+            "そして",
+            "等位接続詞",
+            "前後の同格の語句・節を結ぶ"
+          ],
+          [
+            "doesn’t",
+            "do",
+            "not ～しない",
+            "否定の短縮形",
+            "do の三人称単数と not で行為を否定"
+          ],
+          [
+            "do",
+            "do",
+            "行う",
+            "動詞・基本形",
+            "述語を構成する"
+          ],
+          [
+            "it",
+            "it",
+            "それ",
+            "人称代名詞",
+            "前に述べた事柄を受ける"
+          ],
+          [
+            "it",
+            "it",
+            "それ",
+            "人称代名詞",
+            "前に述べた事柄を受ける"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞・現在3人称単数",
+            "述語を構成する"
+          ],
+          [
+            "sin",
+            "sin",
+            "罪",
+            "名詞・単数",
+            "名詞句の中心"
+          ],
+          [
+            "for",
+            "for",
+            "～のために",
+            "前置詞",
+            "後続する名詞句を取り、前置詞句を作る"
+          ],
+          [
+            "them",
+            "they",
+            "彼らを",
+            "代名詞・目的格",
+            "動詞または前置詞の目的語"
+          ]
+        ],
+        "parallels": [
+          {
+            "version": "ウルガータ聖書（クレメンス版）",
+            "language": "la",
+            "ref": "4:17",
+            "original": "Scienti igitur bonum facere, et non facienti, peccatum est illi.",
+            "url": "https://ebible.org/latVUC/JAM004.htm",
+            "words": [
+              [
+                "Scienti",
+                "scio",
+                "知っている人にとって",
+                "現在能動分詞・単数与格",
+                "facienti と同じ人を示す"
+              ],
+              [
+                "igitur",
+                "igitur",
+                "したがって",
+                "接続詞",
+                "結論を導く"
+              ],
+              [
+                "bonum",
+                "bonum",
+                "善を",
+                "名詞・中性単数対格",
+                "facere の目的語"
+              ],
+              [
+                "facere",
+                "facio",
+                "行うこと",
+                "動詞・現在能動不定詞",
+                "scienti の内容"
+              ],
+              [
+                "et",
+                "et",
+                "そして、～も",
+                "接続詞・副詞",
+                "語句や節の並列・付加"
+              ],
+              [
+                "non",
+                "non",
+                "～ない",
+                "否定副詞",
+                "述語を否定"
+              ],
+              [
+                "facienti",
+                "facio",
+                "行う人にとって",
+                "現在能動分詞・単数与格",
+                "non とともに scienti に並ぶ"
+              ],
+              [
+                "peccatum",
+                "peccatum",
+                "罪である",
+                "名詞・中性単数主格",
+                "est の補語"
+              ],
+              [
+                "est",
+                "sum",
+                "～である、存在する",
+                "動詞・直説法現在3人称単数",
+                "主語の状態または存在を述べる"
+              ],
+              [
+                "illi",
+                "ille",
+                "その人にとって",
+                "指示代名詞・単数与格",
+                "前置された分詞の指す人を再び受ける"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "testament": "新約聖書",
+    "canonOrder": 18
+  },
+  {
+    "id": "augustine",
+    "name": "アウグスティヌス",
+    "native": "Aurelius Augustinus",
+    "genre": "宗教",
+    "year": 354,
+    "dates": "354年11月13日 – 430年8月28日",
+    "quotes": [
+      {
+        "original": "In te, anime meus, tempora metior.",
+        "ja": "私の心よ、私はお前の内で時間を測る。",
+        "grammar": "in と奪格 te が「お前の内で」という場所を示す。anime は animus の呼格。tempora は tempus の対格複数。metior は形式受動態動詞の直説法現在一人称単数で「私は測る」。",
+        "source": "『告白』第11巻第27章36節",
+        "date": "397～400年頃に執筆",
+        "url": "https://thelatinlibrary.com/augustine/conf11.shtml"
+      }
+    ]
+  }
+]
