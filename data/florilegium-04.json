@@ -1,0 +1,3116 @@
+[
+  {
+    "id": "michelangelo",
+    "name": "ミケランジェロ・ブオナローティ",
+    "native": "Michelangelo Buonarroti",
+    "genre": "芸術",
+    "dates": "1475年3月6日 ― 1564年2月18日",
+    "year": 1475,
+    "quotes": [
+      {
+        "original": "Io sto ancora imparando.",
+        "ja": "私は今もなお学び続けている。",
+        "grammar": "sto imparando は stare の現在形とジェルンディオ（動名詞）による進行形。主語代名詞 Io を明示し、ancora で年を重ねても学びが続くことを示す。",
+        "source": "【帰属未確認・提示された現代語形】老人を描いたルネサンスの版画に「Anchora imparo」という短い標語がある。ロンバルディア州の作品目録はジュンタローディ周辺に関連づける。",
+        "date": "版画は16世紀。提示文の初出年不詳。",
+        "url": "https://www.lombardiabeniculturali.it/stampe/schede/SWF01-00112/",
+        "language": "it",
+        "words": [
+          [
+            "Io",
+            "io",
+            "私",
+            "人称代名詞・1人称単数・主格",
+            "動作主を明示する。"
+          ],
+          [
+            "sto",
+            "stare",
+            "～している",
+            "動詞・直説法現在1人称単数",
+            "imparando と進行形を作る。"
+          ],
+          [
+            "ancora",
+            "ancora",
+            "なお、今も",
+            "副詞",
+            "学びの継続を表す。"
+          ],
+          [
+            "imparando",
+            "imparare",
+            "学んで",
+            "動詞・ジェルンディオ現在",
+            "進行中の行為の内容を示す。"
+          ]
+        ]
+      },
+      {
+        "original": "La fede in se stessi è la via migliore e più sicura.",
+        "ja": "自分自身を信じることが、最良にして最も確かな道である。",
+        "grammar": "fede in ～ は「～への信頼」。se stessi は強勢形の再帰代名詞と強調語の組み合わせで、sé stessi という綴りもある。migliore と più sicura は共に女性単数の via を修飾し、定冠詞 la とともに最上級の意味になる。",
+        "source": "【帰属未確認・提示された伊語形】同趣旨の英語の短句がミケランジェロ名義で流布。本人の伊語文献におけるこの短句の出典は未確認。",
+        "date": "短句の初出年不詳。",
+        "url": "https://www.brainyquote.com/quotes/michelangelo_183563",
+        "language": "it",
+        "words": [
+          [
+            "La",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "fede に付く。"
+          ],
+          [
+            "fede",
+            "fede",
+            "信頼",
+            "名詞・女性単数",
+            "è の主語。"
+          ],
+          [
+            "in",
+            "in",
+            "～に対する",
+            "前置詞",
+            "信頼の対象を導く。"
+          ],
+          [
+            "se",
+            "sé",
+            "自身",
+            "強勢形の再帰代名詞・3人称",
+            "前置詞の後で一般の人々自身を指す。"
+          ],
+          [
+            "stessi",
+            "stesso",
+            "自身",
+            "強調形容詞・男性複数",
+            "se を強める。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称単数",
+            "主語と述語名詞を結ぶ。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "via を限定し、後続の比較級と相対最上級を作る。"
+          ],
+          [
+            "via",
+            "via",
+            "道",
+            "名詞・女性単数",
+            "主語を説明する述語名詞。"
+          ],
+          [
+            "migliore",
+            "migliore（buono の比較級）",
+            "よりよい",
+            "形容詞・単数",
+            "la via migliore で「最良の道」。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "二つの形容表現を並べる。"
+          ],
+          [
+            "più",
+            "più",
+            "より",
+            "比較の副詞",
+            "sicura の程度を高める。"
+          ],
+          [
+            "sicura",
+            "sicuro",
+            "確かな、安全な",
+            "形容詞・女性単数",
+            "via に一致し、più と比較級を作る。"
+          ]
+        ]
+      },
+      {
+        "original": "Si dipinge col cervello e non con le mani.",
+        "ja": "絵は頭で描く。手で描くのではない。",
+        "grammar": "si は非人称で、特定の誰かに限定せず「人は絵を描く」と述べる。col は con il の縮約。二つの con 句が手段を対比する。掲出は現代綴り。書簡では si dipinge col ciervello et non con le mani と記す。教皇から制作を促された折、契約上の懸案で心の集中を欠いている事情を訴えた一節。",
+        "source": "ミケランジェロ書簡第435通、ローマ発「A Monsignore」、G. Milanesi編『Le lettere di Michelangelo Buonarroti』489頁",
+        "date": "1542年10月執筆、書簡集1875年刊",
+        "url": "https://readingroo.ms/4/6/5/9/46599/46599-h/46599-h.htm#Page_489",
+        "language": "it",
+        "words": [
+          [
+            "Si",
+            "si",
+            "一般に人は",
+            "非人称の代名詞",
+            "行為者を一般化。"
+          ],
+          [
+            "dipinge",
+            "dipingere",
+            "絵を描く",
+            "動詞・直説法現在3人称単数",
+            "si と非人称構文を作る。"
+          ],
+          [
+            "col",
+            "con＋il",
+            "～で",
+            "冠詞前置詞・男性単数",
+            "手段 cervello を導く。"
+          ],
+          [
+            "cervello",
+            "cervello",
+            "頭、脳",
+            "名詞・男性単数",
+            "絵を描く手段。思考や構想の力を指す。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "手段を表す二つの句を結ぶ。"
+          ],
+          [
+            "non",
+            "non",
+            "～ではなく",
+            "否定副詞",
+            "後続する手段の句を否定。"
+          ],
+          [
+            "con",
+            "con",
+            "～で",
+            "前置詞",
+            "手段を導く。"
+          ],
+          [
+            "le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "mani を限定。"
+          ],
+          [
+            "mani",
+            "mano",
+            "手",
+            "名詞・女性複数",
+            "con の補語。単数は語尾 -o の女性名詞 mano。"
+          ]
+        ]
+      },
+      {
+        "original": "La morte e l'amore sono le due ali che portano l'uomo buono al cielo.",
+        "ja": "死と愛は、善き人を天へ運ぶ二つの翼である。",
+        "grammar": "La morte e l’amore は二つの名詞を並列した主語なので sono を取る。関係代名詞 che が先行詞 le due ali を受け、関係節内で portano の主語になる。",
+        "source": "【帰属未確認・提示された伊語形】同趣旨の英語句がミケランジェロ名義で流布。リンクはその用例で、本人の詩・書簡の該当箇所は未特定。",
+        "date": "初出年・成立年ともに不詳。",
+        "url": "https://www.brainyquote.com/quotes/michelangelo_183562",
+        "language": "it",
+        "words": [
+          [
+            "La",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "morte に付く。"
+          ],
+          [
+            "morte",
+            "morte",
+            "死",
+            "名詞・女性単数",
+            "並列された主語の一つ。"
+          ],
+          [
+            "e",
+            "e",
+            "～と",
+            "等位接続詞",
+            "死と愛を結ぶ。"
+          ],
+          [
+            "l'",
+            "il",
+            "その",
+            "定冠詞・男性単数・母音省略形",
+            "母音で始まる amore に付く。"
+          ],
+          [
+            "amore",
+            "amore",
+            "愛",
+            "名詞・男性単数",
+            "並列された主語の一つ。"
+          ],
+          [
+            "sono",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称複数",
+            "死と愛を二つの翼にたとえる。"
+          ],
+          [
+            "le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "due ali を限定する。"
+          ],
+          [
+            "due",
+            "due",
+            "二つの",
+            "基数詞・不変化",
+            "ali の数を示す。"
+          ],
+          [
+            "ali",
+            "ala",
+            "翼",
+            "名詞・女性複数",
+            "主語を説明する述語名詞。"
+          ],
+          [
+            "che",
+            "che",
+            "～するところの",
+            "関係代名詞・不変化",
+            "ali を受け、関係節の主語になる。"
+          ],
+          [
+            "portano",
+            "portare",
+            "運ぶ",
+            "動詞・直説法現在3人称複数",
+            "複数の翼の作用を表す。"
+          ],
+          [
+            "l'",
+            "il",
+            "その",
+            "定冠詞・男性単数・母音省略形",
+            "uomo に付く。"
+          ],
+          [
+            "uomo",
+            "uomo",
+            "人",
+            "名詞・男性単数",
+            "portano の直接目的語。"
+          ],
+          [
+            "buono",
+            "buono",
+            "善良な",
+            "形容詞・男性単数",
+            "uomo を後ろから修飾する。"
+          ],
+          [
+            "al",
+            "a + il",
+            "～へ",
+            "冠詞付き前置詞・男性単数",
+            "到達点を導く。"
+          ],
+          [
+            "cielo",
+            "cielo",
+            "天、天国",
+            "名詞・男性単数",
+            "運ばれていく先を示す。"
+          ]
+        ]
+      },
+      {
+        "original": "Il genio è la pazienza eterna.",
+        "ja": "天才とは、尽きることのない忍耐である。",
+        "grammar": "Il genio が主語、è が両者を結ぶ動詞、la pazienza eterna が主語を説明する補語。二つの定冠詞は概念を一般的に指す。",
+        "source": "帰属未確認。英語の流布形を載せる引用集があるが、提示のイタリア語を本人の著作・書簡に結び付ける典拠は未確認。",
+        "date": "原典・発表年未詳",
+        "url": "https://quotepark.com/quotes/746726-michelangelo-buonarroti-patience-is-eternal-genius/",
+        "language": "it",
+        "words": [
+          [
+            "Il",
+            "il",
+            "その",
+            "定冠詞・男性単数",
+            "genio に付き、概念全般を指す。"
+          ],
+          [
+            "genio",
+            "genio",
+            "天才、天賦の才",
+            "名詞・男性単数",
+            "è の主語。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "動詞・直説法現在・3人称単数",
+            "主語と補語を結ぶ。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "pazienza に付く。"
+          ],
+          [
+            "pazienza",
+            "pazienza",
+            "忍耐",
+            "名詞・女性単数",
+            "主語を説明する補語の中心。"
+          ],
+          [
+            "eterna",
+            "eterno",
+            "永遠の",
+            "形容詞・女性単数",
+            "pazienza と性・数が一致する。"
+          ]
+        ]
+      },
+      {
+        "original": "D’un oggetto leggiadro e pellegrino,\nd’un fonte di pietà nasce ’l mie male.",
+        "ja": "優美で、たぐいまれなものから、憐れみの泉から、私の苦しみが生まれる。",
+        "grammar": "二つの d’un … が同じ源を言い換え、動詞 nasce の後に主語 ’l mie male が続く。文頭の di は起点を表す。pietà は「憐れみ」。ご提示の「Da una cosa così dolce, da una tale fonte di ogni delizia, nasce ogni mio dolore.」は、ジョゼフ・トゥシアーニ英訳で「喜び」を前面に出した表現に近い現代イタリア語の言い換え。",
+        "source": "ミケランジェロ『詩集（Rime）』第16番（ジラルディ版）。本文はウォルター・ビンニ「Le rime」でも確認できる。",
+        "date": "16世紀（執筆・初出の確年未詳）。ジラルディ校訂版1960年刊。",
+        "url": "https://www.fondowalterbinni.it/ocwb/data/12-Dante%20Michelangelo%20Monti%20Carducci%20e%20altri%20saggi%201941-1983/02-Michelangelo%20scrittore/02-04.html",
+        "language": "it",
+        "words": [
+          [
+            "D’",
+            "di",
+            "～から",
+            "前置詞・母音省略形",
+            "苦しみの生じる源を示す。"
+          ],
+          [
+            "un",
+            "uno",
+            "ある",
+            "不定冠詞・男性単数",
+            "oggetto を限定する。"
+          ],
+          [
+            "oggetto",
+            "oggetto",
+            "対象、もの",
+            "名詞・男性単数",
+            "前置詞 di の目的語。愛の対象を指す。"
+          ],
+          [
+            "leggiadro",
+            "leggiadro",
+            "優美な",
+            "形容詞・男性単数",
+            "oggetto を修飾する。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "二つの形容詞を結ぶ。"
+          ],
+          [
+            "pellegrino",
+            "pellegrino",
+            "たぐいまれな",
+            "形容詞・男性単数・文語義",
+            "leggiadro と並んで oggetto を修飾する。"
+          ],
+          [
+            "d’",
+            "di",
+            "～から",
+            "前置詞・母音省略形",
+            "冒頭の前置詞句を、泉の比喩で言い換える。"
+          ],
+          [
+            "un",
+            "uno",
+            "ある",
+            "不定冠詞・男性単数",
+            "文語で男性として用いた fonte に付く。"
+          ],
+          [
+            "fonte",
+            "fonte",
+            "泉、源",
+            "名詞・ここでは男性単数",
+            "前置詞 di の目的語。現代語では通常女性名詞。"
+          ],
+          [
+            "di",
+            "di",
+            "～の",
+            "前置詞",
+            "泉が何の泉かを示す。"
+          ],
+          [
+            "pietà",
+            "pietà",
+            "憐れみ、慈しみ",
+            "名詞・女性単数・不変化",
+            "di の目的語。"
+          ],
+          [
+            "nasce",
+            "nascere",
+            "生まれる",
+            "動詞・直説法現在・3人称単数",
+            "後置された主語 male を受ける。"
+          ],
+          [
+            "’l",
+            "il",
+            "その",
+            "定冠詞・男性単数・語頭母音の脱落",
+            "mie male に付く。現代標準語の il に相当。"
+          ],
+          [
+            "mie",
+            "mio",
+            "私の",
+            "所有形容詞・古いトスカーナ語の形",
+            "男性単数の male を限定する。"
+          ],
+          [
+            "male",
+            "male",
+            "苦しみ、苦痛",
+            "名詞・男性単数",
+            "nasce の後に置かれた主語。"
+          ]
+        ]
+      },
+      {
+        "original": "Le sciocchezze fanno la perfezione, e la perfezione non è una sciocchezza.",
+        "ja": "些細なことの積み重ねが完璧を生む。そして完璧は、決して些細なことではない。",
+        "grammar": "前半の目的語 la perfezione が後半の主語に変わる。sciocchezza の通常の意味は「愚かなこと、くだらないこと」。ここでは彫像に施す細かな手直しを、小事と見なす訪問者の言葉を受ける。",
+        "source": "【後世の逸話・提示された伊訳】サミュエル・スマイルズ『Self-Help』に、工房の訪問者に答える彫刻家の英語の逸話として収録。本人のイタリア語の記録は未確認。",
+        "date": "『Self-Help』初版1859年。提示された伊訳の初出年不詳。",
+        "url": "https://www.gutenberg.org/files/935/935-h/935-h.htm",
+        "language": "it",
+        "words": [
+          [
+            "Le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "sciocchezze を限定する。"
+          ],
+          [
+            "sciocchezze",
+            "sciocchezza",
+            "些細なこと",
+            "名詞・女性複数",
+            "fanno の主語。"
+          ],
+          [
+            "fanno",
+            "fare",
+            "生む、作る",
+            "動詞・直説法現在3人称複数",
+            "複数主語を受ける他動詞。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "目的語の perfezione に付く。"
+          ],
+          [
+            "perfezione",
+            "perfezione",
+            "完璧、完成",
+            "名詞・女性単数",
+            "fanno の直接目的語。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "前後の節をつなぐ。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "主語の perfezione に付く。"
+          ],
+          [
+            "perfezione",
+            "perfezione",
+            "完璧",
+            "名詞・女性単数",
+            "è の主語。"
+          ],
+          [
+            "non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "è を否定する。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称単数",
+            "主語と述語名詞を結ぶ。"
+          ],
+          [
+            "una",
+            "una",
+            "一つの",
+            "不定冠詞・女性単数",
+            "sciocchezza を導く。"
+          ],
+          [
+            "sciocchezza",
+            "sciocchezza",
+            "取るに足りないこと",
+            "名詞・女性単数",
+            "主語が何かを示す述語名詞。"
+          ]
+        ]
+      },
+      {
+        "original": "ché non è danno pari al tempo perso.",
+        "ja": "失われた時間に匹敵する損失などないからだ。",
+        "grammar": "ché は理由を導く詩語。自分を害してきたという詩人の嘆きを受ける。è は存在を表し、直後の danno が主語になる。pari a は「～に等しい」。ご提示の Non c’è danno più grande di quello del tempo sprecato. は、原詩の比較を現代語で言い換えた形。",
+        "source": "ミケランジェロ『詩集』第51番「Oilmè, oilmè, ch’i’ son tradito」第11行（Girardi校訂版）",
+        "date": "1530年頃成立、校訂版1960年",
+        "url": "https://it.wikisource.org/wiki/Pagina:Buonarroti,_Michelangelo_–_Rime,_1960_–_BEIC_1775670.djvu/31",
+        "language": "it",
+        "words": [
+          [
+            "ché",
+            "ché",
+            "なぜなら",
+            "理由を表す接続詞",
+            "直前の嘆きに理由を添える。"
+          ],
+          [
+            "non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "存在を表す è を否定。"
+          ],
+          [
+            "è",
+            "essere",
+            "存在する",
+            "動詞・直説法現在3人称単数",
+            "「～がある」を表す。"
+          ],
+          [
+            "danno",
+            "danno",
+            "損失",
+            "名詞・男性単数",
+            "è の後置主語。"
+          ],
+          [
+            "pari",
+            "pari",
+            "等しい",
+            "形容詞・性数不変",
+            "danno を修飾し、比較対象を a で導く。"
+          ],
+          [
+            "al",
+            "a＋il",
+            "～に",
+            "冠詞前置詞・男性単数",
+            "pari の比較対象 tempo を導く。"
+          ],
+          [
+            "tempo",
+            "tempo",
+            "時間",
+            "名詞・男性単数",
+            "al の補語。"
+          ],
+          [
+            "perso",
+            "perdere",
+            "失われた",
+            "過去分詞・男性単数",
+            "tempo を形容詞的に修飾。"
+          ]
+        ]
+      },
+      {
+        "original": "Il pericolo maggiore per la maggior parte di noi non sta nel fissare il nostro obiettivo troppo in alto e non essere all'altezza; ma nel fissare il nostro obiettivo troppo in basso e raggiungere il nostro obiettivo.",
+        "ja": "私たちの多くにとって最大の危険は、目標を高く掲げすぎて力が及ばないことよりも、低く設定しすぎて、その目標を達成してしまうことにある。",
+        "grammar": "主語は Il pericolo maggiore、述語は sta。non sta nel … ma nel … という対句の各側に、e で二つの不定詞を並べる。essere all’altezza は「必要な水準に達する、力量がある」。",
+        "source": "帰属に異論のある格言。1980年刊の E. C. McKenzie の引用集に英語の無署名例が報告され、後年ミケランジェロの名で流布。提示のイタリア語の原典は未確認。",
+        "date": "イタリア語の初出未詳。英語の掲載例は1980年。",
+        "url": "https://quotepark.com/quotes/789216-michelangelo-buonarroti-the-greater-danger-for-most-of-us-lies-not-in-sett/",
+        "language": "it",
+        "words": [
+          [
+            "Il",
+            "il",
+            "その",
+            "定冠詞・男性単数",
+            "pericolo に付く。"
+          ],
+          [
+            "pericolo",
+            "pericolo",
+            "危険",
+            "名詞・男性単数",
+            "主語の中心。"
+          ],
+          [
+            "maggiore",
+            "maggiore",
+            "より大きな、最大の",
+            "形容詞・単数・grande の比較級",
+            "il pericolo maggiore のまとまりで「最大の危険」。"
+          ],
+          [
+            "per",
+            "per",
+            "～にとって",
+            "前置詞",
+            "どの人々にとっての危険かを示す。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "parte に付く。"
+          ],
+          [
+            "maggior",
+            "maggiore",
+            "より大きな",
+            "形容詞・単数・語尾脱落形",
+            "la maggior parte で「大部分」。"
+          ],
+          [
+            "parte",
+            "parte",
+            "部分",
+            "名詞・女性単数",
+            "per の目的語の中心。"
+          ],
+          [
+            "di",
+            "di",
+            "～のうちの",
+            "前置詞",
+            "大部分を取り出す集団を示す。"
+          ],
+          [
+            "noi",
+            "noi",
+            "私たち",
+            "強勢形人称代名詞・1人称複数",
+            "di の目的語。"
+          ],
+          [
+            "non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "sta を否定し、後の ma による訂正を予告する。"
+          ],
+          [
+            "sta",
+            "stare",
+            "ある、存する",
+            "動詞・直説法現在・3人称単数",
+            "主語 pericolo を受け、何に危険があるかを述べる。"
+          ],
+          [
+            "nel",
+            "in + il",
+            "～することに",
+            "前置詞と定冠詞の結合形・男性単数",
+            "不定詞句を名詞として導く。"
+          ],
+          [
+            "fissare",
+            "fissare",
+            "定める",
+            "動詞・不定詞",
+            "目標を設定する行為を表す。"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "定冠詞・男性単数",
+            "obiettivo に付く。"
+          ],
+          [
+            "nostro",
+            "nostro",
+            "私たちの",
+            "所有形容詞・男性単数",
+            "obiettivo を限定する。"
+          ],
+          [
+            "obiettivo",
+            "obiettivo",
+            "目標",
+            "名詞・男性単数",
+            "fissare の直接目的語。"
+          ],
+          [
+            "troppo",
+            "troppo",
+            "あまりにも",
+            "程度副詞",
+            "in alto の程度を強める。"
+          ],
+          [
+            "in",
+            "in",
+            "～に",
+            "前置詞",
+            "alto と組んで高さを表す。"
+          ],
+          [
+            "alto",
+            "alto",
+            "高いところ",
+            "形容詞の名詞的用法・男性単数",
+            "in alto で「高く」。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "fissare と non essere の不定詞句を並べる。"
+          ],
+          [
+            "non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "essere を否定する。"
+          ],
+          [
+            "essere",
+            "essere",
+            "～である",
+            "動詞・不定詞",
+            "essere all’altezza で「期待・水準に見合う」。"
+          ],
+          [
+            "all'",
+            "a + la",
+            "～の高さに",
+            "前置詞と定冠詞の結合形・母音省略",
+            "altezza の前に置かれ、慣用句を作る。"
+          ],
+          [
+            "altezza",
+            "altezza",
+            "高さ、水準",
+            "名詞・女性単数",
+            "all’altezza で課題に見合うだけの力量を表す。"
+          ],
+          [
+            "ma",
+            "ma",
+            "むしろ",
+            "等位接続詞",
+            "最初に否定した内容に対し、危険のあるところを示す。"
+          ],
+          [
+            "nel",
+            "in + il",
+            "～することに",
+            "前置詞と定冠詞の結合形・男性単数",
+            "前半の nel に対応する。"
+          ],
+          [
+            "fissare",
+            "fissare",
+            "定める",
+            "動詞・不定詞",
+            "後半の第1の行為を表す。"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "定冠詞・男性単数",
+            "obiettivo に付く。"
+          ],
+          [
+            "nostro",
+            "nostro",
+            "私たちの",
+            "所有形容詞・男性単数",
+            "obiettivo を限定する。"
+          ],
+          [
+            "obiettivo",
+            "obiettivo",
+            "目標",
+            "名詞・男性単数",
+            "fissare の直接目的語。"
+          ],
+          [
+            "troppo",
+            "troppo",
+            "あまりにも",
+            "程度副詞",
+            "in basso の程度を強める。"
+          ],
+          [
+            "in",
+            "in",
+            "～に",
+            "前置詞",
+            "basso と組んで低さを表す。"
+          ],
+          [
+            "basso",
+            "basso",
+            "低いところ",
+            "形容詞の名詞的用法・男性単数",
+            "in basso で「低く」。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "fissare と raggiungere の不定詞句を並べる。"
+          ],
+          [
+            "raggiungere",
+            "raggiungere",
+            "達する、達成する",
+            "動詞・不定詞",
+            "後半の第2の行為を表す。"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "定冠詞・男性単数",
+            "obiettivo に付く。"
+          ],
+          [
+            "nostro",
+            "nostro",
+            "私たちの",
+            "所有形容詞・男性単数",
+            "obiettivo を限定する。"
+          ],
+          [
+            "obiettivo",
+            "obiettivo",
+            "目標",
+            "名詞・男性単数",
+            "raggiungere の直接目的語。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ralph-waldo-emerson",
+    "name": "ラルフ・ウォルドー・エマソン",
+    "native": "Ralph Waldo Emerson",
+    "genre": "哲学・思想／アメリカ超越主義",
+    "dates": "1803–1882",
+    "year": 1803,
+    "quotes": [
+      {
+        "original": "Trust thyself: every heart vibrates to that iron string.",
+        "ja": "汝自身を信頼せよ。すべての心は、その鉄の弦に共鳴する。",
+        "grammar": "命令文 Trust thyself に、コロンでその理由・普遍性を表す平叙文が続く。thyself は古風な再帰代名詞（現代英語 yourself）。every heart は単数扱いで vibrates と三人称単数現在を用いる。to は「〜に呼応して」。iron string は揺るぎない内なる確信を象徴する比喩。",
+        "source": "Essays: First Series, “Self-Reliance”",
+        "date": "1841",
+        "url": "https://emersoncentral.com/texts/essays-first-series/self-reliance/",
+        "language": "en",
+        "words": [
+          [
+            "Trust",
+            "trust",
+            "信頼せよ",
+            "動詞・命令形",
+            "thyself を目的語に取る述語"
+          ],
+          [
+            "thyself",
+            "thyself",
+            "汝自身を",
+            "古風な二人称単数再帰代名詞・目的格",
+            "Trust の目的語"
+          ],
+          [
+            "every",
+            "every",
+            "すべての",
+            "限定詞",
+            "heart を修飾"
+          ],
+          [
+            "heart",
+            "heart",
+            "心",
+            "可算名詞・単数形",
+            "vibrates の主語"
+          ],
+          [
+            "vibrates",
+            "vibrate",
+            "共鳴する・振動する",
+            "動詞・現在形・三人称単数",
+            "第二節の述語"
+          ],
+          [
+            "to",
+            "to",
+            "〜に応じて",
+            "前置詞",
+            "that iron string を導く"
+          ],
+          [
+            "that",
+            "that",
+            "その",
+            "指示限定詞",
+            "string を修飾"
+          ],
+          [
+            "iron",
+            "iron",
+            "鉄の",
+            "名詞の形容詞的用法",
+            "string を修飾"
+          ],
+          [
+            "string",
+            "string",
+            "弦",
+            "名詞・単数形",
+            "to の目的語"
+          ]
+        ]
+      },
+      {
+        "original": "Nothing is at last sacred but the integrity of your own mind.",
+        "ja": "究極的に神聖なのは、ただ自らの精神の誠実さだけである。",
+        "grammar": "Nothing ... but ... は「〜以外の何ものも…ない」を表す限定構文。at last は「結局・究極的には」、sacred は主格補語。integrity は「完全性、一体性、誠実さ」で、of your own mind がその内容を限定する。own は所有代名詞でなく強調の形容詞。",
+        "source": "Essays: First Series, “Self-Reliance”",
+        "date": "1841",
+        "url": "https://emersoncentral.com/texts/essays-first-series/self-reliance/",
+        "language": "en",
+        "words": [
+          [
+            "Nothing",
+            "nothing",
+            "何ものも〜ない",
+            "不定代名詞・単数扱い",
+            "主語"
+          ],
+          [
+            "is",
+            "be",
+            "〜である",
+            "動詞・現在形・三人称単数",
+            "連結動詞"
+          ],
+          [
+            "at",
+            "at",
+            "〜に（at last の一部）",
+            "前置詞",
+            "副詞句 at last の構成要素"
+          ],
+          [
+            "last",
+            "last",
+            "最後（at last で結局）",
+            "名詞的要素・慣用句",
+            "at last を構成"
+          ],
+          [
+            "sacred",
+            "sacred",
+            "神聖な",
+            "形容詞",
+            "主格補語"
+          ],
+          [
+            "but",
+            "but",
+            "〜を除いて",
+            "前置詞相当の除外用法",
+            "例外となる名詞句を導く"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "integrity を限定"
+          ],
+          [
+            "integrity",
+            "integrity",
+            "誠実さ・完全性",
+            "抽象名詞",
+            "but に続く名詞句の中心"
+          ],
+          [
+            "of",
+            "of",
+            "〜の",
+            "前置詞",
+            "mind に係る前置詞句を導く"
+          ],
+          [
+            "your",
+            "your",
+            "あなたの",
+            "所有限定詞",
+            "mind を限定"
+          ],
+          [
+            "own",
+            "own",
+            "自身の",
+            "強調形容詞",
+            "mind を修飾"
+          ],
+          [
+            "mind",
+            "mind",
+            "精神・心",
+            "名詞・単数形",
+            "of の目的語"
+          ]
+        ]
+      },
+      {
+        "original": "Nothing can bring you peace but yourself.",
+        "ja": "自分自身以外の何ものも、あなたに平穏をもたらすことはできない。",
+        "grammar": "Nothing ... but yourself は「自分以外には何も〜できない」の除外構文。can bring は助動詞 can＋原形 bring。bring you peace は SVOO の二重目的語構文（you が間接目的語、peace が直接目的語）。yourself は再帰代名詞の強調・除外用法。",
+        "source": "Essays: First Series, “Self-Reliance”",
+        "date": "1841",
+        "url": "https://emersoncentral.com/texts/essays-first-series/self-reliance/",
+        "language": "en",
+        "words": [
+          [
+            "Nothing",
+            "nothing",
+            "何ものも〜ない",
+            "不定代名詞・単数扱い",
+            "主語"
+          ],
+          [
+            "can",
+            "can",
+            "〜できる",
+            "法助動詞・現在形",
+            "bring とともに述語"
+          ],
+          [
+            "bring",
+            "bring",
+            "もたらす",
+            "動詞・原形",
+            "二重目的語 you / peace を取る"
+          ],
+          [
+            "you",
+            "you",
+            "あなたに",
+            "人称代名詞・目的格",
+            "間接目的語"
+          ],
+          [
+            "peace",
+            "peace",
+            "平穏",
+            "抽象名詞",
+            "直接目的語"
+          ],
+          [
+            "but",
+            "but",
+            "〜を除いて",
+            "前置詞相当の除外用法",
+            "yourself を導く"
+          ],
+          [
+            "yourself",
+            "yourself",
+            "あなた自身",
+            "再帰代名詞",
+            "but の目的語"
+          ]
+        ]
+      },
+      {
+        "original": "Envy is ignorance; imitation is suicide.",
+        "ja": "嫉妬は無知であり、模倣は自殺である。",
+        "grammar": "二つの SVC（主語＋be動詞＋補語）構文をセミコロンで並列した簡潔な対句。envy と imitation は抽象名詞、ignorance と suicide は比喩的な名詞補語。原文の長い文脈では 'envy is ignorance; that imitation is suicide' と述べられる部分を、独立した名句として整形したもの。",
+        "source": "Essays: First Series, “Self-Reliance”",
+        "date": "1841",
+        "url": "https://emersoncentral.com/texts/essays-first-series/self-reliance/",
+        "language": "en",
+        "words": [
+          [
+            "Envy",
+            "envy",
+            "嫉妬",
+            "抽象名詞・単数扱い",
+            "第一節の主語"
+          ],
+          [
+            "is",
+            "be",
+            "〜である",
+            "動詞・現在形・三人称単数",
+            "第一節の連結動詞"
+          ],
+          [
+            "ignorance",
+            "ignorance",
+            "無知",
+            "抽象名詞",
+            "第一節の主格補語"
+          ],
+          [
+            "imitation",
+            "imitation",
+            "模倣",
+            "抽象名詞",
+            "第二節の主語"
+          ],
+          [
+            "is",
+            "be",
+            "〜である",
+            "動詞・現在形・三人称単数",
+            "第二節の連結動詞"
+          ],
+          [
+            "suicide",
+            "suicide",
+            "自殺・自己破壊",
+            "名詞・比喩的用法",
+            "第二節の主格補語"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "giorgia-meloni",
+    "name": "ジョルジャ・メローニ",
+    "native": "Giorgia Meloni",
+    "genre": "政治・演説",
+    "dates": "1977–",
+    "year": 1977,
+    "quotes": [
+      {
+        "original": "Nella vita non esistono le scorciatoie. Quando pensi che esiste una scorciatoia per arrivare dove vuoi arrivare, hai già fallito. Non devi puntare al successo, ma al lavoro, perché l'unica cosa che ti può portare a qualsiasi forma di successo è il lavoro. Se pensi che puoi saltare quel lavoro per arrivare al successo, il successo non arriva e, se arriva, è effimero. Il cammino è il bello, non è la meta: è il cammino che ti forma e, se tu non fai quel cammino, non sei neanche in grado di gestire la meta.",
+        "ja": "人生に近道など存在しません。自分が行きたいところへ近道でたどり着けると思った時点で、すでに失敗しているのです。目指すべきは成功ではなく、仕事に取り組むことです。なぜなら、どのような形の成功であっても、そこへ導いてくれるのは仕事だからです。その仕事を省いて成功にたどり着けると思っても、成功は訪れず、仮に訪れたとしても束の間のものです。美しいのは目的地ではなく、道のりなのです。その道のりこそがあなたを形づくり、その道を歩まなければ、目的地に到達しても、それを生かすことすらできません。",
+        "grammar": "2024年5月12日公開、Diletta Leotta『Mamma Dilettante』母の日特別編のインタビュー。これは利用者提供テキストを報道引用と照合して校訂した抜粋で、公式完全逐語録ではない。最後の『quando per un immigrato se ne spendono』は文脈と不一致のため除外。nella=in+la、non esistono le scorciatoie は複数主語と3人称複数動詞、quando+直説法は時の節、hai già fallito は複合過去、dovere+不定詞は義務、puntare a+名詞は目標、potere+不定詞、se+直説法の条件節、è effimero の形容詞叙述、è il cammino che ti forma は強調構文、in grado di+不定詞は能力を表す。lavoroは『労働・仕事・努力して取り組むこと』、camminoは過程・道のり、metaは目的地・目標。",
+        "source": "Diletta Leotta, podcast «Mamma Dilettante», episodio speciale «Buona Festa della Mamma! con Giorgia Meloni»（番組公式YouTube動画、Adnkronos報道・Agenzia Novaによる発言確認）",
+        "date": "2024-05-12",
+        "url": "https://www.youtube.com/watch?v=sBCJcodSk6o",
+        "language": "it",
+        "words": [
+          [
+            "Nella",
+            "in+la",
+            "〜の中で",
+            "前置詞＋冠詞",
+            "vitaを導く"
+          ],
+          [
+            "vita",
+            "vita",
+            "人生",
+            "女性単数名詞",
+            "前置詞の目的語"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "esistono",
+            "esistere",
+            "存在する",
+            "直説法現在3人称複数",
+            "述語"
+          ],
+          [
+            "le",
+            "il",
+            "その",
+            "女性複数定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "scorciatoie",
+            "scorciatoia",
+            "近道",
+            "女性複数名詞",
+            "主語"
+          ],
+          [
+            "Quando",
+            "quando",
+            "〜するとき",
+            "従属接続詞",
+            "時の節を導く"
+          ],
+          [
+            "pensi",
+            "pensare",
+            "考える",
+            "直説法現在2人称単数",
+            "従属節の述語"
+          ],
+          [
+            "che",
+            "che",
+            "〜ということ・〜するもの",
+            "接続詞または関係代名詞",
+            "内容節または関係節を導く"
+          ],
+          [
+            "esiste",
+            "esistere",
+            "存在する",
+            "直説法現在3人称単数",
+            "述語"
+          ],
+          [
+            "una",
+            "uno",
+            "一つの",
+            "女性単数不定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "scorciatoia",
+            "scorciatoia",
+            "近道",
+            "女性単数名詞",
+            "主語"
+          ],
+          [
+            "per",
+            "per",
+            "〜するために",
+            "前置詞",
+            "目的を示す"
+          ],
+          [
+            "arrivare",
+            "arrivare",
+            "到着する",
+            "不定詞",
+            "目的句を構成"
+          ],
+          [
+            "dove",
+            "dove",
+            "〜するところに",
+            "関係副詞",
+            "場所を示す"
+          ],
+          [
+            "vuoi",
+            "volere",
+            "望む",
+            "直説法現在2人称単数",
+            "不定詞を取る"
+          ],
+          [
+            "arrivare",
+            "arrivare",
+            "到着する",
+            "不定詞",
+            "目的句を構成"
+          ],
+          [
+            "hai",
+            "avere",
+            "あなたは〜した",
+            "直説法現在2人称単数",
+            "複合過去の助動詞"
+          ],
+          [
+            "già",
+            "già",
+            "すでに",
+            "副詞",
+            "述語を修飾"
+          ],
+          [
+            "fallito",
+            "fallire",
+            "失敗した",
+            "過去分詞",
+            "複合過去の本動詞"
+          ],
+          [
+            "Non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "devi",
+            "dovere",
+            "しなければならない",
+            "直説法現在2人称単数",
+            "不定詞を取る義務表現"
+          ],
+          [
+            "puntare",
+            "puntare",
+            "目指す",
+            "不定詞",
+            "deviの補語"
+          ],
+          [
+            "al",
+            "a+il",
+            "〜へ",
+            "前置詞＋男性単数定冠詞",
+            "目標を導く"
+          ],
+          [
+            "successo",
+            "successo",
+            "成功",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "ma",
+            "ma",
+            "しかし・むしろ",
+            "等位接続詞",
+            "対比"
+          ],
+          [
+            "al",
+            "a+il",
+            "〜へ",
+            "前置詞＋男性単数定冠詞",
+            "目標を導く"
+          ],
+          [
+            "lavoro",
+            "lavoro",
+            "仕事・努力",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "perché",
+            "perché",
+            "なぜなら",
+            "従属接続詞",
+            "理由を導く"
+          ],
+          [
+            "l'unica",
+            "la+unico",
+            "唯一の",
+            "女性単数冠詞＋形容詞",
+            "cosaを修飾"
+          ],
+          [
+            "cosa",
+            "cosa",
+            "こと・もの",
+            "女性単数名詞",
+            "主語"
+          ],
+          [
+            "che",
+            "che",
+            "〜ということ・〜するもの",
+            "接続詞または関係代名詞",
+            "内容節または関係節を導く"
+          ],
+          [
+            "ti",
+            "tu",
+            "あなたを・あなたに",
+            "弱形代名詞2人称単数",
+            "動詞の目的語"
+          ],
+          [
+            "può",
+            "potere",
+            "できる",
+            "直説法現在3人称単数",
+            "不定詞を取る"
+          ],
+          [
+            "portare",
+            "portare",
+            "導く",
+            "不定詞",
+            "puòの補語"
+          ],
+          [
+            "a",
+            "a",
+            "〜へ",
+            "前置詞",
+            "到達点を示す"
+          ],
+          [
+            "qualsiasi",
+            "qualsiasi",
+            "いかなる〜でも",
+            "不変化限定詞",
+            "formaを修飾"
+          ],
+          [
+            "forma",
+            "formare",
+            "形づくる",
+            "直説法現在3人称単数",
+            "関係節の述語"
+          ],
+          [
+            "di",
+            "di",
+            "〜の",
+            "前置詞",
+            "名詞間の関係を示す"
+          ],
+          [
+            "successo",
+            "successo",
+            "成功",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "男性単数定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "lavoro",
+            "lavoro",
+            "仕事・努力",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "Se",
+            "se",
+            "もし",
+            "従属接続詞",
+            "条件節を導く"
+          ],
+          [
+            "pensi",
+            "pensare",
+            "考える",
+            "直説法現在2人称単数",
+            "従属節の述語"
+          ],
+          [
+            "che",
+            "che",
+            "〜ということ・〜するもの",
+            "接続詞または関係代名詞",
+            "内容節または関係節を導く"
+          ],
+          [
+            "puoi",
+            "potere",
+            "できる",
+            "直説法現在2人称単数",
+            "不定詞を取る"
+          ],
+          [
+            "saltare",
+            "saltare",
+            "省く",
+            "不定詞",
+            "puoiの補語"
+          ],
+          [
+            "quel",
+            "quello",
+            "その",
+            "男性単数指示限定詞",
+            "lavoroを修飾"
+          ],
+          [
+            "lavoro",
+            "lavoro",
+            "仕事・努力",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "per",
+            "per",
+            "〜するために",
+            "前置詞",
+            "目的を示す"
+          ],
+          [
+            "arrivare",
+            "arrivare",
+            "到着する",
+            "不定詞",
+            "目的句を構成"
+          ],
+          [
+            "al",
+            "a+il",
+            "〜へ",
+            "前置詞＋男性単数定冠詞",
+            "目標を導く"
+          ],
+          [
+            "successo",
+            "successo",
+            "成功",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "男性単数定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "successo",
+            "successo",
+            "成功",
+            "男性単数名詞",
+            "目標または主語"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "arriva",
+            "arrivare",
+            "到来する",
+            "直説法現在3人称単数",
+            "述語"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "節を結ぶ"
+          ],
+          [
+            "se",
+            "se",
+            "もし",
+            "従属接続詞",
+            "条件節を導く"
+          ],
+          [
+            "arriva",
+            "arrivare",
+            "到来する",
+            "直説法現在3人称単数",
+            "述語"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "effimero",
+            "effimero",
+            "はかない",
+            "男性単数形容詞",
+            "主格補語"
+          ],
+          [
+            "Il",
+            "il",
+            "その",
+            "男性単数定冠詞",
+            "camminoを限定"
+          ],
+          [
+            "cammino",
+            "cammino",
+            "道のり",
+            "男性単数名詞",
+            "主語または先行詞"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "男性単数定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "bello",
+            "bello",
+            "美しいもの",
+            "形容詞男性単数・名詞的用法",
+            "補語"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "la",
+            "il",
+            "その",
+            "女性単数定冠詞",
+            "metaを限定"
+          ],
+          [
+            "meta",
+            "meta",
+            "目的地",
+            "女性単数名詞",
+            "補語または目的語"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "il",
+            "il",
+            "その",
+            "男性単数定冠詞",
+            "名詞を限定"
+          ],
+          [
+            "cammino",
+            "cammino",
+            "道のり",
+            "男性単数名詞",
+            "主語または先行詞"
+          ],
+          [
+            "che",
+            "che",
+            "〜ということ・〜するもの",
+            "接続詞または関係代名詞",
+            "内容節または関係節を導く"
+          ],
+          [
+            "ti",
+            "tu",
+            "あなたを・あなたに",
+            "弱形代名詞2人称単数",
+            "動詞の目的語"
+          ],
+          [
+            "forma",
+            "formare",
+            "形づくる",
+            "直説法現在3人称単数",
+            "関係節の述語"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "節を結ぶ"
+          ],
+          [
+            "se",
+            "se",
+            "もし",
+            "従属接続詞",
+            "条件節を導く"
+          ],
+          [
+            "tu",
+            "tu",
+            "あなた",
+            "強勢人称代名詞主格",
+            "主語"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "fai",
+            "fare",
+            "行う・歩む",
+            "直説法現在2人称単数",
+            "述語"
+          ],
+          [
+            "quel",
+            "quello",
+            "その",
+            "男性単数指示限定詞",
+            "lavoroを修飾"
+          ],
+          [
+            "cammino",
+            "cammino",
+            "道のり",
+            "男性単数名詞",
+            "主語または先行詞"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "述語否定"
+          ],
+          [
+            "sei",
+            "essere",
+            "〜である",
+            "直説法現在2人称単数",
+            "連結動詞"
+          ],
+          [
+            "neanche",
+            "neanche",
+            "〜さえもない",
+            "副詞",
+            "否定を強調"
+          ],
+          [
+            "in",
+            "in",
+            "〜の状態で",
+            "前置詞",
+            "in grado diを形成"
+          ],
+          [
+            "grado",
+            "grado",
+            "能力",
+            "男性単数名詞",
+            "in grado diを形成"
+          ],
+          [
+            "di",
+            "di",
+            "〜の",
+            "前置詞",
+            "名詞間の関係を示す"
+          ],
+          [
+            "gestire",
+            "gestire",
+            "扱う・管理する",
+            "不定詞",
+            "能力の対象"
+          ],
+          [
+            "la",
+            "il",
+            "その",
+            "女性単数定冠詞",
+            "metaを限定"
+          ],
+          [
+            "meta",
+            "meta",
+            "目的地",
+            "女性単数名詞",
+            "補語または目的語"
+          ]
+        ]
+      },
+      {
+        "original": "Se vuoi essere cittadino italiano, lo devi volere, lo devi sudare, lo devi meritare. E quando la cittadinanza ti viene data si deve celebrare. Da noi funziona così: la cittadinanza non è un diritto, ma un premio per chi rispetta le nostre regole, le nostre leggi e la nostra identità.",
+        "ja": "イタリア国民になりたいのであれば、そのことを自ら望み、汗を流し、それに値する者にならなければならない。そして国籍が与えられたときには、それを祝うべきなのです。私たちの国ではそうなのです。国籍は権利ではなく、私たちの規則、法律、そしてアイデンティティを尊重する者に与えられる褒賞なのです。",
+        "grammar": "2019年10月19日ローマ・サン・ジョヴァンニ広場の中道右派集会「Orgoglio italiano」における演説。公式サイト掲載版を採用。Se＋直説法現在の条件節、volere＋不定詞、dovere＋不定詞による義務、lo＋動詞による目的語の前置、sudare（汗を流す）の比喩用法、venire＋過去分詞による受動態（viene data：主語cittadinanzaに女性単数で一致）、非人称 si deve＋不定詞、da noi（私たちのところでは）、non ... ma ...（〜でなく、むしろ〜）、per chi＋三人称単数動詞による『〜する者のための』、所有形容詞nostre/nostraの性数一致が文法上の要点。国籍・市民権の制度をめぐる政治的主張であり、現行法の一般的な定義そのものではない。",
+        "source": "Discorso alla manifestazione del centrodestra «Orgoglio italiano», Piazza San Giovanni, Roma（本人公式サイト：Il discorso integrale di Giorgia Meloni in piazza San Giovanni a Roma）",
+        "date": "2019-10-19",
+        "url": "https://www.giorgiameloni.it/2019/10/19/il-discorso-integrale-di-giorgia-meloni-in-piazza-san-giovanni-a-roma/",
+        "language": "it",
+        "words": [
+          [
+            "Se",
+            "se",
+            "もし〜なら",
+            "従属接続詞",
+            "条件節を導く"
+          ],
+          [
+            "vuoi",
+            "volere",
+            "あなたは望む",
+            "動詞・直説法現在2人称単数",
+            "条件節の述語"
+          ],
+          [
+            "essere",
+            "essere",
+            "〜である",
+            "不定詞",
+            "vuoi の補語"
+          ],
+          [
+            "cittadino",
+            "cittadino",
+            "国民・市民",
+            "男性名詞単数",
+            "essereの叙述補語"
+          ],
+          [
+            "italiano",
+            "italiano",
+            "イタリアの",
+            "形容詞男性単数",
+            "cittadinoを修飾"
+          ],
+          [
+            "lo",
+            "lo",
+            "それを",
+            "直接目的語代名詞男性単数",
+            "volereの目的語"
+          ],
+          [
+            "devi",
+            "dovere",
+            "〜しなければならない",
+            "直説法現在2人称単数",
+            "義務の助動詞"
+          ],
+          [
+            "volere",
+            "volere",
+            "望む",
+            "不定詞",
+            "deviの補語"
+          ],
+          [
+            "lo",
+            "lo",
+            "それを",
+            "直接目的語代名詞",
+            "sudareの目的語として比喩的に用いる"
+          ],
+          [
+            "devi",
+            "dovere",
+            "〜すべきだ",
+            "直説法現在2人称単数",
+            "義務を示す"
+          ],
+          [
+            "sudare",
+            "sudare",
+            "汗を流して得る",
+            "不定詞",
+            "deviの補語・比喩用法"
+          ],
+          [
+            "lo",
+            "lo",
+            "それを",
+            "直接目的語代名詞",
+            "meritareの目的語"
+          ],
+          [
+            "devi",
+            "dovere",
+            "〜しなければならない",
+            "直説法現在2人称単数",
+            "義務"
+          ],
+          [
+            "meritare",
+            "meritare",
+            "それに値する・勝ち取る",
+            "不定詞",
+            "deviの補語"
+          ],
+          [
+            "E",
+            "e",
+            "そして",
+            "等位接続詞",
+            "前文と接続"
+          ],
+          [
+            "quando",
+            "quando",
+            "〜するとき",
+            "従属接続詞",
+            "時の従属節を導く"
+          ],
+          [
+            "la",
+            "il",
+            "その",
+            "定冠詞女性単数",
+            "cittadinanzaを限定"
+          ],
+          [
+            "cittadinanza",
+            "cittadinanza",
+            "国籍・市民権",
+            "女性名詞単数",
+            "viene dataの主語"
+          ],
+          [
+            "ti",
+            "tu",
+            "あなたに",
+            "間接目的語代名詞2人称単数",
+            "授与の受け手"
+          ],
+          [
+            "viene",
+            "venire",
+            "〜される",
+            "直説法現在3人称単数",
+            "venire＋過去分詞の受動態"
+          ],
+          [
+            "data",
+            "dare",
+            "与えられる",
+            "過去分詞女性単数",
+            "cittadinanzaと性数一致"
+          ],
+          [
+            "si",
+            "si",
+            "人は・一般に",
+            "非人称のsi",
+            "一般的義務を表す"
+          ],
+          [
+            "deve",
+            "dovere",
+            "〜すべき",
+            "直説法現在3人称単数",
+            "非人称述語"
+          ],
+          [
+            "celebrare",
+            "celebrare",
+            "祝う",
+            "不定詞",
+            "deveの補語"
+          ],
+          [
+            "Da",
+            "da",
+            "〜のところでは",
+            "前置詞",
+            "noiとともに慣用的視点を表す"
+          ],
+          [
+            "noi",
+            "noi",
+            "私たち",
+            "強勢人称代名詞",
+            "daの目的語"
+          ],
+          [
+            "funziona",
+            "funzionare",
+            "機能する・行われる",
+            "直説法現在3人称単数",
+            "主節の述語"
+          ],
+          [
+            "così",
+            "così",
+            "このように",
+            "副詞",
+            "funzionaを修飾"
+          ],
+          [
+            "la",
+            "il",
+            "その",
+            "定冠詞女性単数",
+            "cittadinanzaを限定"
+          ],
+          [
+            "cittadinanza",
+            "cittadinanza",
+            "国籍・市民権",
+            "女性名詞単数",
+            "主語"
+          ],
+          [
+            "non",
+            "non",
+            "〜ではない",
+            "否定副詞",
+            "èを否定"
+          ],
+          [
+            "è",
+            "essere",
+            "〜である",
+            "直説法現在3人称単数",
+            "連結動詞"
+          ],
+          [
+            "un",
+            "uno",
+            "一つの",
+            "不定冠詞男性単数",
+            "dirittoを限定"
+          ],
+          [
+            "diritto",
+            "diritto",
+            "権利",
+            "男性名詞単数",
+            "否定された叙述補語"
+          ],
+          [
+            "ma",
+            "ma",
+            "しかし・むしろ",
+            "等位接続詞",
+            "対照的な叙述補語を導く"
+          ],
+          [
+            "un",
+            "uno",
+            "一つの",
+            "不定冠詞男性単数",
+            "premioを限定"
+          ],
+          [
+            "premio",
+            "premio",
+            "褒賞・賞",
+            "男性名詞単数",
+            "肯定側の叙述補語"
+          ],
+          [
+            "per",
+            "per",
+            "〜のための",
+            "前置詞",
+            "対象を導く"
+          ],
+          [
+            "chi",
+            "chi",
+            "〜する者",
+            "関係代名詞・不定人称",
+            "rispettaの主語"
+          ],
+          [
+            "rispetta",
+            "rispettare",
+            "尊重する",
+            "直説法現在3人称単数",
+            "関係節述語"
+          ],
+          [
+            "le",
+            "il",
+            "その",
+            "定冠詞女性複数",
+            "regoleを限定"
+          ],
+          [
+            "nostre",
+            "nostro",
+            "私たちの",
+            "所有形容詞女性複数",
+            "regoleを修飾"
+          ],
+          [
+            "regole",
+            "regola",
+            "規則",
+            "女性名詞複数",
+            "rispettaの目的語"
+          ],
+          [
+            "le",
+            "il",
+            "その",
+            "定冠詞女性複数",
+            "leggiを限定"
+          ],
+          [
+            "nostre",
+            "nostro",
+            "私たちの",
+            "所有形容詞女性複数",
+            "leggiを修飾"
+          ],
+          [
+            "leggi",
+            "legge",
+            "法律",
+            "女性名詞複数",
+            "rispettaの目的語"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "目的語を並列"
+          ],
+          [
+            "la",
+            "il",
+            "その",
+            "定冠詞女性単数",
+            "identitàを限定"
+          ],
+          [
+            "nostra",
+            "nostro",
+            "私たちの",
+            "所有形容詞女性単数",
+            "identitàを修飾"
+          ],
+          [
+            "identità",
+            "identità",
+            "アイデンティティ・帰属意識",
+            "女性名詞単数・不変化",
+            "rispettaの目的語"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "galileo",
+    "name": "ガリレオ・ガリレイ",
+    "native": "Galileo Galilei",
+    "genre": "科学",
+    "dates": "1564年2月15日 ― 1642年1月8日",
+    "year": 1564,
+    "quotes": [
+      {
+        "original": "Eppur si muove.",
+        "ja": "それでも地球は動いている。",
+        "grammar": "Eppur は e pur と分かち書きもする。ここでは先の発言や状況を受ける逆接。si muove の主語 la Terra（地球）は文脈から補う。バレッティの表記は Eppur si move。",
+        "source": "伝承。Giuseppe Baretti, The Italian Library, p. 52。ガリレオ本人の同時代の発言記録は未確認。",
+        "date": "1757年刊。逸話の舞台は1633年。",
+        "url": "https://www.bcs.biblia.org/file/Home/Concorsi%20DOC%20e%20PROG/2024%20Attivit%C3%A0%20scuole/Stefani%2019_01_24%20La%20Bibbia%20di%20Galileo.pdf",
+        "language": "it",
+        "words": [
+          [
+            "Eppur",
+            "eppure",
+            "それでも",
+            "逆接の接続詞・語末母音の脱落形",
+            "前の状況を受けて文全体を導く。別表記は e pur。"
+          ],
+          [
+            "si",
+            "si",
+            "動くという動作を主語自身について示す",
+            "無強勢の代名詞・3人称",
+            "muoversi の一部。この si を日本語で別に訳す必要はない。"
+          ],
+          [
+            "muove",
+            "muoversi",
+            "動く",
+            "代名動詞・直説法現在3人称単数",
+            "省略された単数主語「地球」を受ける述語。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "film-1492-columbus",
+    "name": "映画『1492 コロンブス』",
+    "native": "1492: Conquest of Paradise",
+    "genre": "映画",
+    "dates": "1992年公開",
+    "year": 1992,
+    "quotes": [
+      {
+        "original": "Le ricchezze non rendono l’uomo libero, lo rendono solo più occupato.",
+        "ja": "富は人を自由にしない。ただ、いっそう忙しくするだけだ。",
+        "grammar": "rendere ＋直接目的語＋形容詞で「人をある状態にする」。前半の l’uomo と後半の lo が同じ人を指し、二つの目的格補語 libero「自由な」と più occupato「より忙しい」が対比される。",
+        "source": "映画『1492 コロンブス』（監督リドリー・スコット）のイタリア語版で、登場人物コロンブスが語る台詞。史実の本人の発言としては典拠未確認。",
+        "date": "映画公開1992年",
+        "url": "https://aforismi.meglio.it/frasi-film/1492-la-conquista-del-paradiso",
+        "language": "it",
+        "words": [
+          [
+            "Le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "総称的な ricchezze を導く。"
+          ],
+          [
+            "ricchezze",
+            "ricchezza",
+            "富、財産",
+            "名詞・女性複数",
+            "前後二つの rendono に共通する主語。"
+          ],
+          [
+            "non",
+            "non",
+            "～ない",
+            "否定副詞",
+            "第一の rendono を否定する。"
+          ],
+          [
+            "rendono",
+            "rendere",
+            "～を…にする",
+            "動詞・直説法現在3人称複数",
+            "目的語 l’uomo と目的格補語 libero を取る。"
+          ],
+          [
+            "l’",
+            "lo",
+            "その",
+            "定冠詞・男性単数、母音前の省略形",
+            "一般的な人間を表す uomo を限定する。"
+          ],
+          [
+            "uomo",
+            "uomo",
+            "人",
+            "名詞・男性単数",
+            "rendono の直接目的語。"
+          ],
+          [
+            "libero",
+            "libero",
+            "自由な",
+            "形容詞・男性単数",
+            "uomo の状態を示す目的格補語。"
+          ],
+          [
+            "lo",
+            "lo",
+            "その人を",
+            "無強勢の直接目的語代名詞・3人称男性単数",
+            "前半の l’uomo を受け、定動詞の直前に置かれる。"
+          ],
+          [
+            "rendono",
+            "rendere",
+            "～を…にする",
+            "動詞・直説法現在3人称複数",
+            "後半の述語。lo と più occupato を結ぶ。"
+          ],
+          [
+            "solo",
+            "solo",
+            "ただ～だけ",
+            "限定の副詞・不変化",
+            "忙しくすることだけに効果を限る。"
+          ],
+          [
+            "più",
+            "più",
+            "もっと",
+            "程度の副詞・不変化",
+            "occupato とともに比較級を作る。"
+          ],
+          [
+            "occupato",
+            "occupato",
+            "忙しい",
+            "形容詞・男性単数。occupare の過去分詞由来",
+            "lo に一致する目的格補語。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "italian-proverbs",
+    "name": "イタリアのことわざ",
+    "native": "Proverbi italiani",
+    "genre": "文学",
+    "dates": "成立年不詳。収録句の文献用例は少なくとも1863年。",
+    "year": 1863,
+    "quotes": [
+      {
+        "original": "Non tutte le ciambelle riescono col buco.",
+        "ja": "輪菓子を焼いても、きれいな穴ができるとは限らない。何事もいつも思いどおりにいくわけではない。",
+        "grammar": "Non tutte は「すべてが～というわけではない」という部分否定。riescono は「出来上がる」、col は con il の縮約形。焼き上がりの姿を、物事の成否に重ねたことわざ。",
+        "source": "イタリアのことわざ。セルバンテス文化センター『多言語ことわざ辞典』。同じ形がピエトロ・コレッリ『La stella d’Italia』第5巻535頁に見える。",
+        "date": "成立年不詳。コレッリの用例は1863年。",
+        "url": "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=8&Par=59241",
+        "language": "it",
+        "words": [
+          [
+            "Non",
+            "non",
+            "すべてが～というわけではない",
+            "否定副詞",
+            "tutte にかかり、全体についての断定を否定。"
+          ],
+          [
+            "tutte",
+            "tutto",
+            "すべての",
+            "不定形容詞・女性複数",
+            "ciambelle に一致する。"
+          ],
+          [
+            "le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "ciambelle を総称的に限定。"
+          ],
+          [
+            "ciambelle",
+            "ciambella",
+            "輪形の焼き菓子",
+            "名詞・女性複数",
+            "riescono の主語。"
+          ],
+          [
+            "riescono",
+            "riuscire",
+            "出来上がる",
+            "直説法現在・3人称複数",
+            "輪菓子の仕上がりを表す。"
+          ],
+          [
+            "col",
+            "con + il",
+            "～のある状態に",
+            "冠詞前置詞・男性単数",
+            "buco を導き、仕上がりの状態を示す。"
+          ],
+          [
+            "buco",
+            "buco",
+            "穴",
+            "名詞・男性単数",
+            "中央にできる穴を指す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "frank-herbert",
+    "name": "フランク・ハーバート",
+    "native": "Frank Herbert",
+    "genre": "文学",
+    "dates": "1920年10月8日 ― 1986年2月11日",
+    "year": 1920,
+    "quotes": [
+      {
+        "original": "Cosa disprezzi? Da questo sei veramente conosciuto.",
+        "ja": "あなたは何を軽蔑するのか。それによって、あなたが本当はどんな人かがわかる。",
+        "grammar": "前半は主語 tu を省いた直接疑問文。後半の sei conosciuto は essere ＋過去分詞による受動態で、相手が女性なら conosciuta となる。英語原文は “What do you despise? By this are you truly known.”",
+        "source": "【英語原典・提示された伊訳】フランク・ハーバート『デューン』、イルーラン姫による架空の書「Manual of Muad’Dib」からの章頭辞。ミケランジェロ名義でも流布。",
+        "date": "英語単行本1965年。提示された伊訳の訳者・刊年不詳。",
+        "url": "https://en.wikiquote.org/wiki/Michelangelo#Misattributed",
+        "language": "it",
+        "words": [
+          [
+            "Cosa",
+            "cosa",
+            "何を",
+            "疑問代名詞",
+            "disprezzi の直接目的語。"
+          ],
+          [
+            "disprezzi",
+            "disprezzare",
+            "軽蔑する",
+            "動詞・直説法現在2人称単数",
+            "省略された tu を主語とする。"
+          ],
+          [
+            "Da",
+            "da",
+            "～によって",
+            "前置詞",
+            "判断の手掛かりを導く。"
+          ],
+          [
+            "questo",
+            "questo",
+            "このこと",
+            "指示代名詞・男性単数形",
+            "前置詞 da を受け、何を軽蔑するかを指す。"
+          ],
+          [
+            "sei",
+            "essere",
+            "～される",
+            "動詞・直説法現在2人称単数",
+            "conosciuto と受動態を作る。"
+          ],
+          [
+            "veramente",
+            "veramente",
+            "本当に",
+            "副詞",
+            "conosciuto を修飾する。"
+          ],
+          [
+            "conosciuto",
+            "conoscere",
+            "知られた",
+            "動詞・過去分詞・男性単数",
+            "受動態の主要部。主語に性・数を一致させる。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "giorgio-vasari",
+    "name": "ジョルジョ・ヴァザーリ",
+    "native": "Giorgio Vasari",
+    "genre": "芸術",
+    "dates": "1511年7月30日 ― 1574年6月27日",
+    "year": 1511,
+    "quotes": [
+      {
+        "original": "Le promesse di questo mondo sono, per la maggior parte, vani fantasmi; e confidare in se stessi e diventare qualcosa di valore e valore è la cosa migliore e più sicura.",
+        "ja": "この世が約束するものの多くは、むなしい幻にすぎない。自分を信じ、価値のある人間になることが、最もよく、最も確かな道である。",
+        "grammar": "掲出文は後世の言い換え。ヴァザーリはイッポーリト枢機卿の死を振り返り、原文で le speranze di questo Mondo（この世の希望）と述べる。前半は主語 Le promesse と述語名詞 vani fantasmi を sono が結ぶ。後半では二つの不定詞を一まとまりの行為として単数の è で受ける。di valore e valore には同じ語の重複がある。",
+        "source": "ヴァザーリ『美術家列伝』第2版、自伝「自身の作品の記述」（掲出のイタリア語は後世の言い換え）",
+        "date": "1568年刊。掲出文の成立年不詳。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Vite_de%27_pi%C3%B9_eccellenti_pittori%2C_scultori_e_architetti_%28IA_vitedepieccell01vasa%29.pdf",
+        "language": "it",
+        "words": [
+          [
+            "Le",
+            "la",
+            "その",
+            "定冠詞・女性複数",
+            "主語 promesse を限定。"
+          ],
+          [
+            "promesse",
+            "promessa",
+            "約束",
+            "名詞・女性複数",
+            "sono の主語。"
+          ],
+          [
+            "di",
+            "di",
+            "～の",
+            "前置詞",
+            "約束の由来を示す。"
+          ],
+          [
+            "questo",
+            "questo",
+            "この",
+            "指示形容詞・男性単数",
+            "mondo を限定。"
+          ],
+          [
+            "mondo",
+            "mondo",
+            "世界",
+            "名詞・男性単数",
+            "di の補語。"
+          ],
+          [
+            "sono",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称複数",
+            "主語と述語名詞を結ぶ。"
+          ],
+          [
+            "per",
+            "per",
+            "～については",
+            "前置詞",
+            "per la maggior parte で「大部分は」。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "parte を限定。"
+          ],
+          [
+            "maggior",
+            "maggiore",
+            "より大きい",
+            "比較級形容詞・単数・語尾脱落形",
+            "parte を修飾。"
+          ],
+          [
+            "parte",
+            "parte",
+            "部分",
+            "名詞・女性単数",
+            "per の補語。"
+          ],
+          [
+            "vani",
+            "vano",
+            "むなしい",
+            "形容詞・男性複数",
+            "fantasmi を修飾。"
+          ],
+          [
+            "fantasmi",
+            "fantasma",
+            "幻影",
+            "名詞・男性複数",
+            "前半の述語名詞。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "前半と後半の節を結ぶ。"
+          ],
+          [
+            "confidare",
+            "confidare",
+            "信頼する",
+            "動詞・不定詞",
+            "後半の主語を成す第一の行為。"
+          ],
+          [
+            "in",
+            "in",
+            "～を",
+            "前置詞",
+            "confidare の信頼の対象を示す。"
+          ],
+          [
+            "se",
+            "sé",
+            "自分自身",
+            "強勢形の再帰代名詞",
+            "in の補語。stessi の前でアクセントを省いた形。"
+          ],
+          [
+            "stessi",
+            "stesso",
+            "自身",
+            "強意形容詞・男性複数",
+            "総称的複数の se を強調。"
+          ],
+          [
+            "e",
+            "e",
+            "～し、また",
+            "等位接続詞",
+            "二つの不定詞を結ぶ。"
+          ],
+          [
+            "diventare",
+            "diventare",
+            "～になる",
+            "動詞・不定詞",
+            "後半の主語を成す第二の行為。"
+          ],
+          [
+            "qualcosa",
+            "qualcosa",
+            "何か",
+            "不定代名詞",
+            "diventare の補語。"
+          ],
+          [
+            "di",
+            "di",
+            "～のある",
+            "前置詞",
+            "qualcosa に性質を付け加える。"
+          ],
+          [
+            "valore",
+            "valore",
+            "価値",
+            "名詞・男性単数",
+            "di の補語。"
+          ],
+          [
+            "e",
+            "e",
+            "と",
+            "等位接続詞",
+            "同じ valore を重ねている。"
+          ],
+          [
+            "valore",
+            "valore",
+            "価値",
+            "名詞・男性単数",
+            "直前の名詞の繰り返し。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称単数",
+            "一まとまりの行為を主語とする述語。"
+          ],
+          [
+            "la",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "cosa を限定し、後続の比較表現を最上級にする。"
+          ],
+          [
+            "cosa",
+            "cosa",
+            "こと",
+            "名詞・女性単数",
+            "後半の述語名詞。"
+          ],
+          [
+            "migliore",
+            "migliore",
+            "よりよい",
+            "buono の比較級・単数",
+            "la cosa migliore で「最もよいこと」。"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "migliore と più sicura を結ぶ。"
+          ],
+          [
+            "più",
+            "più",
+            "より",
+            "比較の副詞",
+            "sicura の程度を示す。"
+          ],
+          [
+            "sicura",
+            "sicuro",
+            "確かな",
+            "形容詞・女性単数",
+            "cosa に一致する。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "giorgio-armani",
+    "name": "ジョルジョ・アルマーニ",
+    "native": "Giorgio Armani",
+    "genre": "芸術",
+    "dates": "1934年7月11日 ― 2025年9月4日",
+    "year": 1934,
+    "quotes": [
+      {
+        "original": "L’eleganza non è farsi notare, ma farsi ricordare.",
+        "ja": "エレガンスとは、人目を引くことではなく、人の記憶に残ることだ。",
+        "grammar": "主語は L’eleganza。è の後に二つの farsi＋不定詞が並び、non … ma … が両者を対比する。farsi ricordare は「人に自分を覚えていてもらう」。",
+        "source": "ジョルジョ・アルマーニ本人の寄稿 «Mi chiamo Giorgio Armani e aspiro alla perfezione», GQ Italia",
+        "date": "2017年執筆、2020年9月26日ウェブ掲載。本人が以前の自分の言葉として引用。",
+        "url": "https://www.gqitalia.it/moda/article/giorgio-armani-vita-carriera-stilista-autobiografia",
+        "language": "it",
+        "words": [
+          [
+            "L’",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "母音の前で省音し eleganza を限定する。"
+          ],
+          [
+            "eleganza",
+            "eleganza",
+            "優雅さ",
+            "名詞・女性単数",
+            "文全体の主語。"
+          ],
+          [
+            "non",
+            "non",
+            "～ではない",
+            "否定副詞",
+            "一つ目の定義を否定する。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "直説法現在・3人称単数",
+            "主語と不定詞句を結ぶ。"
+          ],
+          [
+            "farsi",
+            "fare + si",
+            "自分が～されるようにする",
+            "再帰代名詞を伴う使役動詞・不定詞",
+            "notare を取り、人に自分を認めさせることを表す。"
+          ],
+          [
+            "notare",
+            "notare",
+            "気づく",
+            "他動詞・不定詞",
+            "人の注意を引く行為を示す。"
+          ],
+          [
+            "ma",
+            "ma",
+            "むしろ",
+            "逆接の等位接続詞",
+            "二つの不定詞句を対比する。"
+          ],
+          [
+            "farsi",
+            "fare + si",
+            "自分が～されるようにする",
+            "再帰代名詞を伴う使役動詞・不定詞",
+            "ricordare を取り、他者の記憶に残ることを示す。"
+          ],
+          [
+            "ricordare",
+            "ricordare",
+            "覚えている",
+            "他動詞・不定詞",
+            "他者が自分を覚えているという動作を表す。"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cavell",
+    "name": "スタンリー・カヴェル",
+    "native": "Stanley Cavell",
+    "genre": "哲学・懐疑論・倫理思想",
+    "dates": "1926–2018",
+    "year": 1979,
+    "quotes": [
+      {
+        "original": "Nothing is more human than the wish to deny one’s humanity, or to assert it at the expense of others.",
+        "ja": "自らの人間性を否定したいという願望、あるいは他者を犠牲にして自らの人間性を主張したいという願望ほど、人間的なものはない。",
+        "grammar": "Nothing is more ... than ... は否定語 nothing と比較級によって最上級相当を表す構文。「～ほど…なものはない」。the wish to deny ... or to assert ... は名詞 wish の内容を説明する二つの to 不定詞の並列。one’s は不特定の主体を受ける所有格、humanity は「人間性／人間であるという条件」。it は humanity を受ける。at the expense of others は「他者を犠牲にして」。有限性や他者の独立性を否認したいという欲望そのものが人間的であるという、懐疑論と承認の思想に関わる逆説。原著 The Claim of Reason, p.109。出典を確認した学術文献：https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.12675",
+        "source": "The Claim of Reason: Wittgenstein, Skepticism, Morality, and Tragedy, p. 109（『理性の呼び声』）",
+        "date": "1979年刊（原著109頁）",
+        "url": "https://academic.oup.com/book/49825",
+        "language": "en",
+        "words": [
+          [
+            "Nothing",
+            "nothing",
+            "何ものも～ない",
+            "不定代名詞・否定、単数扱い",
+            "文全体の主語"
+          ],
+          [
+            "is",
+            "be",
+            "～である",
+            "動詞 be・直説法現在・3人称単数",
+            "主語 Nothing に対する述語動詞"
+          ],
+          [
+            "more",
+            "more",
+            "よりいっそう",
+            "比較級を作る副詞",
+            "形容詞 human を修飾"
+          ],
+          [
+            "human",
+            "human",
+            "人間的な",
+            "形容詞・more とともに比較級",
+            "主語補語"
+          ],
+          [
+            "than",
+            "than",
+            "～よりも",
+            "比較接続詞／前置詞",
+            "比較対象 the wish 以下を導く"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "名詞 wish を限定"
+          ],
+          [
+            "wish",
+            "wish",
+            "願望",
+            "名詞・単数",
+            "比較対象となる名詞句の中心"
+          ],
+          [
+            "to",
+            "to",
+            "～すること",
+            "不定詞標識",
+            "deny を導き wish の内容を表す"
+          ],
+          [
+            "deny",
+            "deny",
+            "否定する、認めない",
+            "動詞原形・to不定詞",
+            "目的語 one’s humanity を取る"
+          ],
+          [
+            "one’s",
+            "one",
+            "自分自身の",
+            "不定代名詞 one の所有格",
+            "humanity を修飾"
+          ],
+          [
+            "humanity",
+            "humanity",
+            "人間性、人間であること",
+            "不可算名詞",
+            "deny の目的語、後の it の指示対象"
+          ],
+          [
+            "or",
+            "or",
+            "または",
+            "等位接続詞",
+            "deny と assert の不定詞句を並列する"
+          ],
+          [
+            "to",
+            "to",
+            "～すること",
+            "不定詞標識",
+            "assert を導き wish の第二の内容を表す"
+          ],
+          [
+            "assert",
+            "assert",
+            "主張する、強く打ち出す",
+            "動詞原形・to不定詞",
+            "it を目的語に取る"
+          ],
+          [
+            "it",
+            "it",
+            "それを（人間性を）",
+            "人称代名詞・中性単数目的格",
+            "humanity を指し assert の目的語"
+          ],
+          [
+            "at",
+            "at",
+            "～を代償にして",
+            "前置詞",
+            "at the expense of の一部"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "expense を限定する"
+          ],
+          [
+            "expense",
+            "expense",
+            "犠牲、代償",
+            "名詞・単数",
+            "at the expense of の中核"
+          ],
+          [
+            "of",
+            "of",
+            "～の",
+            "前置詞",
+            "others を導く"
+          ],
+          [
+            "others",
+            "other",
+            "他の人々",
+            "不定代名詞・複数形",
+            "of の目的語"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leonardo-da-vinci",
+    "name": "レオナルド・ダ・ヴィンチ",
+    "native": "Leonardo da Vinci",
+    "genre": "芸術",
+    "dates": "1452年4月15日 ― 1519年5月2日",
+    "year": 1452,
+    "quotes": [
+      {
+        "original": "La semplicità è l’ultima sofisticazione.",
+        "ja": "シンプルさは究極の洗練である。",
+        "grammar": "La semplicità が主語、è は繫辞、l’ultima sofisticazione が主語の性質を述べる名詞句。ultima は女性単数で sofisticazione に一致し、ここでは段階の極点を示す。このイタリア語は流布形。レオナルドの手稿に遡る原文は確認されていない。",
+        "source": "帰属未確認。英語同文は Elizabeth Hillyer の新聞記事 “Simplicity Marks New Dining Room” に見える。典拠調査は Quote Investigator。",
+        "date": "英語同文は1952年。レオナルドへの帰属例は2000年。伊語形の初出不詳。",
+        "url": "https://quoteinvestigator.com/2015/04/02/simple/",
+        "language": "it",
+        "words": [
+          [
+            "La",
+            "la",
+            "その",
+            "定冠詞・女性単数",
+            "抽象名詞 semplicità を一般概念として示す。"
+          ],
+          [
+            "semplicità",
+            "semplicità",
+            "簡素さ",
+            "名詞・女性単数、単複同形",
+            "主語。"
+          ],
+          [
+            "è",
+            "essere",
+            "～である",
+            "動詞・直説法現在3人称単数",
+            "主語と後ろの補語を結ぶ。"
+          ],
+          [
+            "l’",
+            "la",
+            "その",
+            "定冠詞・女性単数、母音前の省略形",
+            "ultima sofisticazione を限定する。"
+          ],
+          [
+            "ultima",
+            "ultimo",
+            "究極の",
+            "形容詞・女性単数",
+            "sofisticazione を修飾する。"
+          ],
+          [
+            "sofisticazione",
+            "sofisticazione",
+            "洗練",
+            "名詞・女性単数",
+            "è に続く主語補語の中心。"
+          ]
+        ]
+      }
+    ]
+  }
+]
