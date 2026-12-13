@@ -12317,9 +12317,9 @@
         ]
       },
       {
-        "original": "And the second is like it: ‘Love your neighbor as yourself.’",
+        "original": "And the second is like it: ‘Love your neighbor as yourself.’\n\n【Vulgata・ラテン語抜粋】\nDīligēs proximum tuum sīcut tē ipsum.",
         "ja": "第二も、これと同じように重要である。『隣人を自分のように愛しなさい。』",
-        "grammar": "the second は直前の戒めに対応する第二の戒め。like it は「それに似ている」。Love は命令形で、as yourself は自分自身を愛するのと同じように、という比較。",
+        "grammar": "the second は直前の戒めに対応する第二の戒め。like it は「それに似ている」。Love は命令形で、as yourself は自分自身を愛するのと同じように、という比較。\nDīligēs は dīligō の直説法未来2人称単数で命令の意味。proximum は対格。sīcut は比較。",
         "language": "en",
         "ref": "22:39",
         "version": "NIV",
@@ -12405,6 +12405,48 @@
             "あなた自身",
             "再帰代名詞",
             "聞き手自身を指す比較の基準。"
+          ],
+          [
+            "Dīligēs",
+            "dīligō, dīligere",
+            "愛せ",
+            "直説法未来能動2sg.",
+            "命令の意味"
+          ],
+          [
+            "proximum",
+            "proximus, -a, -um",
+            "隣人",
+            "形容詞名詞用法 m.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "tuum",
+            "tuus, -a, -um",
+            "あなたの",
+            "所有形容詞 m.sg.Acc.",
+            "proximum を修飾"
+          ],
+          [
+            "sīcut",
+            "sīcut",
+            "～のように",
+            "接続詞",
+            "比較"
+          ],
+          [
+            "tē",
+            "tū",
+            "あなたを",
+            "人称代名詞 Acc.sg.",
+            "比較対象"
+          ],
+          [
+            "ipsum",
+            "ipse, ipsa, ipsum",
+            "自身",
+            "強意代名詞 m.sg.Acc.",
+            "tē を強調"
           ]
         ],
         "parallels": [
@@ -23732,6 +23774,169 @@
               ]
             ]
           }
+        ]
+      },
+      {
+        "original": "Domine, quō vādis?",
+        "ja": "主よ、どこへ行かれるのですか。",
+        "source": "ヨハネによる福音書 13:36（Vulgata・抜粋）",
+        "date": "後1世紀末頃（成立年代には諸説）",
+        "grammar": "ペトロの問い。domine は呼格、quō は方向を尋ねる副詞。",
+        "url": "https://www.biblegateway.com/passage/?search=John&version=VULGATE",
+        "words": [
+          [
+            "Domine",
+            "dominus, -ī",
+            "主よ",
+            "名詞 m.sg.Voc.",
+            "呼びかけ"
+          ],
+          [
+            "quō",
+            "quō",
+            "どこへ",
+            "疑問副詞",
+            "方向"
+          ],
+          [
+            "vādis",
+            "vādō, vādere",
+            "行く",
+            "直説法現在能動2sg.",
+            "述語"
+          ]
+        ]
+      },
+      {
+        "original": "Nōlī mē tangere.",
+        "ja": "私に触れてはならない。",
+        "source": "ヨハネによる福音書 20:17（Vulgata・抜粋）",
+        "date": "後1世紀末頃（成立年代には諸説）",
+        "grammar": "nōlī＋不定法で禁止。",
+        "url": "https://www.biblegateway.com/passage/?search=John&version=VULGATE",
+        "words": [
+          [
+            "Nōlī",
+            "nōlō, nōlle",
+            "～するな",
+            "命令法現在2sg.",
+            "禁止"
+          ],
+          [
+            "mē",
+            "ego",
+            "私を",
+            "人称代名詞 Acc.sg.",
+            "tangere の目的語"
+          ],
+          [
+            "tangere",
+            "tangō, tangere",
+            "触れる",
+            "現在能動不定法",
+            "nōlī の補語"
+          ]
+        ]
+      },
+      {
+        "original": "In prīncipiō erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+        "ja": "初めに言葉があった。言葉は神とともにあった。言葉は神であった。",
+        "source": "ヨハネによる福音書 1:1（Vulgata）",
+        "date": "後1世紀末頃（成立年代には諸説）",
+        "grammar": "in＋奪格は時点。erat は未完了過去。",
+        "url": "https://www.biblegateway.com/passage/?search=John&version=VULGATE",
+        "words": [
+          [
+            "In",
+            "in",
+            "～に",
+            "前置詞＋Abl.",
+            "時点"
+          ],
+          [
+            "prīncipiō",
+            "prīncipium, -ī",
+            "初め",
+            "名詞 n.sg.Abl.",
+            "in の補語"
+          ],
+          [
+            "erat",
+            "sum, esse",
+            "あった",
+            "直説法未完了過去3sg.",
+            "述語"
+          ],
+          [
+            "Verbum",
+            "verbum, -ī",
+            "言葉",
+            "名詞 n.sg.Nom.",
+            "主語"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "接続詞",
+            "接続"
+          ],
+          [
+            "Verbum",
+            "verbum, -ī",
+            "言葉",
+            "名詞 n.sg.Nom.",
+            "主語"
+          ],
+          [
+            "erat",
+            "sum, esse",
+            "あった",
+            "直説法未完了過去3sg.",
+            "述語"
+          ],
+          [
+            "apud",
+            "apud",
+            "～のもとに",
+            "前置詞＋Acc.",
+            "関係"
+          ],
+          [
+            "Deum",
+            "Deus",
+            "神",
+            "名詞 m.sg.Acc.",
+            "apud の補語"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "接続詞",
+            "接続"
+          ],
+          [
+            "Deus",
+            "Deus",
+            "神",
+            "名詞 m.sg.Nom.",
+            "述語名詞"
+          ],
+          [
+            "erat",
+            "sum, esse",
+            "あった",
+            "直説法未完了過去3sg.",
+            "繋辞"
+          ],
+          [
+            "Verbum",
+            "verbum, -ī",
+            "言葉",
+            "名詞 n.sg.Nom.",
+            "主語"
+          ]
         ]
       }
     ],
