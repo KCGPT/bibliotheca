@@ -327,7 +327,7 @@
   {
     "id": "descartes",
     "name": "ルネ・デカルト",
-    "count": 1
+    "count": 15
   },
   {
     "id": "caesar",
@@ -392,6 +392,96 @@
   {
     "id": "olympic-motto",
     "name": "オリンピック標語",
+    "count": 1
+  },
+  {
+    "id": "louis-xiv",
+    "name": "ルイ14世",
+    "count": 5
+  },
+  {
+    "id": "alain",
+    "name": "アラン",
+    "count": 1
+  },
+  {
+    "id": "pascal",
+    "name": "ブレーズ・パスカル",
+    "count": 29
+  },
+  {
+    "id": "montesquieu",
+    "name": "モンテスキュー",
+    "count": 2
+  },
+  {
+    "id": "michelet",
+    "name": "ジュール・ミシュレ",
+    "count": 1
+  },
+  {
+    "id": "clemenceau",
+    "name": "ジョルジュ・クレマンソー",
+    "count": 2
+  },
+  {
+    "id": "foch",
+    "name": "フェルディナン・フォッシュ",
+    "count": 1
+  },
+  {
+    "id": "jules-renard",
+    "name": "ジュール・ルナール",
+    "count": 1
+  },
+  {
+    "id": "simone-weil",
+    "name": "シモーヌ・ヴェイユ",
+    "count": 2
+  },
+  {
+    "id": "coco-chanel",
+    "name": "ココ・シャネル",
+    "count": 1
+  },
+  {
+    "id": "jean-cocteau",
+    "name": "ジャン・コクトー",
+    "count": 1
+  },
+  {
+    "id": "de-gaulle",
+    "name": "シャルル・ド・ゴール",
+    "count": 1
+  },
+  {
+    "id": "saint-exupery",
+    "name": "アントワーヌ・ド・サン＝テグジュペリ",
+    "count": 9
+  },
+  {
+    "id": "pierre-curie",
+    "name": "ピエール・キュリー",
+    "count": 1
+  },
+  {
+    "id": "sartre",
+    "name": "ジャン＝ポール・サルトル",
+    "count": 1
+  },
+  {
+    "id": "camus",
+    "name": "アルベール・カミュ",
+    "count": 1
+  },
+  {
+    "id": "french-proverbs",
+    "name": "フランス語格言・慣用表現",
+    "count": 8
+  },
+  {
+    "id": "mies-van-der-rohe",
+    "name": "ミース・ファン・デル・ローエ",
     "count": 1
   }
 ]
