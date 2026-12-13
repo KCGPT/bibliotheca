@@ -4181,6 +4181,24 @@
         "source": "『告白』第11巻第27章36節",
         "date": "397～400年頃に執筆",
         "url": "https://thelatinlibrary.com/augustine/conf11.shtml"
+      },
+      {
+        "original": "Cūrātiō fūneris, conditiō sepultūrae, pompa exsequiārum magis sunt vīvōrum sōlācia quam subsidia mortuōrum.",
+        "ja": "葬儀への配慮、墓所のしつらえ、葬列の盛大さは死者への助けより生者への慰めである。",
+        "source": "De civitate Dei I.12",
+        "date": "413–426年頃",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Pāx omnium rērum tranquillitās ōrdinis.",
+        "ja": "万物の平和とは秩序の静穏である。",
+        "source": "De civitate Dei XIX.13",
+        "date": "413–426年頃",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
       }
     ]
   },
@@ -4390,6 +4408,463 @@
             "条件節述語"
           ]
         ]
+      },
+      {
+        "original": "Μήτε ἐν ταῖς πράξεσιν ἐπισύρειν μήτε ἐν ταῖς ὁμιλίαις φύρειν μήτε ἐν ταῖς φαντασίαις ἀλᾶσθαι μήτε τῇ ψυχῇ καθάπαξ συνέλκεσθαι ἢ ἐκθόρνυσθαι μήτε ἐν τῷ βίῳ ἀσχολεῖσθαι.\n\n【ラテン語訳（学習用・新訳）】\nNeque in actiōnibus praecipitāre neque in sermōnibus confundere neque in imāginātiōnibus errāre neque animō omnīnō contrahī aut exsilīre neque in vītā distinerī.",
+        "ja": "行動において性急にならず、会話で混乱せず、表象に迷わず、精神を極端に萎縮・興奮させず、多忙に追われないこと。",
+        "source": "自省録 VIII.51（冒頭）",
+        "date": "170年代頃",
+        "grammar": "ラテン語は学習用新訳。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Εἰ μὴ καθήκει, μὴ πράξῃς· εἰ μὴ ἀληθές ἐστι, μὴ εἴπῃς.\n\n【ラテン語訳（学習用・新訳）】\nSī nōn decet, nē fēcerīs; sī vērum nōn est, nē dīxerīs.",
+        "ja": "なすべきことでなければ行うな。真実でなければ語るな。",
+        "source": "自省録 XII.17",
+        "date": "170年代頃",
+        "grammar": "μή＋アオリスト接続法は禁止。ラテン語は学習用新訳。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "virgil",
+    "name": "ウェルギリウス",
+    "native": "Publius Vergilius Maro",
+    "year": -70,
+    "dates": "前70年10月15日 – 前19年9月21日",
+    "genre": "ローマ文学",
+    "quotes": [
+      {
+        "original": "Forsan et haec ōlim meminisse iuvābit.",
+        "ja": "いつかこれらを思い出すことも喜びとなるだろう。",
+        "source": "Aeneis I.203",
+        "date": "",
+        "grammar": "meminisse は完了形で現在の意味をもつ不定法。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Mēns immōta manet, lacrimae volvuntur inānēs.",
+        "ja": "心は揺るがず、涙はむなしく流れる。",
+        "source": "Aeneis IV.449",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Quisque suōs patimur mānīs.",
+        "ja": "私たちはそれぞれ自らの死後の苦しみを負う。",
+        "source": "Aeneis VI.743",
+        "date": "",
+        "grammar": "mānīs は対格複数の異形。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Audentīs Fortūna iuvat.",
+        "ja": "運命は大胆な者を助ける。",
+        "source": "Aeneis X.284",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nūdus arā, sere nūdus.",
+        "ja": "裸で耕せ、裸で種を蒔け。",
+        "source": "Georgica I.299",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Superanda omnis fortūna ferendō est.",
+        "ja": "いかなる運命も耐えることで克服しなければならない。",
+        "source": "Aeneis V.710",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "horace",
+    "name": "ホラーティウス",
+    "native": "Quintus Horatius Flaccus",
+    "year": -65,
+    "dates": "前65年12月8日 – 前8年11月27日",
+    "genre": "ローマ文学",
+    "quotes": [
+      {
+        "original": "Carpe diem, quam minimum crēdula posterō.",
+        "ja": "今日を摘め。明日をできる限り当てにせずに。",
+        "source": "Carmina I.11.8",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "martial",
+    "name": "マルティアーリス",
+    "native": "Marcus Valerius Martialis",
+    "year": 40,
+    "dates": "38–41年頃 – 102–104年頃",
+    "genre": "ローマ文学",
+    "quotes": [
+      {
+        "original": "Semper bonus homō tīrō est.",
+        "ja": "善き人はいつまでも初心者である。",
+        "source": "Epigrammata XII.51（節番号要再照合）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "seneca",
+    "name": "セネカ",
+    "native": "Lucius Annaeus Seneca",
+    "year": -4,
+    "dates": "前4年頃 – 65年",
+    "genre": "ストア派哲学",
+    "quotes": [
+      {
+        "original": "Nōn exiguum temporis habēmus, sed multum perdidimus.",
+        "ja": "時間が少ないのではない。その多くを失ったのだ。",
+        "source": "De brevitate vitae I.3",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Vīvere est mīlitāre.",
+        "ja": "生きることは戦うことである。",
+        "source": "Epistulae morales XCVI.5",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Hominēs dum docent discunt.",
+        "ja": "人は教えることで学ぶ。",
+        "source": "Epistulae morales VII.8",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nec metus quicquam nec speī sit.",
+        "ja": "何ら恐れも希望もない。",
+        "source": "Naturales quaestiones II.50.3（抜粋）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Tōtum diem meum scrūtor factaque ac dicta mea remetior; nihil mihi ipse abscondō, nihil trānseō.",
+        "ja": "一日をくまなく調べ、行いと言葉を吟味する。自分に何一つ隠さず、見過ごさない。",
+        "source": "De ira III.36.3",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Maxima porrō vītae iactūra dilātiō est; illa prīmum quemque extrahit diem, illa ēripit praesentia, dum ulteriōra prōmittit. Maximum vīvendī impedīmentum est exspectātiō, quae pendet ex crāstinō, perdit hodiernum.",
+        "ja": "人生最大の損失は先延ばしである。それは未来を約束し現在を奪う。生きる最大の障害は期待であり、明日に依存し今日を失わせる。",
+        "source": "De brevitate vitae IX.1",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Prōtinus vīve.",
+        "ja": "今すぐ生きよ。",
+        "source": "De brevitate vitae IX.1",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Hunc tē prōspiciō, sī persevērāveris et incubueris et id ēgeris ut omnia facta dictaque tua inter sē congruant ac respondeant sibi et ūnā fōrmā percussa sint.",
+        "ja": "努力を続け、すべての行為と言葉が一致し呼応し、一つの型で刻まれるよう努めるなら、私はあなたがそのような人物になると予見する。",
+        "source": "Epistulae morales XXXIV.4",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "cicero",
+    "name": "キケロー",
+    "native": "Marcus Tullius Cicero",
+    "year": -106,
+    "dates": "前106年1月3日 – 前43年12月7日",
+    "genre": "ローマ哲学・弁論",
+    "quotes": [
+      {
+        "original": "Manent ingenia senibus, modo permaneat studium et industria.",
+        "ja": "熱意と努力が続く限り、老いても知力は保たれる。",
+        "source": "De senectute 22",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Serit arborēs, quae alterī saeclō prōsint.",
+        "ja": "次の世代に役立つよう木を植える。",
+        "source": "De senectute 24（カエキリウスの引用）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Et corpora quidem exercitātiōnum dēfatīgātiōne ingravescunt, animī autem exercitandō levantur.",
+        "ja": "肉体は鍛錬の疲れで重くなるが、精神は鍛錬によって軽くなる。",
+        "source": "De senectute 36",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Pythagoriōrumque mōre, exercendae memoriae grātiā, quid quōque diē dīxerim, audierim, ēgerim, commemorō vesperī.",
+        "ja": "記憶を鍛えるため、ピュタゴラス派の習慣に従い、その日の言行を夕べに思い返す。",
+        "source": "De senectute 38",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Ut enim nōn omne vīnum, sīc nōn omnis nātūra vetustāte coacēscit.",
+        "ja": "すべての葡萄酒が古くなれば酸っぱくなるわけではないように、人の性質もそうである。",
+        "source": "De senectute 65",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Omnīnō, ut mihi quidem vidētur, studiōrum omnium satiētās vītae facit satiētātem.",
+        "ja": "あらゆる営みへの飽足が人生そのものへの飽足をもたらす。",
+        "source": "De senectute 76",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Cēdant arma togae.",
+        "ja": "武器はトガに譲るべし。",
+        "source": "De officiis I.77",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nēminem id agere, ut ex alterīus praedētur īnscītiā.",
+        "ja": "何人も他人の無知につけ込んではならない。",
+        "source": "De officiis III.72",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Amīcus certus in rē incertā cernitur.",
+        "ja": "真の友は不確かな状況で見分けられる。",
+        "source": "De amicitia 64（エンニウスの引用）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Maximum est in amīcitiā superiōrem parem esse inferiōrī.",
+        "ja": "友情で最も重要なのは優位にある者が劣位にある者と対等になることだ。",
+        "source": "De amicitia 69",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Dignī autem sunt amīcitiā quibus in ipsīs inest causa cūr dīligantur; rārum genus.",
+        "ja": "友情に値するのは愛される理由を自らに備える人々である。実に稀な人々だ。",
+        "source": "De amicitia 79",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Saepe autem nē ūtile quidem est scīre quid futūrum sit; miserum est enim nihil prōficientem angī.",
+        "ja": "未来を知ることはしばしば役にも立たない。益もなく悩むことは不幸だからだ。",
+        "source": "De natura deorum III.14",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Iūcunda memoria est praeteritōrum malōrum.",
+        "ja": "過ぎ去った苦しみの記憶は快い。",
+        "source": "De finibus II.105",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Ita nihil est aliud discere nisi recordārī.",
+        "ja": "学ぶことは思い出すことにほかならない。",
+        "source": "Tusculanae disputationes I.58",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Famula fortūnae.",
+        "ja": "運命の奴隷。",
+        "source": "Tusculanae disputationes V.2（抜粋）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Id quod est lūce clārius.",
+        "ja": "日の光よりも明らかなこと。",
+        "source": "Tusculanae disputationes I.90（節番号要再照合）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nōs autem audeāmus nōn sōlum rāmōs amputāre miseriārum, sed omnīs rādīcum fibrās ēvellere.",
+        "ja": "不幸の枝だけでなく根を残らず引き抜く勇気を持とう。",
+        "source": "Tusculanae disputationes III.13",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Doctō hominī et ērudītō vīvere est cōgitāre.",
+        "ja": "学識と教養ある人間にとって生きることは考えることである。",
+        "source": "Tusculanae disputationes V.111",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Exercenda est etiam memoria ēdiscendīs ad verbum quam plūrimīs et nostrīs scrīptīs et aliēnīs.",
+        "ja": "できる限り多くの著作を一語一句暗誦して記憶を鍛えるべきだ。",
+        "source": "De oratore I.157",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "publilius-syrus",
+    "name": "プブリリウス・シュルス",
+    "native": "Publilius Syrus",
+    "year": -85,
+    "dates": "前1世紀（生没年月日不詳）",
+    "genre": "格言詩",
+    "quotes": [
+      {
+        "original": "Miserum est arbitriō alterīus vīvere.",
+        "ja": "他人の意向に従って生きることはみじめである。",
+        "source": "Sententiae（伝承）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nēmō sine perīculō vincere potest.",
+        "ja": "誰も危険なしに勝てない。",
+        "source": "Sententiae（帰属要確認）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Vērum est quod prō salūte fit mendācium.",
+        "ja": "人を救うためにつく嘘は真実である。",
+        "source": "Sententiae",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "epictetus",
+    "name": "エピクテトス",
+    "native": "Ἐπίκτητος · Epictetus",
+    "year": 50,
+    "dates": "50年頃 – 135年頃",
+    "genre": "ストア派哲学",
+    "quotes": [
+      {
+        "original": "οὐ γὰρ μικρὸν τὸ τηρούμενον, ἀλλ’ αἰδὼς καὶ πίστις καὶ εὐστάθεια, ἀπάθεια, ἀλυπία, ἀφοβία, ἀταραξία, ἁπλῶς ἐλευθερία. τίνων μέλλεις ταῦτα πωλεῖν; βλέπε, πόσου ἀξίων.",
+        "ja": "守るべきものは慎み、信義、安定、情念・悲しみ・恐怖からの自由、平静、要するに自由である。何と引き換えに売るのか。その価値を考えよ。",
+        "source": "語録 IV.3.7–8（抜粋）",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "καὶ τίς αὕτη φλυαρία; πῶς ἔτι ὀρθὰ δόγματα ἔχω μὴ ἀρκούμενος τῷ εἶναι ὅς εἰμι, ἀλλ’ ἐπτοημένος ὑπὲρ τοῦ δοκεῖν;",
+        "ja": "自分であることに満足せず、他人からどう見られるかに心を奪われて、どうして正しい信念を持つと言えようか。",
+        "source": "語録 IV.6.24",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "εἶτα συκῆς μὲν καρπὸς ἄφνω καὶ μιᾷ ὥρᾳ οὐ τελειοῦται, γνώμης δ’ ἀνθρώπου καρπὸν θέλεις οὕτως δι’ ὀλίγου καὶ εὐκόλως κτήσασθαι; μηδ’ ἂν ἐγώ σοι λέγω, προσδόκα.",
+        "ja": "無花果の実さえ一時間で熟さないのに、人間の精神の実りを短時間で容易に得ようとするのか。そんなことを期待してはならない。",
+        "source": "語録 I.15.8",
+        "date": "",
+        "grammar": "原文の語形・長母音記号は精査中。",
+        "url": "",
+        "words": []
       }
     ]
   }
