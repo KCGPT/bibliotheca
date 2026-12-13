@@ -10,10 +10,83 @@
       {
         "original": "知是行之始，行是知之成。",
         "ja": "知ることは行うことの始まりであり、行うことは知ることの完成である。",
-        "grammar": "二句とも「A 是 B」で「A は B である」。之は「行の始まり」「知の完成」と二語をつなぐ。知と行を逆順に置く対句が、それぞれを相手との関係から説明する。",
+        "grammar": "二句とも「A 是 B」で「A は B である」。之は「行の始まり」「知の完成」と二語をつなぐ。知と行を逆順に置く対句が、それぞれを相手との関係から説明する。 各語の原形・語形・働きは下表を参照。",
         "source": "『伝習録』上巻・徐愛録",
         "date": "1518年初刊（後の上巻に当たる部分）",
-        "url": "https://www.shidianguji.com/zh/book/HY1131/chapter/1kuzxzbiyfns7"
+        "url": "https://www.shidianguji.com/zh/book/HY1131/chapter/1kuzxzbiyfns7",
+        "words": [
+          [
+            "知",
+            "知",
+            "知ること",
+            "動詞の名詞用法",
+            "主語"
+          ],
+          [
+            "是",
+            "是",
+            "～である",
+            "判断動詞",
+            "繋辞"
+          ],
+          [
+            "行",
+            "行",
+            "行うこと",
+            "動詞の名詞用法",
+            "之の前の修飾語"
+          ],
+          [
+            "之",
+            "之",
+            "～の",
+            "助字",
+            "連体修飾"
+          ],
+          [
+            "始",
+            "始",
+            "始まり",
+            "名詞",
+            "補語"
+          ],
+          [
+            "行",
+            "行",
+            "行うこと",
+            "動詞の名詞用法",
+            "主語"
+          ],
+          [
+            "是",
+            "是",
+            "～である",
+            "判断動詞",
+            "繋辞"
+          ],
+          [
+            "知",
+            "知",
+            "知ること",
+            "動詞の名詞用法",
+            "之の前の修飾語"
+          ],
+          [
+            "之",
+            "之",
+            "～の",
+            "助字",
+            "連体修飾"
+          ],
+          [
+            "成",
+            "成",
+            "完成",
+            "名詞",
+            "補語"
+          ]
+        ],
+        "notes": "知行合一。知と行は切り離された二段階ではなく、実践によって真の知が完成するという思想。孔子の言行論、セネカの書簡34.4と比較可能。"
       }
     ]
   },
@@ -245,18 +318,220 @@
       {
         "original": "Affectus, qui passio est, desinit esse passio, simulatque ejus claram et distinctam formamus ideam.",
         "ja": "受動である感情は、私たちがそれについて明晰かつ判明な観念を形成するやいなや、受動であることをやめる。",
-        "grammar": "qui は男性単数主格で affectus を受ける。desinit は不定詞 esse を従え「～であることをやめる」。simulatque が時を示す節を導き、formamus は一人称複数。対格 claram et distinctam は末尾の ideam にかかる。passio はここでは「受動」を指す。",
+        "grammar": "qui は男性単数主格で affectus を受ける。desinit は不定詞 esse を従え「～であることをやめる」。simulatque が時を示す節を導き、formamus は一人称複数。対格 claram et distinctam は末尾の ideam にかかる。passio はここでは「受動」を指す。 各語の原形・語形・働きは下表を参照。",
         "source": "『エチカ』第5部 定理3",
         "date": "1677年没後刊",
-        "url": "https://www2.spinozaetnous.org/wiki/Ethica_-_Pars_V"
+        "url": "https://www2.spinozaetnous.org/wiki/Ethica_-_Pars_V",
+        "words": [
+          [
+            "Affectus",
+            "affectus, -ūs",
+            "情動",
+            "m.sg.Nom.",
+            "主語"
+          ],
+          [
+            "qui",
+            "quī, quae, quod",
+            "～するもの",
+            "m.sg.Nom.",
+            "関係節主語"
+          ],
+          [
+            "passio",
+            "passiō, -ōnis",
+            "受動的情念",
+            "f.sg.Nom.",
+            "述語名詞"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "desinit",
+            "dēsinō, dēsinere",
+            "やめる",
+            "現在直説法3sg.",
+            "主節述語"
+          ],
+          [
+            "esse",
+            "sum, esse",
+            "である",
+            "現在不定法",
+            "desinitの補語"
+          ],
+          [
+            "passio",
+            "passiō",
+            "受動的情念",
+            "f.sg.Nom.",
+            "述語名詞"
+          ],
+          [
+            "simulatque",
+            "simul atque",
+            "～するとすぐに",
+            "接続詞",
+            "時間節"
+          ],
+          [
+            "ejus",
+            "is, ea, id",
+            "その",
+            "Gen.sg.",
+            "ideamを限定"
+          ],
+          [
+            "claram",
+            "clārus",
+            "明晰な",
+            "f.sg.Acc.",
+            "ideamを修飾"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "接続詞",
+            "並列"
+          ],
+          [
+            "distinctam",
+            "distinctus",
+            "判明な",
+            "f.sg.Acc.",
+            "ideamを修飾"
+          ],
+          [
+            "formamus",
+            "fōrmō, fōrmāre",
+            "形成する",
+            "現在直説法1pl.",
+            "時間節述語"
+          ],
+          [
+            "ideam",
+            "idea",
+            "観念",
+            "f.sg.Acc.",
+            "目的語"
+          ]
+        ],
+        "notes": "『エチカ』第五部命題3。情動の明晰判明な観念を形成することで、その情動は受動的情念ではなくなる。デカルトの明晰判明性と共通する語彙を用いるが、スピノザでは情動の能動化という倫理的機能を担う。"
       },
       {
         "original": "Affectus nec coërceri, nec tolli potest, nisi per affectum contrarium, et fortiorem affectu coërcendo.",
         "ja": "感情を抑えたり取り除いたりできるのは、それと反対の、しかも抑えられるべき感情より強い感情によってのみである。",
-        "grammar": "nec … nec … は二つの受動不定詞を結び、potest が両方にかかる。nisi per ＋ 対格が例外を示す。fortiorem は affectum に一致する比較級。比較の基準を奪格 affectu で表し、coërcendo はこれに一致する動形容詞。",
+        "grammar": "nec … nec … は二つの受動不定詞を結び、potest が両方にかかる。nisi per ＋ 対格が例外を示す。fortiorem は affectum に一致する比較級。比較の基準を奪格 affectu で表し、coërcendo はこれに一致する動形容詞。 各語の原形・語形・働きは下表を参照。",
         "source": "『エチカ』第4部 定理7",
         "date": "1677年没後刊",
-        "url": "https://www.spinozaetnous.org/wiki/Ethica_-_Pars_IV"
+        "url": "https://www.spinozaetnous.org/wiki/Ethica_-_Pars_IV",
+        "words": [
+          [
+            "Affectus",
+            "affectus, -ūs",
+            "情動",
+            "m.sg.Nom.",
+            "主語"
+          ],
+          [
+            "nec",
+            "nec",
+            "～もない",
+            "接続詞",
+            "否定並列"
+          ],
+          [
+            "coërceri",
+            "coerceō, coercēre",
+            "抑制される",
+            "現在受動不定法",
+            "potestの補語"
+          ],
+          [
+            "nec",
+            "nec",
+            "～もない",
+            "接続詞",
+            "否定並列"
+          ],
+          [
+            "tolli",
+            "tollō, tollere",
+            "除かれる",
+            "現在受動不定法",
+            "potestの補語"
+          ],
+          [
+            "potest",
+            "possum, posse",
+            "できる",
+            "現在直説法3sg.",
+            "述語"
+          ],
+          [
+            "nisi",
+            "nisi",
+            "～でなければ",
+            "接続詞",
+            "例外"
+          ],
+          [
+            "per",
+            "per",
+            "～によって",
+            "前置詞＋Acc.",
+            "手段"
+          ],
+          [
+            "affectum",
+            "affectus",
+            "情動",
+            "m.sg.Acc.",
+            "perの補語"
+          ],
+          [
+            "contrarium",
+            "contrārius",
+            "反対の",
+            "m.sg.Acc.",
+            "affectumを修飾"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "接続詞",
+            "並列"
+          ],
+          [
+            "fortiorem",
+            "fortis",
+            "より強い",
+            "比較級 m.sg.Acc.",
+            "affectumを修飾"
+          ],
+          [
+            "affectu",
+            "affectus",
+            "情動より",
+            "m.sg.Abl.",
+            "比較の奪格"
+          ],
+          [
+            "coërcendo",
+            "coerceō, coercēre",
+            "抑制すべき",
+            "動形容詞 m.sg.Abl.",
+            "affectuに一致"
+          ]
+        ],
+        "notes": "『エチカ』第四部命題7。情動は単なる命令や抽象的な知識によってではなく、反対方向のより強い情動によって抑制される。ストア派の情念論と比較する際にはこの相違を重視する。"
       }
     ]
   },
