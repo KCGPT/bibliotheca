@@ -15061,6 +15061,137 @@
             "名詞句の中心"
           ]
         ]
+      },
+      {
+        "original": "L’enracinement est peut-être le besoin le plus important et le plus méconnu de l’âme humaine.",
+        "ja": "根を持つことは、おそらく人間の魂にとって最も重要でありながら、最も十分に認識されていない欲求である。",
+        "source": "L’Enracinement（『根をもつこと』）第2部「Le déracinement」冒頭",
+        "date": "1943年執筆、1949年刊",
+        "url": "https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio-essais/L-enracinement",
+        "language": "fr",
+        "grammar": "L’enracinement は enraciner（根づかせる）から派生した男性名詞。le plus important et le plus méconnu は定冠詞＋plus＋形容詞による二つの相対最上級。méconnu は méconnaître の過去分詞の形容詞的用法。de l’âme humaine は besoin の補語。",
+        "notes": "根づきとは、過去の遺産と未来への予感を生きた形で保つ共同体への現実的・能動的・自然な参加。今回の otium / negotium の議論では、歴史や古典による自己理解が社会的実践の根となる一方、労働や共同体への参加そのものも根を形成するという双方向性が重要。カルヴィーノの古典論とも比較できる。",
+        "words": [
+          [
+            "L’",
+            "le",
+            "その",
+            "男性単数定冠詞・母音前省略",
+            "enracinement を限定"
+          ],
+          [
+            "enracinement",
+            "enracinement",
+            "根づき、根を持つこと",
+            "男性名詞単数",
+            "主語"
+          ],
+          [
+            "est",
+            "être",
+            "～である",
+            "直説法現在3人称単数",
+            "主語と属詞を結ぶ"
+          ],
+          [
+            "peut-être",
+            "peut-être",
+            "おそらく",
+            "副詞",
+            "文全体を修飾"
+          ],
+          [
+            "le",
+            "le",
+            "その",
+            "男性単数定冠詞",
+            "besoin を限定"
+          ],
+          [
+            "besoin",
+            "besoin",
+            "欲求、必要",
+            "男性名詞単数",
+            "属詞"
+          ],
+          [
+            "le",
+            "le",
+            "最も～",
+            "男性単数定冠詞",
+            "最上級を形成"
+          ],
+          [
+            "plus",
+            "plus",
+            "より、最も",
+            "程度副詞",
+            "important を修飾"
+          ],
+          [
+            "important",
+            "important",
+            "重要な",
+            "男性単数形容詞",
+            "besoin を修飾"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "等位接続詞",
+            "二つの最上級を接続"
+          ],
+          [
+            "le",
+            "le",
+            "最も～",
+            "男性単数定冠詞",
+            "第二の最上級を形成"
+          ],
+          [
+            "plus",
+            "plus",
+            "より、最も",
+            "程度副詞",
+            "méconnu を修飾"
+          ],
+          [
+            "méconnu",
+            "méconnaître",
+            "十分に認識されていない",
+            "過去分詞・形容詞的用法・男性単数",
+            "besoin を修飾"
+          ],
+          [
+            "de",
+            "de",
+            "～の",
+            "前置詞",
+            "besoin の補語を導く"
+          ],
+          [
+            "l’",
+            "la",
+            "その",
+            "女性単数定冠詞・母音前省略",
+            "âme を限定"
+          ],
+          [
+            "âme",
+            "âme",
+            "魂",
+            "女性名詞単数",
+            "de の補語"
+          ],
+          [
+            "humaine",
+            "humain",
+            "人間の",
+            "女性単数形容詞",
+            "âme を修飾"
+          ]
+        ]
       }
     ]
   },
@@ -17408,6 +17539,105 @@
             "細部",
             "名詞 pl.",
             "inの補語"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "italo-calvino",
+    "name": "イタロ・カルヴィーノ",
+    "native": "Italo Calvino",
+    "year": 1923,
+    "dates": "1923年10月15日 – 1985年9月19日",
+    "genre": "文学・文芸批評",
+    "quotes": [
+      {
+        "original": "I classici servono a capire chi siamo e dove siamo arrivati.",
+        "ja": "古典は、われわれが何者であり、どこまでたどり着いたのかを理解するために役立つ。",
+        "source": "Perché leggere i classici（『なぜ古典を読むのか』）表題論考・末尾近く（従属節から抜粋し独立文として表記）",
+        "date": "1981年6月28日初出（L’Espresso）、1991年書籍刊行",
+        "url": "https://www.treccani.it/magazine/lingua_italiana/speciali/web/Di_Gesu.html",
+        "language": "it",
+        "grammar": "i classici は男性複数の名詞化形容詞。servire a＋不定詞は「～するのに役立つ」。chi siamo と dove siamo arrivati は capire の並列された間接疑問節。siamo arrivati は arrivare の近過去（essere＋過去分詞、主語と性数一致）。原文は che i classici ... e dove siamo arrivati e perciò ... と続く。",
+        "notes": "古典は自己が何者であり、歴史的にどこまで到達したかを理解する座標となる。直後ではイタリアと外国の古典を比較する意義を論じる。古典を実用性だけで正当化することには留保も付す。otium / negotium の議論では、思索によって現代社会の価値を相対化し、社会的活動の方向性を吟味するという意味で、閑暇が実践の精神的な根となる。",
+        "words": [
+          [
+            "I",
+            "il",
+            "その",
+            "男性複数定冠詞",
+            "classici を限定"
+          ],
+          [
+            "classici",
+            "classico",
+            "古典作品",
+            "男性複数・名詞化形容詞",
+            "主語"
+          ],
+          [
+            "servono",
+            "servire",
+            "役立つ",
+            "直説法現在3人称複数",
+            "述語"
+          ],
+          [
+            "a",
+            "a",
+            "～するために",
+            "前置詞",
+            "不定詞補語を導く"
+          ],
+          [
+            "capire",
+            "capire",
+            "理解する",
+            "現在不定詞",
+            "servono a の補語"
+          ],
+          [
+            "chi",
+            "chi",
+            "誰、何者",
+            "疑問代名詞",
+            "間接疑問節の属詞"
+          ],
+          [
+            "siamo",
+            "essere",
+            "われわれは～である",
+            "直説法現在1人称複数",
+            "第一間接疑問節の述語"
+          ],
+          [
+            "e",
+            "e",
+            "そして",
+            "等位接続詞",
+            "二つの間接疑問節を接続"
+          ],
+          [
+            "dove",
+            "dove",
+            "どこに、どこまで",
+            "疑問副詞",
+            "第二間接疑問節の到達点"
+          ],
+          [
+            "siamo",
+            "essere",
+            "～した",
+            "助動詞・直説法現在1人称複数",
+            "近過去を形成"
+          ],
+          [
+            "arrivati",
+            "arrivare",
+            "到達した",
+            "過去分詞・男性複数",
+            "近過去を形成し主語と性数一致"
           ]
         ]
       }
