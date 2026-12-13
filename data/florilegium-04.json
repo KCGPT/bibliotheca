@@ -4903,5 +4903,305 @@
         "words": []
       }
     ]
+  },
+  {
+    "id": "pascal",
+    "name": "ブレーズ・パスカル",
+    "native": "Blaise Pascal",
+    "year": 1623,
+    "dates": "1623年6月19日 – 1662年8月19日",
+    "genre": "哲学・宗教思想",
+    "quotes": [
+      {
+        "original": "Deux infinis, milieu. – Quand on lit trop vite ou trop doucement, on n’entend rien.",
+        "ja": "二つの無限、その中間。読むのが速すぎても遅すぎても何も理解できない。",
+        "source": "Pensées — Sh 41 / Lf 41 / Br 69",
+        "date": "1670年初版",
+        "notes": "認識には適切な速度と尺度が必要。両極端の間に位置する人間の有限性。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Peu de chose nous console parce que peu de chose nous afflige.",
+        "ja": "些細なことが私たちを苦しめるからこそ、些細なことが私たちを慰める。",
+        "source": "Pensées — Sh 43 / Lf 43 / Br 136",
+        "date": "1670年初版",
+        "notes": "感情の脆弱性と回復可能性は表裏一体である。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Elle ne peut rendre sages les fous ; mais elle les rend heureux.",
+        "ja": "想像力は愚者を賢明にすることはできないが、幸福にはする。",
+        "source": "Pensées — Sh 44 / Lf 44 / Br 82",
+        "date": "1670年初版",
+        "notes": "Elle は imagination を指す。想像力がもたらす満足は真理や知恵を保証しない。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "L’homme n’est qu’un sujet plein d’erreur, naturelle et ineffaçable sans la grâce.",
+        "ja": "人間は生来の誤謬に満ちた存在であり、恩寵なしにはそれを拭い去れない。",
+        "source": "Pensées — Sh 45 / Lf 45 / Br 83",
+        "date": "1670年初版",
+        "notes": "人間の認識の限界とキリスト教的恩寵。単なる合理主義とは異なる人間観。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Que chacun examine ses pensées, il les trouvera toutes occupées au passé et à l’avenir. Nous ne pensons presque point au présent ; et si nous y pensons, ce n’est que pour en prendre la lumière pour disposer de l’avenir. Le présent n’est jamais notre fin : le passé et le présent sont nos moyens ; le seul avenir est notre fin. Ainsi nous ne vivons jamais, mais nous espérons de vivre ; et, nous disposant toujours à être heureux, il est inévitable que nous ne le soyons jamais.",
+        "ja": "自らの思考を吟味すれば、過去と未来に占められていることに気づくだろう。現在は目的ではなく手段となる。こうして私たちは生きることを期待するだけで、いつまでも幸福になる準備ばかりして幸福になれない。",
+        "source": "Pensées — Sh 47 / Lf 47 / Br 172",
+        "date": "1670年初版",
+        "notes": "セネカ『生の短さについて』IX.1と比較。未来の幸福を目的とすることが現在の生を奪う逆説。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Contradiction. – Orgueil, contrepesant toutes les misères. Ou il cache ses misères ; ou, s’il les découvre, il se glorifie de les connaître.",
+        "ja": "矛盾。傲慢はあらゆる惨めさを埋め合わせる。惨めさを隠すか、さらけ出せばそれを知っていることを誇る。",
+        "source": "Pensées — Sh 71 / Lf 71 / Br 405",
+        "date": "1670年初版",
+        "notes": "自己認識すら自尊心の資源になるという逆説。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "La justice sans la force est impuissante, la force sans la justice est tyrannique.",
+        "ja": "力なき正義は無力であり、正義なき力は専制的である。",
+        "source": "Pensées — Sh 103 / Lf 103 / Br 298",
+        "date": "1670年初版",
+        "notes": "トゥキュディデスV.89とモンテスキューXI.4との比較。正義を実効的にする力と、力を正当化・制限する正義。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Divertissement. – Les hommes n’ayant pu guérir la mort, la misère, l’ignorance, ils se sont avisés, pour se rendre heureux, de n’y point penser.",
+        "ja": "人々は死も惨めさも無知も克服できないので、それらを考えずに幸福になろうとした。",
+        "source": "Pensées — Sh 133 / Lf 133 / Br 168",
+        "date": "1670年初版",
+        "notes": "気晴らしは有限性から目をそらす仕組み。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "C’est le tracas qui nous détourne d’y penser et nous divertit. Raison pourquoi on aime mieux la chasse que la prise.",
+        "ja": "私たちの思考をそらし、気を紛らわせる騒がしさこそが求められている。だから人は獲物より狩りを好む。",
+        "source": "Pensées — Sh 136 / Lf 136 / Br 139",
+        "date": "1670年初版",
+        "notes": "目的物より追求そのものが気晴らしになる。ジラールの欲望論と比較可能だが同一ではない。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "L’homme n’est qu’un roseau, le plus faible de la nature ; mais c’est un roseau pensant.",
+        "ja": "人間は自然のうちで最も弱い一本の葦にすぎない。しかし考える葦である。",
+        "source": "Pensées — Sh 200 / Lf 200 / Br 347",
+        "date": "1670年初版",
+        "notes": "身体の脆弱性と自己の有限性を認識できる精神の尊厳。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Toute notre dignité consiste donc en la pensée.",
+        "ja": "したがって私たちの尊厳はすべて思考に存する。",
+        "source": "Pensées — Sh 200 / Lf 200 / Br 347",
+        "date": "1670年初版",
+        "notes": "同断章の結論。力の大小ではなく思考が人間の尊厳の根拠。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Le nez de Cléopâtre : s’il eût été plus court, toute la face de la terre aurait changé.",
+        "ja": "クレオパトラの鼻。それがもっと短かったなら、世界の様相は一変していただろう。",
+        "source": "Pensées — Sh 413 / Lf 413 / Br 162",
+        "date": "1670年初版",
+        "notes": "歴史の偶然性と微小な原因の大きな帰結。eût été は接続法大過去の形を用いた反実仮想。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "On a bien de l’obligation à ceux qui avertissent des défauts, car ils mortifient ; ils apprennent qu’on a été méprisé ; ils n’empêchent pas qu’on ne le soit à l’avenir, car on a bien d’autres défauts pour l’être. Ils préparent l’exercice de la correction et l’exemption d’un défaut.",
+        "ja": "欠点を指摘してくれる人には感謝すべきだ。彼らは自尊心を傷つけるが、矯正の訓練と一つの欠点からの解放を準備してくれる。",
+        "source": "Pensées — Sh 422 / Lf 422 / Br 535",
+        "date": "1670年初版",
+        "notes": "批判は虚栄を傷つける一方、自己改善を可能にする。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Le cœur a ses raisons que la raison ne connaît pas.",
+        "ja": "心には理性の知らない理由がある。",
+        "source": "Pensées — Sh 423 / Lf 423 / Br 277",
+        "date": "1670年初版",
+        "notes": "cœur は単なる感情でなく、推論を介さず真理を感得する能力を含む。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "C’est le cœur qui sent Dieu et non la raison.",
+        "ja": "神を感得するのは心であって理性ではない。",
+        "source": "Pensées — Sh 424 / Lf 424 / Br 278",
+        "date": "1670年初版",
+        "notes": "信仰の認識を理性的証明と区別する。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Les hommes n’aiment naturellement que ce qui peut leur être utile.",
+        "ja": "人間は本性上、自らの役に立ちうるものしか愛さない。",
+        "source": "Pensées — Sh 427 / Lf 427 / Br 194",
+        "date": "1670年初版",
+        "notes": "自己利益に依存する愛の問題。無償の愛との対比。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Le monde subsiste pour exercer miséricorde et jugement.",
+        "ja": "世界は慈悲と裁きを行うために存続している。",
+        "source": "Pensées — Sh 461 / Lf 461 / Br 584",
+        "date": "1670年初版",
+        "notes": "キリスト教的救済史の文脈。神の慈悲と裁き。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "La plus grande bassesse de l’homme est la recherche de la gloire, mais c’est cela même qui est la plus grande marque de son excellence ; car, quelque possession qu’il ait sur la terre, quelque santé et commodité essentielle qu’il ait, il n’est pas satisfait.",
+        "ja": "人間の最大の卑しさは名誉の追求にある。しかしそれこそ卓越性の最大の徴でもある。どれほど財産や健康、快適さを得ても満足しないからである。",
+        "source": "Pensées — Sh 470 / Lf 470 / Br 404",
+        "date": "1670年初版",
+        "notes": "承認への欲望は虚栄でもあり、物質的充足を超える人間の性質をも示す。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Tout notre raisonnement se réduit à céder au sentiment.",
+        "ja": "私たちの推論は結局、感得する心に譲歩することに帰着する。",
+        "source": "Pensées — Sh 530 / Lf 530 / Br 274",
+        "date": "1670年初版",
+        "notes": "推論の基礎にある直観的認識。cœur の概念と関連する。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Il n’y a que deux sortes d’hommes : les uns justes, qui se croient pécheurs ; les autres pécheurs, qui se croient justes.",
+        "ja": "人間には二種類しかいない。自らを罪人と考える義人と、自らを義人と考える罪人である。",
+        "source": "Pensées — Sh 562 / Lf 562 / Br 534",
+        "date": "1670年初版",
+        "notes": "謙遜と自己義認の対比。ルカ18章のファリサイ派と徴税人の譬えと比較。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Ennui. – Rien n’est si insupportable à l’homme que d’être dans un plein repos, sans passions, sans affaire, sans divertissement, sans application. Il sent alors son néant, son abandon, son insuffisance, sa dépendance, son impuissance, son vide. Incontinent, il sortira du fond de son âme l’ennui, la noirceur, la tristesse, le chagrin, le dépit, le désespoir.",
+        "ja": "完全な休息ほど人間に耐え難いものはない。そのとき人間は虚無、孤立、不十分さ、依存、無力、空虚を感じ、魂の奥から倦怠や悲しみ、絶望が湧き上がる。",
+        "source": "Pensées — Sh 622 / Lf 622 / Br 131",
+        "date": "1670年初版",
+        "notes": "ennui は単なる暇ではなく、有限な自己と向き合う苦痛。otium と divertissement の比較にもつながる。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "La sensibilité de l’homme aux petites choses et l’insensibilité aux plus grandes choses, marque d’un étrange renversement.",
+        "ja": "小事に敏感で大事に鈍感であることは、奇妙な価値の転倒の徴である。",
+        "source": "Pensées — Sh 632 / Lf 632 / Br 198",
+        "date": "1670年初版",
+        "notes": "プラトン『弁明』30aの価値の逆転と比較。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Quand nous arriverions à ces plaisirs, nous ne serions pas heureux pour cela, parce que nous aurions d’autres désirs conformes à ce nouvel état.",
+        "ja": "たとえ快楽に到達しても幸福にはならない。新たな状態に応じた別の欲望を持つからである。",
+        "source": "Pensées — Sh 639 / Lf 639 / Br 109",
+        "date": "1670年初版",
+        "notes": "欲望の対象が変わっても欲望の構造は残る。消費社会論との比較。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "L’homme n’est ni ange ni bête, et le malheur veut que qui veut faire l’ange fait la bête.",
+        "ja": "人間は天使でも獣でもない。不幸なことに天使になろうとする者は獣となる。",
+        "source": "Pensées — Sh 678 / Lf 678 / Br 358",
+        "date": "1670年初版",
+        "notes": "人間の有限性を否認する過剰な完全主義への警告。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Nous ne nous contentons pas de la vie que nous avons en nous et en notre propre être : nous voulons vivre dans l’idée des autres d’une vie imaginaire, et nous nous efforçons pour cela de paraître. Nous travaillons incessamment à embellir et conserver notre être imaginaire et négligeons le véritable.",
+        "ja": "私たちは本来の自己の生に満足せず、他者の観念の中で想像上の生を生きようとする。その自己像を飾り守り、本当の自己をなおざりにする。",
+        "source": "Pensées — Sh 806 / Lf 806 / Br 147",
+        "date": "1670年初版",
+        "notes": "エピクテトスIV.6.24のεἶναιとδοκεῖνの対比。現代の社会的評価・自己像との関係も考えられる。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "Jamais on ne fait le mal si pleinement et si gaiement que quand on le fait par conscience.",
+        "ja": "良心に従っていると信じて悪を行うときほど、徹底して喜々として悪を行うことはない。",
+        "source": "Pensées — Sh 未確認 / Lf 813 / Br 895",
+        "date": "1670年初版",
+        "notes": "par conscience は良心の呵責ではなく道徳的確信。自己の正しさへの確信が悪を正当化しうる。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "On se forme l’esprit et le sentiment par les conversations. On se gâte l’esprit et le sentiment par les conversations.",
+        "ja": "人との対話によって知性と感性は養われ、また損なわれる。",
+        "source": "Pensées — Sh 814 / Lf 814 / Br 6",
+        "date": "1670年初版",
+        "notes": "対話の相手と質が人格形成に影響する。デカルトの読書＝対話という比喩との比較。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "La coutume fait nos preuves les plus fortes et les plus crues.",
+        "ja": "習慣は私たちにとって最も強力で、最も信じられる証拠を作り出す。",
+        "source": "Pensées — Sh 821 / Lf 821 / Br 252",
+        "date": "1670年初版",
+        "notes": "信念の形成には合理的証明だけでなく習慣が関わる。crues は croire の過去分詞。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      },
+      {
+        "original": "On s’accoutume ainsi aux vertus intérieures par ces habitudes extérieures.",
+        "ja": "このように外面的な習慣によって内面的な徳に慣れていく。",
+        "source": "Pensées — Sh 910 / Lf 910 / Br 781",
+        "date": "1670年初版",
+        "notes": "外的実践から内的な態度が形成される。アリストテレスの習慣と徳の関係とも比較できる。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.penseesdepascal.fr/",
+        "words": []
+      }
+    ]
   }
 ]
