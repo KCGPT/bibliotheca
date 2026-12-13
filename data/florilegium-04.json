@@ -3112,5 +3112,407 @@
         ]
       }
     ]
+  },
+  {
+    "id": "isabella-deste",
+    "name": "イザベラ・デステ",
+    "native": "Isabella d’Este",
+    "year": 1474,
+    "dates": "1474年5月17日 – 1539年2月13日",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Nec spē nec metū.",
+        "ja": "希望にも恐怖にも左右されずに。",
+        "source": "モットー",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "descartes",
+    "name": "ルネ・デカルト",
+    "native": "René Descartes",
+    "year": 1596,
+    "dates": "1596年3月31日 – 1650年2月11日",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Ego cōgitō, ergō sum.",
+        "ja": "我思う、故に我あり。",
+        "source": "Principia philosophiae I.7（1644年）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "caesar",
+    "name": "ガイウス・ユリウス・カエサル",
+    "native": "Gaius Iulius Caesar",
+    "year": -100,
+    "dates": "前100年7月頃 – 前44年3月15日",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Iacta ālea est.",
+        "ja": "賽は投げられた。",
+        "source": "スエトニウス『カエサル伝』32（伝承）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Vēnī, vīdī, vīcī.",
+        "ja": "来た、見た、勝った。",
+        "source": "スエトニウス『カエサル伝』37（伝承）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "catullus",
+    "name": "カトゥルス",
+    "native": "Gaius Valerius Catullus",
+    "year": -84,
+    "dates": "前84年頃 – 前54年頃",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Ōdī et amō. Quārē id faciam, fortasse requīris. Nesciō, sed fierī sentiō et excrucior.",
+        "ja": "憎み、そして愛する。なぜそうするのかと君は問うだろう。私にも分からない。ただそうなっていることを感じ、苦しんでいる。",
+        "source": "Carmina 85",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "augustus",
+    "name": "アウグストゥス",
+    "native": "Augustus",
+    "year": -63,
+    "dates": "前63年9月23日 – 14年8月19日",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Festīnā lentē.\nσπεῦδε βραδέως",
+        "ja": "ゆっくりと急げ。",
+        "source": "スエトニウス『アウグストゥス伝』25.4（ギリシア語のラテン語訳）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "shakespeare",
+    "name": "ウィリアム・シェイクスピア",
+    "native": "William Shakespeare",
+    "year": 1564,
+    "dates": "1564年4月26日洗礼 – 1616年4月23日（旧暦）",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Et tū, Brūte?",
+        "ja": "ブルータス、お前もか。",
+        "source": "Julius Caesar III.1",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "plautus",
+    "name": "プラウトゥス",
+    "native": "Titus Maccius Plautus",
+    "year": -254,
+    "dates": "前254年頃 – 前184年頃",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Lupus est homō hominī, nōn homō, quom quālis sit nōn nōvit.",
+        "ja": "相手がどのような人物か知らないとき、人間は人間にとって人間ではなく狼である。",
+        "source": "Asinaria 495（Homo homini lupus の典拠）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Quem dī dīligunt, adulēscēns moritur.",
+        "ja": "神々に愛される者は若くして死ぬ。",
+        "source": "Bacchides 816–817",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "hippocrates",
+    "name": "ヒポクラテス",
+    "native": "Ἱπποκράτης · Hippocrates",
+    "year": -460,
+    "dates": "前460年頃 – 前370年頃",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Vīta brevis, ars longa.",
+        "ja": "人生は短く、技術は長い。",
+        "source": "箴言 I.1（ギリシア語からの伝統的ラテン語訳）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "juvenal",
+    "name": "ユウェナーリス",
+    "native": "Decimus Iunius Iuvenalis",
+    "year": 60,
+    "dates": "60年頃 – 130年頃",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Ōrandum est ut sit mēns sāna in corpore sānō.",
+        "ja": "健全な身体に健全な精神が宿るよう祈るべきである。",
+        "source": "Satirae X.356",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "pervigilium-veneris",
+    "name": "ウェヌスの宵宮",
+    "native": "Pervigilium Veneris",
+    "year": 300,
+    "dates": "成立年代・作者不詳",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Crās amet quī numquam amāvit, quīque amāvit crās amet.",
+        "ja": "まだ愛したことのない者は明日愛せよ。愛した者も明日愛せよ。",
+        "source": "Pervigilium Veneris（反復句）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "latin-maxims",
+    "name": "ラテン語格言集",
+    "native": "Sententiae Latinae",
+    "year": 1900,
+    "dates": "古代・中世・近現代の伝承句",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Vōx populī, vōx Deī.",
+        "ja": "人民の声は神の声。",
+        "source": "中世格言・アルクィン書簡にも登場（文脈に注意）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Prīmus inter parēs.",
+        "ja": "同輩の中の首席。",
+        "source": "伝統的格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Nunc aut numquam.",
+        "ja": "今だ、さもなくば永遠にない。",
+        "source": "伝統的格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Errāre hūmānum est.",
+        "ja": "過つことは人間の性である。",
+        "source": "伝統的格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Mementō morī.",
+        "ja": "死すべきことを忘れるな。",
+        "source": "伝統的格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "In dubiō prō reō.",
+        "ja": "疑わしきは被告人の利益に。",
+        "source": "法格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Per aspera ad astra.",
+        "ja": "困難を経て星々へ。",
+        "source": "伝統的格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Sequere nātūram.",
+        "ja": "自然に従え。",
+        "source": "ストア派に関連する格言",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Aliīs nē fēcerīs quod tibi fierī nōn vīs.",
+        "ja": "自分がしてほしくないことを他人にするな。",
+        "source": "黄金律のラテン語表現",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Tū fuī, ego eris.",
+        "ja": "私はかつてあなたであった。あなたはやがて私になる。",
+        "source": "墓碑銘の類型",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Serit ut alterī saeclō prōsit.",
+        "ja": "次の世代に役立つよう木を植える。",
+        "source": "ノースダコタ州紋章の標語",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "latin-prayers",
+    "name": "ラテン語の祈り",
+    "native": "Orationes Latinae",
+    "year": 1500,
+    "dates": "伝統的典礼文",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Mea culpa, mea culpa, mea maxima culpa.",
+        "ja": "私の罪、私の罪、私の極めて大きな罪。",
+        "source": "Confiteor",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      },
+      {
+        "original": "Avē Marīa, grātiā plēna, Dominus tēcum.",
+        "ja": "めでたし、恵みに満ちたマリアよ、主はあなたとともに。",
+        "source": "Ave Maria（ルカ1.28に由来）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "liberal-arts",
+    "name": "自由七科",
+    "native": "Septem artes liberales",
+    "year": 1200,
+    "dates": "中世の伝承詩",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Grammatica loquitur, Dialectica vēra docet, Rhētorica verba colōrat, Mūsica canit, Arithmētica numerat, Geōmetria ponderat, Astronomia colit astra.",
+        "ja": "文法は語り、弁証法は真理を教え、修辞学は言葉を彩り、音楽は歌い、算術は数え、幾何学は測り、天文学は星々を究める。",
+        "source": "中世の記憶詩（異文あり）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "gaudeamus",
+    "name": "学生歌",
+    "native": "Gaudeamus igitur",
+    "year": 1781,
+    "dates": "18世紀に現在の形が成立",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Vīvat acadēmia! Vīvant professōrēs! Vīvat membrum quodlibet! Vīvant membra quaelibet! Semper sint in flōre!",
+        "ja": "学府よ栄えあれ！教授たちよ栄えあれ！すべての構成員よ栄えあれ！常に繁栄のうちにありますように！",
+        "source": "Gaudeamus igitur",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "olympic-motto",
+    "name": "オリンピック標語",
+    "native": "Citius, Altius, Fortius",
+    "year": 1894,
+    "dates": "1894年採用・2021年改定",
+    "genre": "名句・格言",
+    "quotes": [
+      {
+        "original": "Citius, Altius, Fortius – Commūniter.",
+        "ja": "より速く、より高く、より強く ― 共に。",
+        "source": "IOC標語（2021年改定）",
+        "date": "",
+        "grammar": "単語ごとの文法解説・長母音記号の最終確認は未完了。",
+        "url": "",
+        "words": []
+      }
+    ]
   }
 ]
