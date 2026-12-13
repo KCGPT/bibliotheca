@@ -4442,54 +4442,256 @@
         "ja": "いつかこれらを思い出すことも喜びとなるだろう。",
         "source": "Aeneis I.203",
         "date": "",
-        "grammar": "meminisse は完了形で現在の意味をもつ不定法。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Forsan",
+            "forsan",
+            "おそらく",
+            "副詞",
+            "文全体"
+          ],
+          [
+            "et",
+            "et",
+            "も",
+            "副詞",
+            "強調"
+          ],
+          [
+            "haec",
+            "hic",
+            "これら",
+            "n.pl.Acc.",
+            "meminisseの目的語"
+          ],
+          [
+            "ōlim",
+            "ōlim",
+            "いつか",
+            "副詞",
+            "時"
+          ],
+          [
+            "meminisse",
+            "meminī, meminisse",
+            "思い出す",
+            "完了能動不定法（現在義）",
+            "主語"
+          ],
+          [
+            "iuvābit",
+            "iuvō, iuvāre",
+            "喜ばせる",
+            "未来直説法3sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Mēns immōta manet, lacrimae volvuntur inānēs.",
         "ja": "心は揺るがず、涙はむなしく流れる。",
         "source": "Aeneis IV.449",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Mēns",
+            "mēns, mentis",
+            "心",
+            "f.sg.Nom.",
+            "主語"
+          ],
+          [
+            "immōta",
+            "immōtus",
+            "不動の",
+            "f.sg.Nom.",
+            "述語形容詞"
+          ],
+          [
+            "manet",
+            "maneō, manēre",
+            "留まる",
+            "現在直説法3sg.",
+            "述語"
+          ],
+          [
+            "lacrimae",
+            "lacrima",
+            "涙",
+            "f.pl.Nom.",
+            "主語"
+          ],
+          [
+            "volvuntur",
+            "volvō, volvere",
+            "流れる",
+            "現在受動直説法3pl.",
+            "述語"
+          ],
+          [
+            "inānēs",
+            "inānis",
+            "むなしい",
+            "f.pl.Nom.",
+            "lacrimaeを修飾"
+          ]
+        ]
       },
       {
         "original": "Quisque suōs patimur mānīs.",
         "ja": "私たちはそれぞれ自らの死後の苦しみを負う。",
         "source": "Aeneis VI.743",
         "date": "",
-        "grammar": "mānīs は対格複数の異形。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Quisque",
+            "quisque",
+            "各人",
+            "m.sg.Nom.",
+            "分配的主語"
+          ],
+          [
+            "suōs",
+            "suus",
+            "自身の",
+            "m.pl.Acc.",
+            "mānīsを修飾"
+          ],
+          [
+            "patimur",
+            "patior, patī",
+            "耐える",
+            "現在異態直説法1pl.",
+            "述語"
+          ],
+          [
+            "mānīs",
+            "mānēs",
+            "死者の霊・死後の運命",
+            "m.pl.Acc.",
+            "目的語"
+          ]
+        ]
       },
       {
         "original": "Audentīs Fortūna iuvat.",
         "ja": "運命は大胆な者を助ける。",
         "source": "Aeneis X.284",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Audentīs",
+            "audeō, audēre",
+            "大胆な者たち",
+            "現在分詞 m.pl.Acc.",
+            "目的語"
+          ],
+          [
+            "Fortūna",
+            "fortūna",
+            "運命",
+            "f.sg.Nom.",
+            "主語"
+          ],
+          [
+            "iuvat",
+            "iuvō, iuvāre",
+            "助ける",
+            "現在直説法3sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Nūdus arā, sere nūdus.",
         "ja": "裸で耕せ、裸で種を蒔け。",
         "source": "Georgica I.299",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Nūdus",
+            "nūdus",
+            "裸で",
+            "m.sg.Nom.",
+            "主語の状態"
+          ],
+          [
+            "arā",
+            "arō, arāre",
+            "耕せ",
+            "現在命令法2sg.",
+            "述語"
+          ],
+          [
+            "sere",
+            "serō, serere",
+            "蒔け",
+            "現在命令法2sg.",
+            "述語"
+          ],
+          [
+            "nūdus",
+            "nūdus",
+            "裸で",
+            "m.sg.Nom.",
+            "主語の状態"
+          ]
+        ]
       },
       {
         "original": "Superanda omnis fortūna ferendō est.",
         "ja": "いかなる運命も耐えることで克服しなければならない。",
         "source": "Aeneis V.710",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Superanda",
+            "superō, superāre",
+            "克服すべき",
+            "動形容詞 f.sg.Nom.",
+            "義務"
+          ],
+          [
+            "omnis",
+            "omnis",
+            "すべての",
+            "f.sg.Nom.",
+            "fortūnaを修飾"
+          ],
+          [
+            "fortūna",
+            "fortūna",
+            "運命",
+            "f.sg.Nom.",
+            "主語"
+          ],
+          [
+            "ferendō",
+            "ferō, ferre",
+            "耐えることで",
+            "動名詞 Abl.",
+            "手段"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "動形容詞と義務を表す"
+          ]
+        ]
       }
     ]
   },
@@ -4506,9 +4708,52 @@
         "ja": "今日を摘め。明日をできる限り当てにせずに。",
         "source": "Carmina I.11.8",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Carpe",
+            "carpō, carpere",
+            "摘め",
+            "現在命令法2sg.",
+            "述語"
+          ],
+          [
+            "diem",
+            "diēs, diēī",
+            "日",
+            "m.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "quam",
+            "quam",
+            "できる限り",
+            "副詞",
+            "minimumを強調"
+          ],
+          [
+            "minimum",
+            "minimus",
+            "最小限に",
+            "副詞的Acc.",
+            "crēdulaを修飾"
+          ],
+          [
+            "crēdula",
+            "crēdulus",
+            "信じる",
+            "f.sg.Nom.",
+            "呼びかけられた女性の状態"
+          ],
+          [
+            "posterō",
+            "posterus",
+            "明日",
+            "m.sg.Dat.",
+            "信頼の対象"
+          ]
+        ]
       }
     ]
   },
@@ -4525,9 +4770,45 @@
         "ja": "善き人はいつまでも初心者である。",
         "source": "Epigrammata XII.51（節番号要再照合）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Semper",
+            "semper",
+            "常に",
+            "副詞",
+            "時"
+          ],
+          [
+            "bonus",
+            "bonus",
+            "善い",
+            "m.sg.Nom.",
+            "homōを修飾"
+          ],
+          [
+            "homō",
+            "homō, hominis",
+            "人",
+            "m.sg.Nom.",
+            "主語"
+          ],
+          [
+            "tīrō",
+            "tīrō, tīrōnis",
+            "初心者",
+            "m.sg.Nom.",
+            "述語名詞"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ]
+        ]
       }
     ]
   },
@@ -4544,45 +4825,295 @@
         "ja": "時間が少ないのではない。その多くを失ったのだ。",
         "source": "De brevitate vitae I.3",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Nōn",
+            "nōn",
+            "ない",
+            "副詞",
+            "否定"
+          ],
+          [
+            "exiguum",
+            "exiguus",
+            "わずか",
+            "n.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "temporis",
+            "tempus, temporis",
+            "時間",
+            "n.sg.Gen.",
+            "部分属格"
+          ],
+          [
+            "habēmus",
+            "habeō, habēre",
+            "持つ",
+            "現在直説法1pl.",
+            "述語"
+          ],
+          [
+            "sed",
+            "sed",
+            "しかし",
+            "接続詞",
+            "逆接"
+          ],
+          [
+            "multum",
+            "multus",
+            "多く",
+            "n.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "perdidimus",
+            "perdō, perdere",
+            "失った",
+            "完了直説法1pl.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Vīvere est mīlitāre.",
         "ja": "生きることは戦うことである。",
         "source": "Epistulae morales XCVI.5",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Vīvere",
+            "vīvō, vīvere",
+            "生きる",
+            "現在能動不定法",
+            "主語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "mīlitāre",
+            "mīlitō, mīlitāre",
+            "兵役に就く・戦う",
+            "現在能動不定法",
+            "補語"
+          ]
+        ]
       },
       {
         "original": "Hominēs dum docent discunt.",
         "ja": "人は教えることで学ぶ。",
         "source": "Epistulae morales VII.8",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Hominēs",
+            "homō, hominis",
+            "人々",
+            "m.pl.Nom.",
+            "主語"
+          ],
+          [
+            "dum",
+            "dum",
+            "～する間",
+            "接続詞",
+            "時間節"
+          ],
+          [
+            "docent",
+            "doceō, docēre",
+            "教える",
+            "現在直説法3pl.",
+            "従属節述語"
+          ],
+          [
+            "discunt",
+            "discō, discere",
+            "学ぶ",
+            "現在直説法3pl.",
+            "主節述語"
+          ]
+        ]
       },
       {
         "original": "Nec metus quicquam nec speī sit.",
         "ja": "何ら恐れも希望もない。",
         "source": "Naturales quaestiones II.50.3（抜粋）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Nec",
+            "nec",
+            "～もない",
+            "接続詞",
+            "否定並列"
+          ],
+          [
+            "metus",
+            "metus, metūs",
+            "恐れ",
+            "m.sg.Gen.",
+            "部分属格"
+          ],
+          [
+            "quicquam",
+            "quisquam",
+            "何か",
+            "n.sg.Nom.",
+            "主語"
+          ],
+          [
+            "nec",
+            "nec",
+            "～もない",
+            "接続詞",
+            "否定並列"
+          ],
+          [
+            "speī",
+            "spēs, speī",
+            "希望",
+            "f.sg.Gen.",
+            "部分属格"
+          ],
+          [
+            "sit",
+            "sum, esse",
+            "ある",
+            "現在接続法3sg.",
+            "関係節述語"
+          ]
+        ]
       },
       {
         "original": "Tōtum diem meum scrūtor factaque ac dicta mea remetior; nihil mihi ipse abscondō, nihil trānseō.",
         "ja": "一日をくまなく調べ、行いと言葉を吟味する。自分に何一つ隠さず、見過ごさない。",
         "source": "De ira III.36.3",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Tōtum",
+            "tōtus",
+            "全体の",
+            "m.sg.Acc.",
+            "diemを修飾"
+          ],
+          [
+            "diem",
+            "diēs",
+            "一日",
+            "m.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "meum",
+            "meus",
+            "私の",
+            "m.sg.Acc.",
+            "diemを修飾"
+          ],
+          [
+            "scrūtor",
+            "scrūtor, scrūtārī",
+            "精査する",
+            "現在異態直説法1sg.",
+            "述語"
+          ],
+          [
+            "factaque",
+            "factum + -que",
+            "行為と",
+            "n.pl.Acc.＋接続辞",
+            "目的語"
+          ],
+          [
+            "ac",
+            "ac",
+            "および",
+            "接続詞",
+            "並列"
+          ],
+          [
+            "dicta",
+            "dictum",
+            "発言",
+            "n.pl.Acc.",
+            "目的語"
+          ],
+          [
+            "mea",
+            "meus",
+            "私の",
+            "n.pl.Acc.",
+            "facta・dictaを修飾"
+          ],
+          [
+            "remetior",
+            "remetior, remetīrī",
+            "吟味する",
+            "現在異態直説法1sg.",
+            "述語"
+          ],
+          [
+            "nihil",
+            "nihil",
+            "何もない",
+            "n.Acc.",
+            "目的語"
+          ],
+          [
+            "mihi",
+            "ego",
+            "私に",
+            "Dat.sg.",
+            "間接目的語"
+          ],
+          [
+            "ipse",
+            "ipse",
+            "自身が",
+            "m.sg.Nom.",
+            "主語強調"
+          ],
+          [
+            "abscondō",
+            "abscondō, abscondere",
+            "隠す",
+            "現在直説法1sg.",
+            "述語"
+          ],
+          [
+            "nihil",
+            "nihil",
+            "何もない",
+            "n.Acc.",
+            "目的語"
+          ],
+          [
+            "trānseō",
+            "trānseō, trānsīre",
+            "見過ごす",
+            "現在直説法1sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Maxima porrō vītae iactūra dilātiō est; illa prīmum quemque extrahit diem, illa ēripit praesentia, dum ulteriōra prōmittit. Maximum vīvendī impedīmentum est exspectātiō, quae pendet ex crāstinō, perdit hodiernum.",
@@ -4598,9 +5129,24 @@
         "ja": "今すぐ生きよ。",
         "source": "De brevitate vitae IX.1",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Prōtinus",
+            "prōtinus",
+            "直ちに",
+            "副詞",
+            "時"
+          ],
+          [
+            "vīve",
+            "vīvō, vīvere",
+            "生きよ",
+            "現在命令法2sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Hunc tē prōspiciō, sī persevērāveris et incubueris et id ēgeris ut omnia facta dictaque tua inter sē congruant ac respondeant sibi et ūnā fōrmā percussa sint.",
@@ -4626,18 +5172,118 @@
         "ja": "熱意と努力が続く限り、老いても知力は保たれる。",
         "source": "De senectute 22",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Manent",
+            "maneō, manēre",
+            "保たれる",
+            "現在直説法3pl.",
+            "述語"
+          ],
+          [
+            "ingenia",
+            "ingenium",
+            "知力",
+            "n.pl.Nom.",
+            "主語"
+          ],
+          [
+            "senibus",
+            "senex, senis",
+            "老人に",
+            "m.pl.Dat.",
+            "所有の与格"
+          ],
+          [
+            "modo",
+            "modo",
+            "～でありさえすれば",
+            "接続詞",
+            "条件"
+          ],
+          [
+            "permaneat",
+            "permaneō, permanēre",
+            "持続する",
+            "現在接続法3sg.",
+            "条件節述語"
+          ],
+          [
+            "studium",
+            "studium",
+            "熱意",
+            "n.sg.Nom.",
+            "主語"
+          ],
+          [
+            "et",
+            "et",
+            "と",
+            "接続詞",
+            "並列"
+          ],
+          [
+            "industria",
+            "industria",
+            "努力",
+            "f.sg.Nom.",
+            "主語"
+          ]
+        ]
       },
       {
         "original": "Serit arborēs, quae alterī saeclō prōsint.",
         "ja": "次の世代に役立つよう木を植える。",
         "source": "De senectute 24（カエキリウスの引用）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Serit",
+            "serō, serere",
+            "植える",
+            "現在直説法3sg.",
+            "述語"
+          ],
+          [
+            "arborēs",
+            "arbor, arboris",
+            "木々",
+            "f.pl.Acc.",
+            "目的語"
+          ],
+          [
+            "quae",
+            "quī, quae, quod",
+            "それらが",
+            "f.pl.Nom.",
+            "関係節主語"
+          ],
+          [
+            "alterī",
+            "alter",
+            "別の",
+            "n.sg.Dat.",
+            "saeclōを修飾"
+          ],
+          [
+            "saeclō",
+            "saeclum",
+            "世代",
+            "n.sg.Dat.",
+            "prōsintの与格"
+          ],
+          [
+            "prōsint",
+            "prōsum, prōdesse",
+            "役立つ",
+            "現在接続法3pl.",
+            "目的関係節述語"
+          ]
+        ]
       },
       {
         "original": "Et corpora quidem exercitātiōnum dēfatīgātiōne ingravescunt, animī autem exercitandō levantur.",
@@ -4680,36 +5326,215 @@
         "ja": "武器はトガに譲るべし。",
         "source": "De officiis I.77",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Cēdant",
+            "cēdō, cēdere",
+            "譲るべし",
+            "現在接続法3pl.",
+            "勧告"
+          ],
+          [
+            "arma",
+            "arma, -ōrum",
+            "武器",
+            "n.pl.Nom.",
+            "主語"
+          ],
+          [
+            "togae",
+            "toga",
+            "トガ",
+            "f.sg.Dat.",
+            "譲る相手"
+          ]
+        ]
       },
       {
         "original": "Nēminem id agere, ut ex alterīus praedētur īnscītiā.",
         "ja": "何人も他人の無知につけ込んではならない。",
         "source": "De officiis III.72",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Nēminem",
+            "nēmō",
+            "誰も～ない",
+            "Acc.sg.",
+            "不定法の主語"
+          ],
+          [
+            "id",
+            "is, ea, id",
+            "それを",
+            "n.sg.Acc.",
+            "目的語"
+          ],
+          [
+            "agere",
+            "agō, agere",
+            "行う",
+            "現在能動不定法",
+            "間接話法"
+          ],
+          [
+            "ut",
+            "ut",
+            "～するように",
+            "接続詞",
+            "目的"
+          ],
+          [
+            "ex",
+            "ex",
+            "～から",
+            "前置詞＋Abl.",
+            "起源"
+          ],
+          [
+            "alterīus",
+            "alter",
+            "他人の",
+            "sg.Gen.",
+            "īnscītiāを修飾"
+          ],
+          [
+            "praedētur",
+            "praedor, praedārī",
+            "略奪する",
+            "現在異態接続法3sg.",
+            "目的節述語"
+          ],
+          [
+            "īnscītiā",
+            "īnscītia",
+            "無知",
+            "f.sg.Abl.",
+            "exの補語"
+          ]
+        ]
       },
       {
         "original": "Amīcus certus in rē incertā cernitur.",
         "ja": "真の友は不確かな状況で見分けられる。",
         "source": "De amicitia 64（エンニウスの引用）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Amīcus",
+            "amīcus",
+            "友",
+            "m.sg.Nom.",
+            "主語"
+          ],
+          [
+            "certus",
+            "certus",
+            "確かな",
+            "m.sg.Nom.",
+            "amīcusを修飾"
+          ],
+          [
+            "in",
+            "in",
+            "～において",
+            "前置詞＋Abl.",
+            "状況"
+          ],
+          [
+            "rē",
+            "rēs, reī",
+            "事柄",
+            "f.sg.Abl.",
+            "inの補語"
+          ],
+          [
+            "incertā",
+            "incertus",
+            "不確かな",
+            "f.sg.Abl.",
+            "rēを修飾"
+          ],
+          [
+            "cernitur",
+            "cernō, cernere",
+            "見分けられる",
+            "現在受動直説法3sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Maximum est in amīcitiā superiōrem parem esse inferiōrī.",
         "ja": "友情で最も重要なのは優位にある者が劣位にある者と対等になることだ。",
         "source": "De amicitia 69",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Maximum",
+            "maximus",
+            "最大のこと",
+            "n.sg.Nom.",
+            "補語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "in",
+            "in",
+            "～において",
+            "前置詞＋Abl.",
+            "範囲"
+          ],
+          [
+            "amīcitiā",
+            "amīcitia",
+            "友情",
+            "f.sg.Abl.",
+            "inの補語"
+          ],
+          [
+            "superiōrem",
+            "superior",
+            "優位の者",
+            "m.sg.Acc.",
+            "不定法主語"
+          ],
+          [
+            "parem",
+            "par",
+            "対等な",
+            "m.sg.Acc.",
+            "述語形容詞"
+          ],
+          [
+            "esse",
+            "sum, esse",
+            "である",
+            "現在不定法",
+            "主語節"
+          ],
+          [
+            "inferiōrī",
+            "inferior",
+            "劣位の者に",
+            "m.sg.Dat.",
+            "paremの補語"
+          ]
+        ]
       },
       {
         "original": "Dignī autem sunt amīcitiā quibus in ipsīs inest causa cūr dīligantur; rārum genus.",
@@ -4734,36 +5559,173 @@
         "ja": "過ぎ去った苦しみの記憶は快い。",
         "source": "De finibus II.105",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Iūcunda",
+            "iūcundus",
+            "快い",
+            "f.sg.Nom.",
+            "述語形容詞"
+          ],
+          [
+            "memoria",
+            "memoria",
+            "記憶",
+            "f.sg.Nom.",
+            "主語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "praeteritōrum",
+            "praeteritus",
+            "過ぎ去った",
+            "n.pl.Gen.",
+            "malōrumを修飾"
+          ],
+          [
+            "malōrum",
+            "malum",
+            "災い",
+            "n.pl.Gen.",
+            "memoriaを修飾"
+          ]
+        ]
       },
       {
         "original": "Ita nihil est aliud discere nisi recordārī.",
         "ja": "学ぶことは思い出すことにほかならない。",
         "source": "Tusculanae disputationes I.58",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Ita",
+            "ita",
+            "こうして",
+            "副詞",
+            "結論"
+          ],
+          [
+            "nihil",
+            "nihil",
+            "何もない",
+            "n.sg.Nom.",
+            "補語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "aliud",
+            "alius",
+            "別のもの",
+            "n.sg.Nom.",
+            "nihilを限定"
+          ],
+          [
+            "discere",
+            "discō, discere",
+            "学ぶ",
+            "現在能動不定法",
+            "主語"
+          ],
+          [
+            "nisi",
+            "nisi",
+            "～以外",
+            "接続詞",
+            "限定"
+          ],
+          [
+            "recordārī",
+            "recordor, recordārī",
+            "思い出す",
+            "現在異態不定法",
+            "補語"
+          ]
+        ]
       },
       {
         "original": "Famula fortūnae.",
         "ja": "運命の奴隷。",
         "source": "Tusculanae disputationes V.2（抜粋）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Famula",
+            "famula",
+            "女奴隷",
+            "f.sg.Nom.",
+            "名詞句の中心"
+          ],
+          [
+            "fortūnae",
+            "fortūna",
+            "運命の",
+            "f.sg.Gen.",
+            "famulaを修飾"
+          ]
+        ]
       },
       {
         "original": "Id quod est lūce clārius.",
         "ja": "日の光よりも明らかなこと。",
         "source": "Tusculanae disputationes I.90（節番号要再照合）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Id",
+            "is, ea, id",
+            "そのこと",
+            "n.sg.Nom.",
+            "先行詞"
+          ],
+          [
+            "quod",
+            "quī, quae, quod",
+            "～であるもの",
+            "n.sg.Nom.",
+            "関係節主語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "lūce",
+            "lūx, lūcis",
+            "光より",
+            "f.sg.Abl.",
+            "比較の奪格"
+          ],
+          [
+            "clārius",
+            "clārus",
+            "より明らかな",
+            "比較級 n.sg.Nom.",
+            "補語"
+          ]
+        ]
       },
       {
         "original": "Nōs autem audeāmus nōn sōlum rāmōs amputāre miseriārum, sed omnīs rādīcum fibrās ēvellere.",
@@ -4779,9 +5741,59 @@
         "ja": "学識と教養ある人間にとって生きることは考えることである。",
         "source": "Tusculanae disputationes V.111",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Doctō",
+            "doctus",
+            "学識ある",
+            "m.sg.Dat.",
+            "hominīを修飾"
+          ],
+          [
+            "hominī",
+            "homō, hominis",
+            "人にとって",
+            "m.sg.Dat.",
+            "関係の与格"
+          ],
+          [
+            "et",
+            "et",
+            "そして",
+            "接続詞",
+            "並列"
+          ],
+          [
+            "ērudītō",
+            "ērudītus",
+            "教養ある",
+            "m.sg.Dat.",
+            "hominīを修飾"
+          ],
+          [
+            "vīvere",
+            "vīvō, vīvere",
+            "生きる",
+            "現在能動不定法",
+            "主語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "cōgitāre",
+            "cōgitō, cōgitāre",
+            "考える",
+            "現在能動不定法",
+            "補語"
+          ]
+        ]
       },
       {
         "original": "Exercenda est etiam memoria ēdiscendīs ad verbum quam plūrimīs et nostrīs scrīptīs et aliēnīs.",
@@ -4807,27 +5819,149 @@
         "ja": "他人の意向に従って生きることはみじめである。",
         "source": "Sententiae（伝承）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Miserum",
+            "miser",
+            "みじめな",
+            "n.sg.Nom.",
+            "述語形容詞"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "arbitriō",
+            "arbitrium",
+            "意向によって",
+            "n.sg.Abl.",
+            "手段"
+          ],
+          [
+            "alterīus",
+            "alter",
+            "他人の",
+            "sg.Gen.",
+            "arbitriōを修飾"
+          ],
+          [
+            "vīvere",
+            "vīvō, vīvere",
+            "生きる",
+            "現在能動不定法",
+            "主語"
+          ]
+        ]
       },
       {
         "original": "Nēmō sine perīculō vincere potest.",
         "ja": "誰も危険なしに勝てない。",
         "source": "Sententiae（帰属要確認）",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Nēmō",
+            "nēmō",
+            "誰も～ない",
+            "Nom.sg.",
+            "主語"
+          ],
+          [
+            "sine",
+            "sine",
+            "～なしに",
+            "前置詞＋Abl.",
+            "欠如"
+          ],
+          [
+            "perīculō",
+            "perīculum",
+            "危険",
+            "n.sg.Abl.",
+            "sineの補語"
+          ],
+          [
+            "vincere",
+            "vincō, vincere",
+            "勝つ",
+            "現在能動不定法",
+            "potestの補語"
+          ],
+          [
+            "potest",
+            "possum, posse",
+            "できる",
+            "現在直説法3sg.",
+            "述語"
+          ]
+        ]
       },
       {
         "original": "Vērum est quod prō salūte fit mendācium.",
         "ja": "人を救うためにつく嘘は真実である。",
         "source": "Sententiae",
         "date": "",
-        "grammar": "原文の語形・長母音記号は精査中。",
+        "grammar": "語形と構文は下表を参照。Nom＝主格、Acc＝対格、Dat＝与格、Gen＝属格、Abl＝奪格。",
         "url": "",
-        "words": []
+        "words": [
+          [
+            "Vērum",
+            "vērus",
+            "真実",
+            "n.sg.Nom.",
+            "補語"
+          ],
+          [
+            "est",
+            "sum, esse",
+            "である",
+            "現在直説法3sg.",
+            "繋辞"
+          ],
+          [
+            "quod",
+            "quī, quae, quod",
+            "～するもの",
+            "n.sg.Nom.",
+            "関係節主語"
+          ],
+          [
+            "prō",
+            "prō",
+            "～のために",
+            "前置詞＋Abl.",
+            "目的"
+          ],
+          [
+            "salūte",
+            "salūs, salūtis",
+            "安全・救済",
+            "f.sg.Abl.",
+            "prōの補語"
+          ],
+          [
+            "fit",
+            "fīō, fierī",
+            "なされる",
+            "現在直説法3sg.",
+            "述語"
+          ],
+          [
+            "mendācium",
+            "mendācium",
+            "嘘",
+            "n.sg.Nom.",
+            "補語"
+          ]
+        ]
       }
     ]
   },
