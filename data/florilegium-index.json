@@ -37,7 +37,47 @@
   {
     "id": "augustine",
     "name": "アウグスティヌス",
+    "count": 3
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "マルクス・アウレリウス・アントニヌス",
+    "count": 3
+  },
+  {
+    "id": "virgil",
+    "name": "ウェルギリウス",
+    "count": 6
+  },
+  {
+    "id": "horace",
+    "name": "ホラーティウス",
     "count": 1
+  },
+  {
+    "id": "martial",
+    "name": "マルティアーリス",
+    "count": 1
+  },
+  {
+    "id": "seneca",
+    "name": "セネカ",
+    "count": 8
+  },
+  {
+    "id": "cicero",
+    "name": "キケロー",
+    "count": 19
+  },
+  {
+    "id": "publilius-syrus",
+    "name": "プブリリウス・シュルス",
+    "count": 3
+  },
+  {
+    "id": "epictetus",
+    "name": "エピクテトス",
+    "count": 3
   },
   {
     "id": "wang-yangming",
@@ -157,7 +197,7 @@
   {
     "id": "john",
     "name": "聖書「ヨハネによる福音書」",
-    "count": 5
+    "count": 8
   },
   {
     "id": "acts",
@@ -275,8 +315,78 @@
     "count": 1
   },
   {
-    "id": "marcus-aurelius",
-    "name": "マルクス・アウレリウス・アントニヌス",
+    "id": "isabella-deste",
+    "name": "イザベラ・デステ",
+    "count": 1
+  },
+  {
+    "id": "descartes",
+    "name": "ルネ・デカルト",
+    "count": 1
+  },
+  {
+    "id": "caesar",
+    "name": "ガイウス・ユリウス・カエサル",
+    "count": 2
+  },
+  {
+    "id": "catullus",
+    "name": "カトゥルス",
+    "count": 1
+  },
+  {
+    "id": "augustus",
+    "name": "アウグストゥス",
+    "count": 1
+  },
+  {
+    "id": "shakespeare",
+    "name": "ウィリアム・シェイクスピア",
+    "count": 1
+  },
+  {
+    "id": "plautus",
+    "name": "プラウトゥス",
+    "count": 2
+  },
+  {
+    "id": "hippocrates",
+    "name": "ヒポクラテス",
+    "count": 1
+  },
+  {
+    "id": "juvenal",
+    "name": "ユウェナーリス",
+    "count": 1
+  },
+  {
+    "id": "pervigilium-veneris",
+    "name": "ウェヌスの宵宮",
+    "count": 1
+  },
+  {
+    "id": "latin-maxims",
+    "name": "ラテン語格言集",
+    "count": 11
+  },
+  {
+    "id": "latin-prayers",
+    "name": "ラテン語の祈り",
+    "count": 2
+  },
+  {
+    "id": "liberal-arts",
+    "name": "自由七科",
+    "count": 1
+  },
+  {
+    "id": "gaudeamus",
+    "name": "学生歌",
+    "count": 1
+  },
+  {
+    "id": "olympic-motto",
+    "name": "オリンピック標語",
     "count": 1
   }
 ]
