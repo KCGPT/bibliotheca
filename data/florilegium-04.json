@@ -2324,11 +2324,11 @@
   },
   {
     "id": "film-1492-columbus",
-    "name": "映画『1492 コロンブス』",
-    "native": "1492: Conquest of Paradise",
-    "genre": "映画",
-    "dates": "1992年公開",
-    "year": 1992,
+    "name": "クリストファー・コロンブス",
+    "native": "Cristoforo Colombo · Cristóbal Colón · Christopher Columbus",
+    "genre": "航海者・探検家（映画での描写）",
+    "dates": "1451年頃 – 1506年5月20日",
+    "year": 1451,
     "quotes": [
       {
         "original": "Le ricchezze non rendono l’uomo libero, lo rendono solo più occupato.",
@@ -2423,7 +2423,8 @@
             "形容詞・男性単数。occupare の過去分詞由来",
             "lo に一致する目的格補語。"
           ]
-        ]
+        ],
+        "notes": "映画の登場人物コロンブスの台詞として収録。歴史上のコロンブス本人の発言としては確認されていない。富の獲得が自由をもたらすとは限らず、かえって財産の維持・管理に拘束されるという逆説。セネカ『人生の短さについて』やパスカルの気晴らし（divertissement）論とも比較できる。"
       }
     ]
   },
