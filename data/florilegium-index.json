@@ -273,5 +273,10 @@
     "id": "leonardo-da-vinci",
     "name": "レオナルド・ダ・ヴィンチ",
     "count": 1
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "マルクス・アウレリウス・アントニヌス",
+    "count": 1
   }
 ]
