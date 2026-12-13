@@ -5203,5 +5203,634 @@
         "words": []
       }
     ]
+  },
+  {
+    "id": "montesquieu",
+    "name": "モンテスキュー",
+    "native": "Charles Louis de Secondat, baron de La Brède et de Montesquieu",
+    "year": 1689,
+    "dates": "1689年1月18日 – 1755年2月10日",
+    "genre": "政治思想",
+    "quotes": [
+      {
+        "original": "C’est une expérience éternelle que tout homme qui a du pouvoir est porté à en abuser ; il va jusqu’à ce qu’il trouve des limites.",
+        "ja": "権力を持つ者は誰でもそれを濫用する傾向があるということは、永遠の経験則である。人は限界に突き当たるところまで進む。",
+        "source": "De l’esprit des lois XI.4",
+        "notes": "権力の濫用を個人の性格に還元せず、権力そのものの傾向として考える。être porté à は「～する傾向がある」。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L11/C4",
+        "date": "1748年",
+        "words": []
+      },
+      {
+        "original": "Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
+        "ja": "権力が濫用されないためには、制度的な仕組みによって権力が権力を抑制するようにしなければならない。",
+        "source": "De l’esprit des lois XI.4",
+        "notes": "権力者の善意だけに依存せず、倫理を制度に埋め込むという解釈が可能。トゥキュディデスV.89、パスカルSh103と比較。pour que と il faut que は接続法を要求する。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://fr.wikisource.org/wiki/Esprit_des_lois_(1777)/L11/C4",
+        "date": "1748年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "michelet",
+    "name": "ジュール・ミシュレ",
+    "native": "Jules Michelet",
+    "year": 1798,
+    "dates": "1798年8月21日 – 1874年2月9日",
+    "genre": "歴史・文学",
+    "quotes": [
+      {
+        "original": "Le difficile n’est pas de monter, mais, en montant, de rester soi.",
+        "ja": "難しいのは高みに登ることではなく、登りながら自分自身であり続けることである。",
+        "source": "Le Peuple",
+        "notes": "社会的上昇の過程で出自や真正性を失わないこと。en montant はジェロンディフ。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://www.gutenberg.org/files/41969/41969-h/41969-h.htm",
+        "date": "1846年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "clemenceau",
+    "name": "ジョルジュ・クレマンソー",
+    "native": "Georges Clemenceau",
+    "year": 1841,
+    "dates": "1841年9月28日 – 1929年11月24日",
+    "genre": "政治",
+    "quotes": [
+      {
+        "original": "Ne craignez jamais de vous faire des ennemis ; si vous n’en avez pas, c’est que vous n’avez rien fait.",
+        "ja": "敵を作ることを恐れるな。敵がいないなら何も成し遂げていないということだ。",
+        "source": "クレマンソーに帰属する格言（帰属・本文の最終照合未了）",
+        "notes": "行動には反対や批判が伴いうるという趣旨。敵を作ること自体を目的にする教えではない。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Manier le silence est plus difficile que de manier la parole.",
+        "ja": "沈黙を使いこなすことは言葉を使いこなすことより難しい。",
+        "source": "クレマンソーに帰属する格言（帰属・本文の最終照合未了）",
+        "notes": "manier は巧みに扱うこと。発言すべき時と沈黙すべき時を判断する能力。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "foch",
+    "name": "フェルディナン・フォッシュ",
+    "native": "Ferdinand Foch",
+    "year": 1851,
+    "dates": "1851年10月2日 – 1929年3月20日",
+    "genre": "歴史",
+    "quotes": [
+      {
+        "original": "Pressé fortement sur ma droite, mon centre cède, impossible de me mouvoir, situation excellente, j’attaque.",
+        "ja": "右翼は強い圧力を受け、中央は崩れかけ、移動は不可能。状況は絶好、攻撃する。",
+        "source": "マルヌ会戦にまつわる伝承（帰属・本文の最終照合未了）",
+        "notes": "1918年のアカデミー・フランセーズ入会演説への返答でポアンカレが伝説として紹介したとされる。真正な電文としては未確認。逆境における決断の象徴。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1914年にまつわる伝承",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "jules-renard",
+    "name": "ジュール・ルナール",
+    "native": "Pierre-Jules Renard",
+    "year": 1864,
+    "dates": "1864年2月22日 – 1910年5月22日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "Chaque matin, au réveil, tu devrais dire : Je vois, j’entends, je remue, je ne souffre pas. Merci ! La vie est belle.",
+        "ja": "毎朝目を覚ましたとき、こう言うべきだろう。目が見える。耳が聞こえる。身体が動く。苦痛もない。ありがとう。人生は美しい。",
+        "source": "Journal（1906年2月2日とされる）（帰属・本文の最終照合未了）",
+        "notes": "日常の身体的能力への感謝。devrais は条件法現在による柔らかな勧告。日付と本文の独立照合は未了。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1906年とされる",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "simone-weil",
+    "name": "シモーヌ・ヴェイユ",
+    "native": "Simone Adolphine Weil",
+    "year": 1909,
+    "dates": "1909年2月3日 – 1943年8月24日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "L’attention est la forme la plus rare et la plus pure de la générosité.",
+        "ja": "注意深く向き合うことは最も稀で最も純粋な寛大さの形である。",
+        "source": "Lettre à Joë Bousquet",
+        "notes": "注意は他者を自己の欲望や先入観に従わせず、その存在をありのまま受け入れる姿勢。無償の愛との関係。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1942年4月13日",
+        "words": []
+      },
+      {
+        "original": "L’attention consiste à suspendre sa pensée, à la laisser disponible, vide et pénétrable à l’objet.",
+        "ja": "注意とは思考をいったん宙づりにし、対象を受け入れられるよう開かれた空なる状態にしておくことである。",
+        "source": "Réflexions sur le bon usage des études scolaires en vue de l’Amour de Dieu（Attente de Dieu 所収）",
+        "notes": "学習の価値は正解の獲得だけでなく注意する能力の涵養にある。先入観を保留し真理の到来を待つ姿勢は祈り、他者の苦しみへの共感にも結びつく。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "https://fr.wikisource.org/wiki/Attente_de_Dieu/R%C3%A9flexions_sur_le_bon_usage_des_%C3%A9tudes_scolaires_en_vue_de_l%E2%80%99Amour_de_Dieu",
+        "date": "1942年頃・1950年刊",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "coco-chanel",
+    "name": "ココ・シャネル",
+    "native": "Gabrielle Bonheur Chanel",
+    "year": 1883,
+    "dates": "1883年8月19日 – 1971年1月10日",
+    "genre": "文化",
+    "quotes": [
+      {
+        "original": "La nature vous donne votre visage de vingt ans ; la vie modèle votre visage de trente ; mais celui de cinquante ans, c’est à vous de le mériter.",
+        "ja": "自然は20歳の顔を与え、人生は30歳の顔を形作る。しかし50歳の顔は自らそれにふさわしい生き方をして得なければならない。",
+        "source": "Vogue Paris, « Maximes et Sentences », septembre 1938, p. 56（掲載情報）（帰属・本文の最終照合未了）",
+        "notes": "生来の条件と生涯にわたる自己形成の対比。雑誌原本の逐語確認は未了。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1938年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "jean-cocteau",
+    "name": "ジャン・コクトー",
+    "native": "Jean Cocteau",
+    "year": 1889,
+    "dates": "1889年7月5日 – 1963年10月11日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "Dans la vie, on ne regrette que ce qu’on n’a pas fait.",
+        "ja": "人生において後悔するのは、しなかったことだけである。",
+        "source": "コクトーに帰属する格言（帰属・本文の最終照合未了）",
+        "notes": "行動しなかった可能性への後悔を強調する格言。原典は未特定。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "de-gaulle",
+    "name": "シャルル・ド・ゴール",
+    "native": "Charles André Joseph Marie de Gaulle",
+    "year": 1890,
+    "dates": "1890年11月22日 – 1970年11月9日",
+    "genre": "政治思想",
+    "quotes": [
+      {
+        "original": "La difficulté attire l’homme de caractère, car c’est en l’étreignant qu’il se réalise lui-même.",
+        "ja": "困難は気骨ある人間を引きつける。困難を抱きとめることによってこそ彼は自己を実現するからである。",
+        "source": "Le Fil de l’épée",
+        "notes": "étreindre は強く抱きしめること。困難を積極的に引き受ける自己形成。エピクテトスの鍛錬論と比較できる。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1932年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "saint-exupery",
+    "name": "アントワーヌ・ド・サン＝テグジュペリ",
+    "native": "Antoine de Saint-Exupéry",
+    "year": 1900,
+    "dates": "1900年6月29日 – 1944年7月31日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "Aimer, ce n’est pas se regarder l’un l’autre, c’est regarder ensemble dans la même direction.",
+        "ja": "愛するとは互いに見つめ合うことではなく、共に同じ方向を見ることだ。",
+        "source": "Terre des hommes（流布形）",
+        "notes": "原典には導入句があり ne…point の形を取る。共同の志向を愛の基礎とする。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1939年",
+        "words": []
+      },
+      {
+        "original": "La vérité, c’est ce qui simplifie le monde et non ce qui crée le chaos.",
+        "ja": "真理とは世界を明快にするもので、混乱を生むものではない。",
+        "source": "Terre des hommes（整形抜粋）",
+        "notes": "原典には Mais、vous le savez などが含まれる。真理の統一的な働き。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1939年",
+        "words": []
+      },
+      {
+        "original": "Être homme, c’est précisément être responsable.",
+        "ja": "人間であるとはまさに責任を負うことである。",
+        "source": "Terre des hommes",
+        "notes": "homme はここでは人間。自己を超えた共同世界への責任。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1939年",
+        "words": []
+      },
+      {
+        "original": "C’est sentir, en posant sa pierre, que l’on contribue à bâtir le monde.",
+        "ja": "自らの石を置くことで世界の建設に貢献していると感じることだ。",
+        "source": "Terre des hommes（抜粋）",
+        "notes": "個々の行為が共同世界を築くという責任の比喩。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1939年",
+        "words": []
+      },
+      {
+        "original": "La vérité de demain se nourrit de l’erreur d’hier.",
+        "ja": "明日の真理は昨日の誤りを糧とする。",
+        "source": "Pilote de guerre",
+        "notes": "se nourrir de は～を糧とする。誤りが新たな認識を可能にする。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1942年",
+        "words": []
+      },
+      {
+        "original": "On ne voit bien qu’avec le cœur. L’essentiel est invisible pour les yeux.",
+        "ja": "心で見なければよく見えない。大切なものは目に見えない。",
+        "source": "Le Petit Prince XXI",
+        "notes": "外見でなく関係性の価値を捉える。パスカルの cœur との比較は可能だが同一概念ではない。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1943年",
+        "words": []
+      },
+      {
+        "original": "C’est le temps que tu as perdu pour ta rose qui fait ta rose si importante.",
+        "ja": "君がバラのために費やした時間こそ、そのバラをそれほど大切にしている。",
+        "source": "Le Petit Prince XXI",
+        "notes": "一見無駄な時間が唯一無二の関係を作る逆説。ヴェイユの注意との比較。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1943年",
+        "words": []
+      },
+      {
+        "original": "Le véritable enseignement n’est point de te parler mais de te conduire.",
+        "ja": "真の教育とは君に語ることではなく導くことである。",
+        "source": "Citadelle（章・頁未照合）（帰属・本文の最終照合未了）",
+        "notes": "知識の伝達だけでなく人格の形成を重視する教育観。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1948年",
+        "words": []
+      },
+      {
+        "original": "L’homme cherche sa propre densité et non pas son bonheur.",
+        "ja": "人間は幸福ではなく自らの存在の充実を求める。",
+        "source": "Citadelle",
+        "notes": "densité は密度、比喩的に存在の厚み・充実。快楽や幸福の追求との区別。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1948年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "pierre-curie",
+    "name": "ピエール・キュリー",
+    "native": "Pierre Curie",
+    "year": 1859,
+    "dates": "1859年5月15日 – 1906年4月19日",
+    "genre": "科学",
+    "quotes": [
+      {
+        "original": "Il faut faire de la vie un rêve et faire d’un rêve une réalité.",
+        "ja": "人生を夢にし、夢を現実にしなければならない。",
+        "source": "日記（1881年1月4日とされる）（帰属・本文の最終照合未了）",
+        "notes": "サン＝テグジュペリに帰属される類似句とは区別。日記原本の照合は未了。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1881年とされる",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "sartre",
+    "name": "ジャン＝ポール・サルトル",
+    "native": "Jean-Paul Charles Aymard Sartre",
+    "year": 1905,
+    "dates": "1905年6月21日 – 1980年4月15日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "L’homme est condamné à être libre.",
+        "ja": "人間は自由の刑に処せられている。",
+        "source": "L’existentialisme est un humanisme",
+        "notes": "自由は単に選択肢があることではなく、選択と責任から逃れられないという実存の条件。",
+        "grammar": "単語ごとの語形・意味・働きは下表を参照。",
+        "url": "",
+        "date": "1945年講演・1946年刊",
+        "words": [
+          [
+            "L’",
+            "le",
+            "その",
+            "定冠詞 m.sg.",
+            "hommeを限定"
+          ],
+          [
+            "homme",
+            "homme",
+            "人間",
+            "名詞 m.sg.",
+            "主語"
+          ],
+          [
+            "est",
+            "être",
+            "～である",
+            "直説法現在3sg.",
+            "受動態助動詞"
+          ],
+          [
+            "condamné",
+            "condamner",
+            "刑を宣告された",
+            "過去分詞 m.sg.",
+            "主語と一致"
+          ],
+          [
+            "à",
+            "à",
+            "～することを",
+            "前置詞",
+            "不定法を導く"
+          ],
+          [
+            "être",
+            "être",
+            "～である",
+            "不定法",
+            "àの補語"
+          ],
+          [
+            "libre",
+            "libre",
+            "自由な",
+            "形容詞 m.sg.",
+            "属詞"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camus",
+    "name": "アルベール・カミュ",
+    "native": "Albert Camus",
+    "year": 1913,
+    "dates": "1913年11月7日 – 1960年1月4日",
+    "genre": "哲学・文学",
+    "quotes": [
+      {
+        "original": "Mais c’est cela l’amour, tout donner, tout sacrifier sans espoir de retour.",
+        "ja": "しかしそれが愛である。見返りを期待せずすべてを捧げ、すべてを犠牲にすること。",
+        "source": "Les Justes, acte III",
+        "notes": "戯曲の登場人物の発言。革命の大義・正義・個人的愛の緊張関係に位置づける。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "1949年",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "french-proverbs",
+    "name": "フランス語格言・慣用表現",
+    "native": "Proverbes et maximes françaises",
+    "year": 1900,
+    "dates": "伝統的な表現",
+    "genre": "格言・慣用表現",
+    "quotes": [
+      {
+        "original": "Jamais deux sans trois.",
+        "ja": "二度あることは三度ある。",
+        "source": "伝統的ことわざ",
+        "notes": "反復する出来事についての慣用的な言い方。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Attendre cent sept ans.",
+        "ja": "いつまでも延々と待つ。",
+        "source": "慣用表現",
+        "notes": "途方もない時間を誇張して表す。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Ne faire ni une ni deux.",
+        "ja": "ためらわず即座に行動する。",
+        "source": "慣用表現",
+        "notes": "ni…ni の並列否定。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Faire d’une pierre deux coups.",
+        "ja": "一石二鳥。",
+        "source": "慣用表現",
+        "notes": "一つの手段で二つの目的を達成する。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Pas à pas, on va loin.",
+        "ja": "一歩ずつ進めば遠くまで行ける。",
+        "source": "伝統的格言",
+        "notes": "継続的な努力を重視する。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Il ne faut pas courir deux lièvres à la fois.",
+        "ja": "二兎を追う者は一兎をも得ず。",
+        "source": "伝統的ことわざ",
+        "notes": "目標を同時に追いすぎる危険。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Ce qui est amer à la bouche est doux au cœur.",
+        "ja": "良薬口に苦し。",
+        "source": "伝統的ことわざ（アカデミー・フランセーズ辞書）",
+        "notes": "目先の苦さと長期的な益の対比。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      },
+      {
+        "original": "Faire de nécessité vertu.",
+        "ja": "やむを得ないことを徳に変える。",
+        "source": "慣用表現",
+        "notes": "デカルトの直接引用ではない。不可避の状況を積極的に引き受ける。",
+        "grammar": "単語ごとの文法表は未整備。",
+        "url": "",
+        "date": "",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "mies-van-der-rohe",
+    "name": "ミース・ファン・デル・ローエ",
+    "native": "Ludwig Mies van der Rohe",
+    "year": 1886,
+    "dates": "1886年3月27日 – 1969年8月17日",
+    "genre": "建築・美学",
+    "quotes": [
+      {
+        "original": "Gott steckt im Detail.\n\n【Français】 Dieu est dans les détails.\n\n【English】 God is in the details.",
+        "ja": "神は細部に宿る。",
+        "source": "ミースに帰属する格言（Architectural Forum, 1958年5月の掲載記録）（帰属・本文の最終照合未了）",
+        "notes": "ドイツ語は伝承形、フランス語は訳、英語は流布形。ル・コルビュジエへの帰属は確認できない。アビ・ヴァールブルクにも先行する類似表現がある。全体の完成度は素材・接合部・比例などの細部に支えられる。Less is more の理念とも関連。",
+        "grammar": "単語ごとの語形・意味・働きは下表を参照。",
+        "url": "",
+        "date": "1958年の記録",
+        "words": [
+          [
+            "Gott",
+            "Gott m.",
+            "神",
+            "名詞 Nom.sg.",
+            "主語"
+          ],
+          [
+            "steckt",
+            "stecken",
+            "宿る",
+            "直説法現在3sg.",
+            "述語"
+          ],
+          [
+            "im",
+            "in + dem",
+            "～の中に",
+            "前置詞＋定冠詞 Dat.sg.",
+            "場所"
+          ],
+          [
+            "Detail",
+            "Detail n.",
+            "細部",
+            "名詞 Dat.sg.",
+            "inの補語"
+          ],
+          [
+            "Dieu",
+            "Dieu",
+            "神",
+            "名詞 m.sg.",
+            "主語"
+          ],
+          [
+            "est",
+            "être",
+            "存在する",
+            "直説法現在3sg.",
+            "述語"
+          ],
+          [
+            "dans",
+            "dans",
+            "～の中に",
+            "前置詞",
+            "場所"
+          ],
+          [
+            "les",
+            "le, la, les",
+            "その",
+            "定冠詞 pl.",
+            "détailsを限定"
+          ],
+          [
+            "détails",
+            "détail",
+            "細部",
+            "名詞 m.pl.",
+            "dansの補語"
+          ],
+          [
+            "God",
+            "God",
+            "神",
+            "名詞 sg.",
+            "主語"
+          ],
+          [
+            "is",
+            "be",
+            "存在する",
+            "現在直説法3sg.",
+            "述語"
+          ],
+          [
+            "in",
+            "in",
+            "～の中に",
+            "前置詞",
+            "場所"
+          ],
+          [
+            "the",
+            "the",
+            "その",
+            "定冠詞",
+            "detailsを限定"
+          ],
+          [
+            "details",
+            "detail",
+            "細部",
+            "名詞 pl.",
+            "inの補語"
+          ]
+        ]
+      }
+    ]
   }
 ]
