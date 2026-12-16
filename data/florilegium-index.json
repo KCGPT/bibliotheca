@@ -17,7 +17,7 @@
   {
     "id": "aristotle",
     "name": "アリストテレス",
-    "count": 1
+    "count": 2
   },
   {
     "id": "epicurus",
@@ -437,7 +437,7 @@
   {
     "id": "simone-weil",
     "name": "シモーヌ・ヴェイユ",
-    "count": 2
+    "count": 3
   },
   {
     "id": "coco-chanel",
@@ -483,5 +483,15 @@
     "id": "mies-van-der-rohe",
     "name": "ミース・ファン・デル・ローエ",
     "count": 1
+  },
+  {
+    "id": "italo-calvino",
+    "name": "イタロ・カルヴィーノ",
+    "count": 1
+  },
+  {
+    "id": "zeami",
+    "name": "世阿弥",
+    "count": 5
   }
 ]
