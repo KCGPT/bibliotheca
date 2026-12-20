@@ -18230,5 +18230,45 @@
         ]
       }
     ]
+  },
+  {
+    "id": "william-empson",
+    "name": "ウィリアム・エンプソン",
+    "native": "William Empson",
+    "genre": "英国文学・詩・文学批評",
+    "year": 1906,
+    "dates": "1906–1984",
+    "quotes": [
+      {
+        "original": "The fifth type is a fortunate confusion, as when the author is discovering his idea in the act of writing […]",
+        "ja": "第五の型とは、いわば幸運な混乱である。たとえば、作者が書きながら自分の考えを発見していく場合がそうだ。",
+        "grammar": "as when は「たとえば〜するときのように」。is discovering の進行形は、考えが形を取っていく途中を捉える。",
+        "language": "en",
+        "source": "Seven Types of Ambiguity（『曖昧の七つの型』）目次・第五章要旨（抜粋）",
+        "date": "1930年初版",
+        "url": "https://virtualmmx.ddns.net/gbooks/SevenTypesOfAmbiguity.pdf#page=3",
+        "notes": "「幸運な混乱」とは、考えがまだ定まらないおかげで、思いがけない表現が生まれること。たとえば、書き出したときの比喩が途中で別の方向へ動くと、そのずれに作者の思考の道筋が残る。\n\n『曖昧の七つの型』一覧（各章の要約）\n第一の型　一つの表現が同時にいくつもの効果を生む。\n第二の型　複数の読みが一つの意味にまとまる。\n第三の型　一見無関係な二つの意味が同時に浮かぶ。\n第四の型　複数の読みを重ねると、作者の複雑な心情が見える。\n▶ 第五の型　作者が書くうちに自分の考えを発見するなど、混乱が表現を豊かにする。\n第六の型　矛盾や脈絡の欠如に促され、読者が解釈を創り出す。\n第七の型　正反対の意味が対立し、作者の心の分裂を示す。"
+      },
+      {
+        "original": "In the sixth type what is said is contradictory or irrelevant and the reader is forced to invent interpretations.",
+        "ja": "第六の型では、語られたことが矛盾していたり、前後の脈絡から外れていたりするため、読者は自ら解釈を創り出さずにはいられない。",
+        "grammar": "what is said は「語られたこと」を表す名詞節。be forced to は「〜せざるを得ない」。invent の目的語 interpretations は複数形。",
+        "language": "en",
+        "source": "Seven Types of Ambiguity（『曖昧の七つの型』）目次・第六章要旨",
+        "date": "1930年初版",
+        "url": "https://virtualmmx.ddns.net/gbooks/SevenTypesOfAmbiguity.pdf#page=3",
+        "notes": "第五の型で考えを発見するのは作者だった。ここで働くのは読者の想像力である。なぜこの言葉がここに置かれたのか。文脈に収まらない一節に出会うと、読者はそれが意味を持ちうる状況を思い描く。\n\n『曖昧の七つの型』一覧（各章の要約）\n第一の型　一つの表現が同時にいくつもの効果を生む。\n第二の型　複数の読みが一つの意味にまとまる。\n第三の型　一見無関係な二つの意味が同時に浮かぶ。\n第四の型　複数の読みを重ねると、作者の複雑な心情が見える。\n第五の型　作者が書くうちに自分の考えを発見するなど、混乱が表現を豊かにする。\n▶ 第六の型　矛盾や脈絡の欠如に促され、読者が解釈を創り出す。\n第七の型　正反対の意味が対立し、作者の心の分裂を示す。"
+      },
+      {
+        "original": "The seventh type is that of full contradiction, marking a division in the author’s mind.",
+        "ja": "第七の型とは、二つの意味がまったく相反し、そこに作者の心の分裂が表れる場合である。",
+        "grammar": "that は the type を受ける代名詞。marking は現在分詞で、矛盾が何を示すのかを補足する。",
+        "language": "en",
+        "source": "Seven Types of Ambiguity（『曖昧の七つの型』）目次・第七章要旨",
+        "date": "1930年初版",
+        "url": "https://virtualmmx.ddns.net/gbooks/SevenTypesOfAmbiguity.pdf#page=3",
+        "notes": "第四の型では、複数の意味を重ねることで複雑な心情が見えてくる。第七の型では、同じ表現を文脈に沿って読むと、互いに正反対の意味に行き着く。その対立そのものに、作者の内なる葛藤が表れる。\n\n『曖昧の七つの型』一覧（各章の要約）\n第一の型　一つの表現が同時にいくつもの効果を生む。\n第二の型　複数の読みが一つの意味にまとまる。\n第三の型　一見無関係な二つの意味が同時に浮かぶ。\n第四の型　複数の読みを重ねると、作者の複雑な心情が見える。\n第五の型　作者が書くうちに自分の考えを発見するなど、混乱が表現を豊かにする。\n第六の型　矛盾や脈絡の欠如に促され、読者が解釈を創り出す。\n▶ 第七の型　正反対の意味が対立し、作者の心の分裂を示す。"
+      }
+    ]
   }
 ]
