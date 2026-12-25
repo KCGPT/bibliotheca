@@ -1,0 +1,28 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>フランス語例文帖 | Bibliotheca</title>
+<style>*{box-sizing:border-box}body{margin:24px auto;padding:0 16px 60px;max-width:680px;background:#eff3fa;color:#22254e;font:16px/1.8 system-ui}a,small{color:#456295;letter-spacing:.09em}h1{font: bold 26px serif;margin:16px 0}nav{display:flex;gap:8px;margin:12px 0}button,select,summary{cursor:pointer;font:inherit;color:inherit;border:1px solid #ced8ea;border-radius:12px;background:white;min-height:48px;padding:9px;flex:1;min-width:0}button:active{opacity:.7}#card{width:100%;padding:22px;text-align:left;box-shadow:0 6px 18px #25365b0b;border-top:4px solid #3a5891}p{margin:14px 0;white-space:pre-line}p:lang(fr){font:24px/1.42 Georgia,serif}#answer{border-top:1px solid #ded8c7;padding-top:14px}#next{background:#253766;color:white}details{background:white;border-radius:12px;margin:10px 0}details p{padding:0 16px 16px}small{display:block;text-align:center}#count{font:14px Georgia;color:#496393}</style>
+<a href="./">‹ Bibliotheca</a><h1>フランス語例文帖</h1>
+<nav><select id="day" aria-label="日付"></select><select id="mode" aria-label="出題方向"><option>仏 → 日</option><option>日 → 仏</option></select></nav>
+<button id="card"><span id="count"></span><p id="question"></p><p id="answer" hidden></p><small id="hint"></small></button>
+<nav><button id="prev">‹ 前へ</button><button id="mark"></button><button id="next">次へ ›</button></nav>
+<details><summary>重要語彙・連語</summary><p id="words"></p></details><details><summary>文法解説</summary><p id="grammar"></p></details>
+<small>暗記の記録はこのブラウザに保存されます</small>
+<script>
+const $=id=>document.getElementById(id),day=$('day'),mode=$('mode'),a=$('answer'),q=$('question');let i=0,data,key,marks={}
+function show(){
+let row=data[day.value][i],j=mode.selectedIndex
+key=day.value+'-'+i
+$('count').textContent='DALF C1　·　'+(i+1)+' / 5'+(i===4?'　接続法':'')
+q.textContent=row[j];q.lang=j?'ja':'fr';a.lang=j?'fr':'ja';a.textContent=row[1-j];a.hidden=true
+$('hint').textContent='タップして答えを見る'
+$('words').textContent=row[2];$('grammar').textContent=row[3]
+document.querySelectorAll('details').forEach(d=>d.open=false)
+label()}
+function label(){$('mark').textContent=marks[key]?'✓ 暗記済み':'覚えた'}
+$('mark').onclick=()=>{marks[key]=!marks[key];label();try{localStorage.frNotebook=JSON.stringify(marks)}catch{}}
+$('card').onclick=()=>{a.hidden=!a.hidden;$('hint').textContent=a.hidden?'タップして答えを見る':'答えを隠す'}
+$('next').onclick=()=>{i=(i+1)%5;show()}
+$('prev').onclick=()=>{i=(i+4)%5;show()}
+mode.onchange=show;day.onchange=()=>{i=0;show()}
+try{marks=JSON.parse(localStorage.frNotebook||'{}')}catch{}
+fetch('fr-lessons.json',{cache:'no-cache'}).then(r=>r.json()).then(x=>{data=x;Object.keys(x).sort().reverse().forEach(d=>day.add(new Option(d,d)));show()}).catch(()=>q.textContent='例文を読み込めませんでした。通信を確認して再読み込みしてください。')
+</script></html>
