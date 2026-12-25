@@ -30,5 +30,37 @@
       "autorités (f. pl.)｜当局\nprendre des mesures｜措置を講じる\nlutter contre｜～と闘う\npouvoir d’achat (m.)｜購買力\nménage (m.)｜世帯、家計\ndiminuer｜減少する",
       "譲歩の bien que は事実を述べる場合も接続法を取ります。prendre → aient pris は接続法過去。avoir の接続法現在・三人称複数 aient ＋ 過去分詞 pris で、措置がすでに取られたことを示します。直説法を使うなら Même si les autorités ont pris… です。"
     ]
+  ],
+  "2026-12-26": [
+    [
+      "À en croire le titre, le prix de l’électricité aurait doublé en un an.",
+      "見出しを信じるなら、電気料金は1年で2倍になったそうだ。",
+      "à en croire｜～の言うことを信じるなら\nle titre｜見出し\ndoubler en un an｜1年で2倍になる",
+      "aurait doublé は avoir の条件法現在 aurait ＋ 過去分詞 doublé。条件法過去で、過去の出来事を未確認の情報として伝えます。"
+    ],
+    [
+      "Encore faut-il savoir de quel prix il s’agit.",
+      "ただし、何の価格を指しているのかをまず確かめる必要がある。",
+      "encore faut-il｜ただし、さらに～が必要だ\nil s’agit de｜～のことだ",
+      "文頭の Encore faut-il は倒置で留保を加えます。直接疑問文 De quel prix s’agit-il ? を savoir の後に置くと、間接疑問になり、語順は de quel prix il s’agit に戻ります。"
+    ],
+    [
+      "Or, le chiffre cité dans l’article concerne le marché de gros.",
+      "ところが、記事に引用されている数字は卸売市場に関するものだ。",
+      "or｜ところが、ここで重要なのは\nle chiffre｜数値\nle marché de gros｜卸売市場",
+      "cité は citer の過去分詞で le chiffre を修飾します。le chiffre qui est cité dans l’article と展開できます。"
+    ],
+    [
+      "On ne saurait en déduire que la facture des ménages a doublé, elle aussi.",
+      "そこから、家庭の電気代も同じように2倍になったとは結論づけられない。",
+      "déduire de｜～から推論する\nla facture d’électricité｜電気代の請求額\nles ménages｜家計、各家庭",
+      "ne saurait ＋ 不定詞は「～することはできない」という硬い表現で、通常 pas は不要です。en は de ce chiffre、elle aussi は女性単数の la facture を受けます。"
+    ],
+    [
+      "Pour que le lecteur puisse juger de l’ampleur de la hausse, il faut préciser la période de référence.",
+      "読者が値上がりの幅を判断できるように、比較の基準となる期間を明示する必要がある。",
+      "juger de｜～を判断する\nl’ampleur (f.)｜規模、程度\nla hausse｜上昇\nla période de référence｜基準期間",
+      "目的を表す pour que は接続法を取ります。pouvoir → puisse は接続法現在の三人称単数。主語は le lecteur です。判断できることは、期間を明示することで実現したい目的です。"
+    ]
   ]
 }
