@@ -94,5 +94,37 @@
       "il arrive que｜～することがある\nfaire impression sur quelqu’un｜人に印象を与える\nune tout autre impression｜まるで違う印象",
       "時に起こることを表す il arrive que の後は接続法。faire → fasse は un roman を主語とする接続法現在・三人称単数。tout は「まったく」を表す副詞で、母音で始まる autre の前では不変です。"
     ]
+  ],
+  "2026-12-28": [
+    [
+      "Faut-il rendre l’entrée des musées gratuite pour attirer un public plus diversifié ?",
+      "もっと多様な人々に足を運んでもらうために、美術館や博物館の入館料を無料にすべきだろうか。",
+      "rendre gratuit｜無料にする\nl’entrée (f.)｜入館、入場\nattirer un public plus diversifié｜より多様な層の人々を呼び込む",
+      "rendre ＋ 目的語 ＋ 形容詞で「～を…にする」。gratuite は目的語の中心語 l’entrée に合わせて女性単数形になります。"
+    ],
+    [
+      "Certes, le prix du billet peut dissuader certaines familles de franchir le seuil d’un musée.",
+      "確かに、入館料の高さから、美術館や博物館に足を踏み入れるのをためらう家族もいる。",
+      "certes｜確かに\nle billet｜入場券\ndissuader quelqu’un de faire｜人に～を思いとどまらせる\nfranchir le seuil de｜～の敷居をまたぐ",
+      "dissuader の直接目的語は certaines familles。続く de ＋ 不定詞は、その家族が思いとどまる行動を示します。Certes で相手の論点を認め、次の Mais で自分の見方を加えます。"
+    ],
+    [
+      "Mais ce qui en tient d’autres à l’écart, c’est le sentiment de ne pas y être à leur place.",
+      "しかし、ほかの家族が足を運ばないのは、そこでは自分たちが場違いだと感じるからだ。",
+      "tenir quelqu’un à l’écart de｜人を～から遠ざける\nd’autres｜ほかの人々\nêtre à sa place｜自分の居場所だと感じる、場に馴染む",
+      "Ce qui…, c’est… で原因を際立たせます。d’autres はほかの家族。en は du musée（美術館から）、y は au musée（美術館で）を受けます。"
+    ],
+    [
+      "D’où l’intérêt d’organiser des visites avec les associations du quartier.",
+      "だからこそ、地域の団体と一緒に見学会を企画する意義がある。",
+      "d’où｜そこから、だからこそ\nl’intérêt (m.) de｜～する意義\norganiser une visite｜見学会を企画する\nles associations du quartier｜地域の団体",
+      "D’où ＋ 名詞句で直前の内容から導かれる帰結を簡潔に示します。ここでは動詞を活用させず、l’intérêt de ＋ 不定詞で提案の意義を述べています。"
+    ],
+    [
+      "Ces visites pourraient donner aux participants l’envie de revenir, à condition qu’ils se sentent libres de poser des questions.",
+      "参加者が気兼ねなく質問できると感じられれば、こうした見学会をきっかけに、また来たいと思うかもしれない。",
+      "donner à quelqu’un l’envie de｜人に～したいと思わせる\nà condition que｜～という条件で\nse sentir libre de｜気兼ねなく～できると感じる\nposer une question｜質問する",
+      "実現の条件を示す à condition que は接続法を取ります。se sentir → qu’ils se sentent は接続法現在・三人称複数。直説法現在と同形です。主節の pourraient は pouvoir の条件法現在で、効果を控えめに予測します。"
+    ]
   ]
 }
