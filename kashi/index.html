@@ -9,7 +9,7 @@ const login=document.querySelector('form'),statusLine=login.querySelector('p')
 login.onsubmit=async e=>{
 e.preventDefault();const btn=login.querySelector('button'),input=login.querySelector('input');btn.disabled=true;statusLine.textContent='菓子帖を開いています…'
 try{
-const response=await fetch('collection.bin');if(!response.ok)throw Error('load')
+const response=await fetch('collection.bin?v=02');if(!response.ok)throw Error('load')
 const bytes=new Uint8Array(await response.arrayBuffer()),secret=input.value
 const vault=await derive(secret,bytes.slice(0,16))
 const pack=JSON.parse(await decrypt(vault,bytes.slice(16)))
@@ -24,7 +24,7 @@ let doc=new DOMParser().parseFromString(pack.html,'text/html')
 document.head.querySelector('style').textContent=doc.querySelector('style').textContent
 doc.querySelectorAll('script').forEach(s=>s.remove());document.body.innerHTML=doc.body.innerHTML
 let code=pack.code;window.photos={}
-for(let [name,data] of Object.entries(pack.images)){const url=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:"image/webp"}));code=code.replaceAll(name,url);window.photos[name.slice(4,8)]=url}
+for(let [name,data] of Object.entries(pack.images)){const url=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:name.endsWith('.jpeg')?'image/jpeg':'image/webp'}));code=code.replaceAll(name,url);window.photos[name.slice(4,8)]=url}
 const script=document.createElement('script');script.textContent=code;document.body.append(script)
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
 }catch(err){statusLine.textContent=err.message==='storage'?'保存記録を開けないため、上書きを防ぐために停止しました。':err.name==='OperationError'?'パスワードをご確認ください。':'読み込めませんでした。通信とブラウザの保存設定をご確認ください。';btn.disabled=false;input.select()}}
