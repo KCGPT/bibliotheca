@@ -126,5 +126,37 @@
       "donner à quelqu’un l’envie de｜人に～したいと思わせる\nà condition que｜～という条件で\nse sentir libre de｜気兼ねなく～できると感じる\nposer une question｜質問する",
       "実現の条件を示す à condition que は接続法を取ります。se sentir → qu’ils se sentent は接続法現在・三人称複数。直説法現在と同形です。主節の pourraient は pouvoir の条件法現在で、効果を控えめに予測します。"
     ]
+  ],
+  "2026-12-29": [
+    [
+      "Une entreprise a beau dégager des bénéfices, elle peut manquer de liquidités.",
+      "企業は利益を上げていても、手元資金が不足することがある。",
+      "dégager des bénéfices｜利益を上げる\nmanquer de liquidités｜手元資金が不足する",
+      "avoir beau ＋ 不定詞は「いくら～しても」。主語に合わせて avoir を活用し、後半に予想に反する結果を置きます。"
+    ],
+    [
+      "Prenons le cas d’un fabricant qui règle ses fournisseurs au comptant, mais dont les clients paient à soixante jours.",
+      "仕入先には即金で支払う一方、顧客から代金を受け取るのは60日後というメーカーを例に取ろう。",
+      "prendre le cas de｜～を例に取る\nrégler un fournisseur｜仕入先に代金を支払う\nau comptant｜即金で\nà soixante jours｜60日払いで",
+      "Prenons は prendre の命令法一人称複数。qui は règle の主語で、dont は les clients de ce fabricant の de ce fabricant を受けます。"
+    ],
+    [
+      "Plus ses ventes augmentent, plus il lui faut de fonds pour financer ce décalage.",
+      "売上が伸びれば伸びるほど、この入出金の時間差を埋めるために、より多くの資金が必要になる。",
+      "les ventes｜売上\nles fonds｜資金\nle décalage｜時間のずれ",
+      "Il lui faut plus de fonds の plus を文頭に出した比較構文です。il は非人称主語、lui は à ce fabricant を表します。"
+    ],
+    [
+      "Reste à savoir si la banque acceptera de relever sa ligne de crédit.",
+      "残る問題は、銀行がこの企業の融資枠の増額に応じるかどうかだ。",
+      "reste à savoir si｜残る問題は～かどうかだ\naccepter de｜～に応じる\nrelever une ligne de crédit｜融資枠を引き上げる",
+      "Reste à savoir は Il reste à savoir の il を省いた表現。si は「～かどうか」という間接疑問を導くので、未来形 acceptera を使えます。"
+    ],
+    [
+      "À moins que la banque ne lui accorde un délai supplémentaire, le fabricant devra rembourser son emprunt avant d’avoir encaissé le produit de ses ventes.",
+      "銀行が返済期限の延長を認めない限り、このメーカーは売上代金を回収する前に借入金を返済しなければならない。",
+      "à moins que｜～しない限り\naccorder un délai supplémentaire｜期限の延長を認める\nrembourser un emprunt｜借入金を返済する\nencaisser le produit de ses ventes｜売上代金を回収する",
+      "例外となる条件を示す à moins que は接続法を取ります。accorder → accorde は接続法現在・三人称単数。ne は省略可能な虚辞で否定を表しません。avant de ＋ 不定詞過去は回収が完了する前という意味です。"
+    ]
   ]
 }
