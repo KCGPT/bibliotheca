@@ -1,0 +1,31 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#22254e"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>贈答菓子帖 | Bibliotheca</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eef3fa;color:#22254e;font:16px/1.7 system-ui;min-height:100svh;display:grid;place-items:center}main{width:min(440px,92%);margin:24px auto;text-align:center}a{color:#4661a4;text-decoration:none;font-size:14px}section{border-radius:10px;overflow:hidden;background:white;border:1px solid #b6c6dc;box-shadow:0 16px 50px #22254e14;margin:20px 0}header{background:radial-gradient(ellipse at top,#4661a4,#22254e);padding:35px 10px 29px;color:white;outline:1px solid #a9c9f280;outline-offset:-9px}h1{font:normal 32px Georgia,"Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.15em;margin:13px 0}small{font:12px Georgia;letter-spacing:.19em;color:#d8e5f5}form{padding:25px;text-align:left}button,input{font:inherit;border:1px solid #b6c6dc;border-radius:6px;width:100%;padding:11px;margin-top:10px}button{background:#4661a4;color:white;cursor:pointer}button:hover{background:#22254e}p{font-size:14px;margin:10px 0 0;color:#596981}label{font-size:14px}</style></head>
+<body><main><a href="../">← Bibliotheca に戻る</a><section><header><small>BIBLIOTHECA　 /　 VOL. 11</small><h1>贈答菓子帖</h1><small>CONFISERIES ET PÂTISSERIES</small></header><form><label>パスワード<input type="password" autocomplete="current-password" required></label><button>菓子帖を開く</button><p role="status">パスワードを入力すると、端末内で復号します。</p></form></section></main>
+<script>
+const decoder=new TextDecoder(),encoder=new TextEncoder()
+async function derive(secret,salt){let raw=await crypto.subtle.importKey('raw',encoder.encode(secret),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:1000000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function decrypt(k,b){return decoder.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},k,b.slice(12)))}
+const login=document.querySelector('form'),statusLine=login.querySelector('p')
+login.onsubmit=async e=>{
+e.preventDefault();const btn=login.querySelector('button'),input=login.querySelector('input');btn.disabled=true;statusLine.textContent='菓子帖を開いています…'
+try{
+const response=await fetch('collection.bin');if(!response.ok)throw Error('load')
+const bytes=new Uint8Array(await response.arrayBuffer()),secret=input.value
+const vault=await derive(secret,bytes.slice(0,16))
+const pack=JSON.parse(await decrypt(vault,bytes.slice(16)))
+input.value=''
+const localName='bibliotheca-kashi-secure-1',localKey=await derive(secret,encoder.encode(localName+location.pathname.replace(/index.html$/,'')))
+let stored=localStorage.getItem(localName)
+if(stored){try{window.initial=JSON.parse(await decrypt(localKey,Uint8Array.from(atob(stored),c=>c.charCodeAt(0))))}catch{throw Error('storage')}}
+let last=Promise.resolve()
+window.writeRecord=data=>{const plain=encoder.encode(JSON.stringify(data));return last=last.catch(()=>{}).then(async()=>{const iv=crypto.getRandomValues(new Uint8Array(12)),encrypted=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},localKey,plain));let text=String.fromCharCode(...iv);for(let i=0;i<encrypted.length;i+=8192)text+=String.fromCharCode(...encrypted.slice(i,i+8192));localStorage.setItem(localName,btoa(text))})}
+window.lockBook=async()=>{try{await last;location.reload()}catch{alert('保存できません。記録を書き出してください。')}}
+let doc=new DOMParser().parseFromString(pack.html,'text/html')
+document.head.querySelector('style').textContent=doc.querySelector('style').textContent
+doc.querySelectorAll('script').forEach(s=>s.remove());document.body.innerHTML=doc.body.innerHTML
+let code=pack.code;window.photos={}
+for(let [name,data] of Object.entries(pack.images)){const url=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:"image/webp"}));code=code.replaceAll(name,url);window.photos[name.slice(4,8)]=url}
+const script=document.createElement('script');script.textContent=code;document.body.append(script)
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+}catch(err){statusLine.textContent=err.message==='storage'?'保存記録を開けないため、上書きを防ぐために停止しました。':err.name==='OperationError'?'パスワードをご確認ください。':'読み込めませんでした。通信とブラウザの保存設定をご確認ください。';btn.disabled=false;input.select()}}
+</script></body></html>
