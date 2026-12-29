@@ -158,5 +158,37 @@
       "à moins que｜～しない限り\naccorder un délai supplémentaire｜期限の延長を認める\nrembourser un emprunt｜借入金を返済する\nencaisser le produit de ses ventes｜売上代金を回収する",
       "例外となる条件を示す à moins que は接続法を取ります。accorder → accorde は接続法現在・三人称単数。ne は省略可能な虚辞で否定を表しません。avant de ＋ 不定詞過去は回収が完了する前という意味です。"
     ]
+  ],
+  "2026-12-30": [
+    [
+      "En réunion, on a parfois tendance à prendre le silence pour un signe d’accord.",
+      "会議では、沈黙を同意のしるしと受け取りがちだ。",
+      "avoir tendance à｜～しがちである\nprendre A pour B｜AをBだと思い込む\nun signe d’accord｜同意のしるし",
+      "à の後の prendre は不定詞。prendre A pour B には、その解釈が誤っているかもしれないという含みがあります。"
+    ],
+    [
+      "Le directeur a beau inviter chacun à donner son avis, il vient de faire connaître le sien.",
+      "部長は皆に意見を求めてはいるが、たった今、自分の考えを先に明かしたところだ。",
+      "avoir beau｜いくら～しても\ndonner son avis｜意見を述べる\nfaire connaître son avis｜自分の意見を明らかにする",
+      "昨日の avoir beau ＋ 不定詞で譲歩を表します。venir de ＋ 不定詞は直近の過去。所有代名詞 le sien は男性単数の son avis を受け、ここでは部長の意見を指します。"
+    ],
+    [
+      "Qui oserait alors remettre en cause les hypothèses sur lesquelles repose son projet ?",
+      "そんな状況で、部長の計画が前提とする仮定に、誰があえて疑問を呈するだろうか。",
+      "oser｜あえて～する\nremettre en cause｜～に疑問を呈する\nreposer sur｜～に基づく",
+      "oserait は oser の条件法現在で、仮定の状況での反語。son projet repose sur ces hypothèses の sur を残し、女性複数の hypothèses に合わせて sur lesquelles とします。repose の主語は後ろの son projet です。"
+    ],
+    [
+      "Si le directeur prenait la parole en dernier, la discussion serait sans doute plus ouverte.",
+      "部長が最後に発言すれば、議論はおそらくもっと自由になるだろう。",
+      "prendre la parole｜発言する\nen dernier｜最後に\nsans doute｜おそらく",
+      "si ＋ 半過去 prenait、主節に条件法現在 serait を置き、今とは違う進め方を仮定します。sans doute は現代の日常表現では多くの場合「おそらく」です。"
+    ],
+    [
+      "Encore faut-il que chacun sache qu’il peut exprimer ses réserves sans en subir les conséquences.",
+      "ただし、懸念を口にしても、それを理由に不利益を被ることはないと、全員がわかっている必要がある。",
+      "encore faut-il que｜ただし～が必要だ\nexprimer ses réserves｜懸念や留保を表明する\nen subir les conséquences｜その結果として不利益を被る",
+      "必要性を示す il faut que が倒置された Encore faut-il que の後は接続法。savoir → sache は chacun を主語とする接続法現在・三人称単数。sache の後の que 節は知っている内容を事実として示すため、pouvoir は直説法現在 peut です。"
+    ]
   ]
 }
