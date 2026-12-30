@@ -190,5 +190,37 @@
       "encore faut-il que｜ただし～が必要だ\nexprimer ses réserves｜懸念や留保を表明する\nen subir les conséquences｜その結果として不利益を被る",
       "必要性を示す il faut que が倒置された Encore faut-il que の後は接続法。savoir → sache は chacun を主語とする接続法現在・三人称単数。sache の後の que 節は知っている内容を事実として示すため、pouvoir は直説法現在 peut です。"
     ]
+  ],
+  "2026-12-31": [
+    [
+      "Au moment de faire le bilan de l’année, j’ai rouvert mon carnet de lecture.",
+      "一年を振り返ろうと、読書ノートをもう一度開いた。",
+      "au moment de｜～するときに\nfaire le bilan de｜～を振り返って総括する\nrouvrir｜再び開く\nun carnet de lecture｜読書ノート",
+      "au moment de ＋ 不定詞で動作の時点を示します。faire と rouvrir の主語はどちらも je。j’ai rouvert は rouvrir の複合過去です。"
+    ],
+    [
+      "Je pensais y retrouver les passages qui m’avaient le plus marqué.",
+      "そこには、私の心にいちばん強く残った箇所が書き留めてあるはずだと思っていた。",
+      "retrouver｜再び見つける\nun passage｜文章の一節\nmarquer quelqu’un｜人に強い印象を残す",
+      "y は dans mon carnet。半過去 pensais は当時の予想を、大過去 avaient marqué はそれ以前に受けた印象を表します。m’ は直接目的語で、女性の語り手なら marquée です。"
+    ],
+    [
+      "Or, ce sont les questions que j’avais notées en marge qui ont retenu mon attention.",
+      "ところが、私の目を引いたのは、余白に書き留めておいた問いの数々だった。",
+      "or｜ところが\nnoter en marge｜余白に書き留める\nretenir l’attention de quelqu’un｜人の注意を引く",
+      "Ce sont… qui で主語を強調します。que は noter の直接目的語で、先行する les questions に合わせて notées と女性複数形にします。qui は ont retenu の主語です。"
+    ],
+    [
+      "Si je m’étais contenté de recopier des citations, j’aurais oublié ce qui me troublait à l’époque.",
+      "引用を書き写すだけで済ませていたら、当時何に引っかかっていたのか、忘れていただろう。",
+      "se contenter de｜～だけで済ませる\nrecopier une citation｜引用を書き写す\ntroubler｜心を乱す、戸惑わせる\nà l’époque｜当時",
+      "si ＋ 大過去（je m’étais contenté）と条件法過去（j’aurais oublié）で、過去に実際とは違うことをしていた場合の結果を想像します。ce qui は troublait の主語です。"
+    ],
+    [
+      "L’an prochain, j’aimerais que chaque livre que je lis me laisse au moins une question à creuser.",
+      "来年は、本を一冊読むたびに、さらに掘り下げたい問いが少なくとも一つは心に残ってほしい。",
+      "l’an prochain｜来年\nlaisser une question｜問いを残す\nau moins｜少なくとも\ncreuser une question｜問いを掘り下げる",
+      "願いを表す j’aimerais que の後は接続法。laisser → laisse は chaque livre を主語とする接続法現在・三人称単数です。que je lis は livre を修飾する関係節で、lis は lire の直説法現在です。"
+    ]
   ]
 }
