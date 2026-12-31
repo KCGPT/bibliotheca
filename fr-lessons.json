@@ -222,5 +222,37 @@
       "l’an prochain｜来年\nlaisser une question｜問いを残す\nau moins｜少なくとも\ncreuser une question｜問いを掘り下げる",
       "願いを表す j’aimerais que の後は接続法。laisser → laisse は chaque livre を主語とする接続法現在・三人称単数です。que je lis は livre を修飾する関係節で、lis は lire の直説法現在です。"
     ]
+  ],
+  "2027-01-01": [
+    [
+      "Cette année, je me suis promis de consacrer un quart d’heure chaque matin à la lecture.",
+      "今年は毎朝15分を読書に充てようと心に決めた。",
+      "se promettre de｜～しようと心に決める\nun quart d’heure｜15分\nconsacrer du temps à｜～に時間を充てる",
+      "promettre quelque chose à quelqu’un の me は「自分に」を表す間接目的語。語り手が女性でも je me suis promis と書きます。"
+    ],
+    [
+      "Si j’ai choisi de lire le matin, c’est que le soir, je remets souvent ma lecture au lendemain.",
+      "朝に読むことにしたのは、夜になるとつい読書を翌日に先延ばしにしてしまうからだ。",
+      "choisir de｜～することを選ぶ\nremettre au lendemain｜翌日に先延ばしにする\nle soir｜夜になると、毎晩",
+      "Si…, c’est que… は、すでに行った選択や確認できる事実を先に述べ、その理由を後から説明する構文。ここでの si は仮定を表しません。"
+    ],
+    [
+      "À force d’attendre le moment idéal, on finit par ne plus ouvrir un seul livre.",
+      "理想の時間が来るのを待ち続けていると、しまいには本を一冊も開かなくなる。",
+      "à force de｜～を繰り返すうちに\nfinir par｜結局～する\nne plus… un seul｜もはや一つも～しない",
+      "À force de は積み重なった原因、finir par はその末の結果を表します。否定するのは ouvrir なので、ne plus を不定詞の直前にまとめます。"
+    ],
+    [
+      "Un quart d’heure, c’est peu, mais sur un an, cela représente plus de quatre-vingt-dix heures.",
+      "15分というのは短いが、1年分を合わせれば90時間を超える。",
+      "sur un an｜1年間で\nreprésenter｜合計で～に相当する\nquatre-vingt-dix｜90",
+      "Un quart d’heure を文頭に置き、ce で受けると、話題を先に示せます。"
+    ],
+    [
+      "Pourvu que je tienne cette résolution au-delà du mois de janvier !",
+      "どうかこの決意を、1月が終わっても貫けますように。",
+      "pourvu que｜どうか～でありますように\ntenir une résolution｜決意を貫く\nau-delà de｜～を越えて",
+      "Pourvu que が独立した感嘆文で願いを表すため、tenir → tienne は接続法現在・一人称単数です。直説法現在は je tiens。昨日の j’aimerais que と違い、自分自身への願いもこの形で表せます。"
+    ]
   ]
 }
