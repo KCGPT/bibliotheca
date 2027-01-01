@@ -4501,7 +4501,7 @@
       },
       {
         "original": "Lazy hands make for poverty, but diligent hands bring wealth.",
-        "ja": "手のひらに欺きがあれば貧乏になる。勤勉な人の手は富をもたらす。（新共同訳）\n手を動かすことを怠る者は貧しくなり、勤め働く者の手は富を得る。（口語訳）",
+        "ja": "手のひらに欺きがあれば貧乏になる。勤勉な人の手は富をもたらす。",
         "grammar": "make for は「～をもたらす」。前半と後半は同じ hands に正反対の形容詞を付け、poverty と wealth を対にする。",
         "language": "en",
         "ref": "10:4",
@@ -5297,7 +5297,7 @@
       },
       {
         "original": "Good judgment wins favor, but the way of the unfaithful leads to their destruction.",
-        "ja": "見識は優雅さを伴う。欺く者の道は手ごわい。（新共同訳）\n善良な賢い者は恵みを得る、しかし、不信実な者の道は滅びである。（口語訳）",
+        "ja": "見識は優雅さを伴う。欺く者の道は手ごわい。",
         "grammar": "the unfaithful は「不信実な人々」で their の指示対象。後半の主語は way で、leads to は帰結を表す。",
         "language": "en",
         "ref": "13:15",
@@ -5475,7 +5475,7 @@
       },
       {
         "original": "Walk with the wise and become wise, for a companion of fools suffers harm.",
-        "ja": "知恵ある者と共に歩けば知恵を得、愚か者と交われば災いに遭う。",
+        "ja": "知恵ある者と共に歩けば知恵を得\n愚か者と交われば災いに遭う。",
         "grammar": "Walk と become は並列する命令形。初めの the wise は「知恵ある人々」、次の wise は become の補語。for が後ろから理由を添える。",
         "language": "en",
         "ref": "13:20",
@@ -5873,7 +5873,7 @@
       },
       {
         "original": "Wisdom’s instruction is to fear the LORD, and humility comes before honor.",
-        "ja": "主を畏れることは諭しと知恵。名誉に先立つのは謙遜。\n主を恐れることは知恵の教訓である、謙遜は、栄誉に先だつ。",
+        "ja": "主を畏れることは諭しと知恵。\n名誉に先立つのは謙遜。",
         "grammar": "Wisdom’s の ’s は所有格。to fear は主語 instruction の内容を説明する不定詞。before は何が先に来るかを示す。",
         "language": "en",
         "ref": "15:33",
