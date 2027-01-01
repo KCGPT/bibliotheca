@@ -10,7 +10,7 @@
     "quotes": [
       {
         "original": "They will beat their swords into plowshares and their spears into pruning hooks.",
-        "ja": "彼らは剣を打ち直して鋤先にし、槍を打ち直して刈り込み鎌にする。",
+        "ja": "彼らは剣を打ち直して鋤とし\n槍を打ち直して鎌とする。",
         "grammar": "beat A into B は「Aを打ってBに作り変える」。and の後ろは will beat を補って読む。",
         "language": "en",
         "ref": "2:4",
@@ -2064,7 +2064,7 @@
     "quotes": [
       {
         "original": "Your neck is like an ivory tower.",
-        "ja": "あなたの首は象牙の塔のようだ。",
+        "ja": "首は象牙の塔。",
         "grammar": "be like の後に比喩の対象を置く。ivory は物質名詞で tower を修飾する。",
         "language": "en",
         "ref": "7:4",
@@ -2692,7 +2692,7 @@
       },
       {
         "original": "In the same way, faith by itself, if it is not accompanied by action, is dead.",
-        "ja": "信仰も同じである。行いを伴わなければ、それだけでは死んでいる。",
+        "ja": "信仰もこれと同じです。行いが伴わないなら、信仰はそれだけでは死んだものです。",
         "grammar": "主節は faith … is dead。最初の is は if 節の受動態を、二つ目は主節の述語を作る。",
         "language": "en",
         "ref": "2:17",
@@ -2919,7 +2919,7 @@
       },
       {
         "original": "Show me your faith without deeds, and I will show you my faith by my deeds.",
-        "ja": "行いなしに、あなたの信仰を私に示してください。私は行いによって私の信仰をあなたに示しましょう。",
+        "ja": "行いの伴わないあなたの信仰を見せなさい。そうすれば、わたしは行いによって、自分の信仰を見せましょう。",
         "grammar": "show＋人＋もの の二重目的語構文を繰り返し、without と by を対照させる。",
         "language": "en",
         "ref": "2:18",
@@ -4113,7 +4113,7 @@
       },
       {
         "original": "but no human being can tame the tongue. It is a restless evil, full of deadly poison.",
-        "ja": "しかし、舌を制することのできる人は一人もいない。舌は、疲れを知らない悪で、死をもたらす毒に満ちています。",
+        "ja": "しかし、舌を制御できる人は一人もいません。舌は、疲れを知らない悪で、死をもたらす毒に満ちています。",
         "grammar": "no human being が全面否定の主語。full of … は主語 It（舌）を補足して毒の性質を述べる。ご提示の和訳に含まれなかった冒頭文は学習用の訳を補った。",
         "language": "en",
         "ref": "3:8",
