@@ -15,7 +15,7 @@ async function loadPortrait(a){if(portraitCache.has(a.id))return portraitCache.g
 let portraitQueue=[],portraitRunning=0;function enqueuePortrait(task){portraitQueue.push(task);drainPortraits()}function drainPortraits(){while(portraitRunning<4&&portraitQueue.length){portraitRunning++;Promise.resolve().then(portraitQueue.shift()).catch(()=>{}).finally(()=>{portraitRunning--;drainPortraits()})}}
 function portrait(a,detail=false){if(!portraits[a.id])return null;const fig=el('figure');fig.className=detail?'portrait detail-portrait':'portrait';const fallback=el('span',(a.native||a.name).trim().slice(0,1).toUpperCase());fallback.className='portrait-placeholder';const cap=el('figcaption','肖像資料を確認中');fig.append(fallback,cap);enqueuePortrait(async()=>{try{const fixed=fixedPortraits[a.id];const p=fixed?{url:a.id==='aristotle'?'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/500px-Aristotle_Altemps_Inv8575.jpg':'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(fixed.replaceAll(' ','_')),source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(fixed.replaceAll(' ','_')),license:a.id==='aristotle'?'Public domain':'Wikimedia Commons（出典に利用条件）',artist:a.id==='aristotle'?'Jastrow (2006)':''}:await loadPortrait(a);const img=document.createElement('img');img.alt=a.name+'の肖像';img.loading='eager';img.decoding='async';img.referrerPolicy='no-referrer';img.hidden=false;img.onload=()=>{img.hidden=false;fallback.hidden=true};img.onerror=()=>{img.hidden=true;fallback.hidden=false;cap.textContent='画像を表示できません（出典は個別ページ）';if(detail){const l=el('a','画像出典');l.href=p.source; l.target='_blank';l.rel='noopener noreferrer';cap.append(document.createTextNode(' '),l)}};fig.insertBefore(img,fallback);cap.textContent=[traditionalPortraits.has(a.id)?'伝承・歴史的肖像':'肖像資料',p.license,p.artist||p.credit].filter(Boolean).join(' · ');img.src=p.url;if(detail){const l=el('a','画像出典・利用条件');l.href=p.source;l.target='_blank';l.rel='noopener noreferrer';cap.append(document.createTextNode(' '),l)}}catch(e){cap.textContent='公開利用可能な肖像を確認できませんでした'}});return fig}
 function biographySources(a){const d=dateUpdates[a.id];if(!d)return;const root=el('div');root.className='bio-sources';const l=el('a','生没年月日の出典');l.href=d[2];l.target='_blank';l.rel='noopener noreferrer';root.append(l);$('bio').after(root)}
-const plays=[["henry-vi-part-1","ヘンリー六世 第一部","Henry VI, Part 1","1592","史劇"],["the-merchant-of-venice","ヴェニスの商人","The Merchant of Venice","1596–1597","喜劇"],["as-you-like-it","お気に召すまま","As You Like It","1599","喜劇"],["julius-caesar","ジュリアス・シーザー","Julius Caesar","1599","悲劇"],["hamlet","ハムレット","Hamlet","1600–1601","悲劇"],["troilus-and-cressida","トロイラスとクレシダ","Troilus and Cressida","1601–1602","問題劇"],["othello","オセロー","Othello","1604","悲劇"],["measure-for-measure","尺には尺を","Measure for Measure","1604","喜劇"],["alls-well-that-ends-well","終わりよければすべてよし","All’s Well That Ends Well","1603–1606","喜劇"],["king-lear","リア王","King Lear","1605–1606","悲劇"],["macbeth","マクベス","Macbeth","1606","悲劇"],["antony-and-cleopatra","アントニーとクレオパトラ","Antony and Cleopatra","1606–1607","悲劇"]];
+const plays=[["henry-vi-part-1","ヘンリー六世 第一部","Henry VI, Part 1","1592","史劇"],["the-merchant-of-venice","ヴェニスの商人","The Merchant of Venice","1596–1597","喜劇"],["as-you-like-it","お気に召すまま","As You Like It","1599","喜劇"],["julius-caesar","ジュリアス・シーザー","Julius Caesar","1599","悲劇"],["hamlet","ハムレット","Hamlet","1600–1601","悲劇"],["troilus-and-cressida","トロイラスとクレシダ","Troilus and Cressida","1601–1602","問題劇"],["othello","オセロー","Othello","1604","悲劇"],["measure-for-measure","尺には尺を","Measure for Measure","1604","喜劇"],["alls-well-that-ends-well","終わりよければすべてよし","All’s Well That Ends Well","1603–1606","喜劇"],["king-lear","リア王","King Lear","1605–1606","悲劇"],["macbeth","マクベス","Macbeth","1606","悲劇"],["antony-and-cleopatra","アントニーとクレオパトラ","Antony and Cleopatra","1606–1607","悲劇"],["cymbeline","シンベリン","Cymbeline","1609–1610","ロマンス劇"]];
 const verses=[
  {
   "book": 1,
@@ -308,7 +308,24 @@ const verses=[
   "date": "第1幕第3場 第150–151行",
   "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/read/1/3/",
   "language": "en"
- }
+ },
+{
+ "book": 13,
+ "no": 20,
+ "title": "艱難こそ、剛毅の母",
+ "original": "Plenty and peace breeds cowards; hardness ever\nOf hardiness is mother.",
+ "ja": "豊かさと平和は臆病者をつくる。\n苦難こそ、常に強さの母である。\n\n別訳　豊饒と安寧は臆病者を生む。艱難こそ、常に剛毅の母である。",
+ "grammar": "plenty は物の豊かさ、peace は平穏。breed は「生む、育てる」。cowards は臆病者たち。ever は「常に」。breeds はフォルジャー版の綴りを残した。\n\n後半を通常の語順に戻すと Hardness is ever the mother of hardiness. となる。原文では of hardiness を is mother の前に置き、詩行をまたいで二語を響き合わせ、最後の mother で両者の関係を明かす。",
+ "notes": "hardness と hardiness ── 艱難と剛毅\n\nhardness は身に降りかかる苦難、hardiness はそれに立ち向かう人の胆力。綴りに i が一文字加わると、境遇の厳しさが人の内に宿る強さへと変わる。前半の breeds（生む）を後半の mother（母）が受け、安寧と苦難がそれぞれ何を生むかを対照させている。\n\n洞窟の前で\n\n少年フィディーリに身をやつした王女イモージェンは、二晩を地面に寝て過ごし、空腹で倒れそうになっている。洞窟に続く小道を見つけても、怖くて呼びかけられない。そこで、飢えは人をすっかり打ちのめしてしまう前に、かえって人を勇敢にするものだと思い至る。\n\n「母である」と言い終えたその行で、彼女はもう「おおい、誰かいるか」と声を上げている。返事がないので中へ入ろうと剣を抜くが、相手も自分ほど剣が怖ければ、見ることさえできまいと独り言を言う。怖さはまだ残っている。それでも一歩を踏み出した姿に、彼女のいう hardiness が見える。",
+ "refs": [
+  1,
+  11
+ ],
+ "source": "『シンベリン』Cymbeline · イモージェン（Imogen）の独白（Folger版・私訳）",
+ "date": "第3幕第6場 第21–22行",
+ "url": "https://www.folger.edu/explore/shakespeares-works/cymbeline/read/3/6/",
+ "language": "en"
+}
 ];
 function arrangePlays(list){
  const a=list.find(x=>x.id==='shakespeare');if(!a)return;
