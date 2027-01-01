@@ -254,5 +254,37 @@
       "pourvu que｜どうか～でありますように\ntenir une résolution｜決意を貫く\nau-delà de｜～を越えて",
       "Pourvu que が独立した感嘆文で願いを表すため、tenir → tienne は接続法現在・一人称単数です。直説法現在は je tiens。昨日の j’aimerais que と違い、自分自身への願いもこの形で表せます。"
     ]
+  ],
+  "2027-01-02": [
+    [
+      "Deux quotidiens peuvent citer les mêmes chiffres et pourtant donner des impressions très différentes.",
+      "二つの日刊紙が同じ数字を引用していても、受ける印象は大きく異なることがある。",
+      "un quotidien｜日刊紙\nciter des chiffres｜数字を引用する\net pourtant｜それでも、それなのに",
+      "peuvent は citer と donner の両方にかかります。et pourtant で、前半から予想されることに反する結果を導きます。"
+    ],
+    [
+      "L’un titre sur la baisse du chômage, tandis que l’autre met l’accent sur la précarité des emplois créés.",
+      "一方は失業率の低下を見出しに掲げ、もう一方は新たに生まれた雇用の不安定さを強調している。",
+      "titrer sur｜～を見出しに掲げる\nle chômage｜失業\nmettre l’accent sur｜～を強調する\nla précarité｜不安定さ",
+      "L’un… l’autre… で二紙を指します。tandis que はここでは対比を表し、後ろは直説法。créés は emplois に一致する男性複数形です。"
+    ],
+    [
+      "Si les deux titres semblent se contredire, c’est qu’ils ne répondent pas à la même question.",
+      "二つの見出しが矛盾しているように見えるのは、それぞれが別の問いに答えているからだ。",
+      "sembler｜～のように見える\nse contredire｜互いに矛盾する\nrépondre à une question｜問いに答える",
+      "昨日の Si…, c’est que… で理由を説明します。se は「互いに」の意味。ne… pas la même question は「同じ問いではない」という部分を否定します。"
+    ],
+    [
+      "La baisse du chômage ne signifie pas pour autant que les nouveaux emplois sont stables.",
+      "失業率が下がっても、だからといって新たな雇用が安定しているとは限らない。",
+      "la baisse du chômage｜失業率の低下\nne pas… pour autant｜だからといって～とは限らない\nun emploi stable｜安定した雇用",
+      "pour autant は直前の事実を受け、その事実だけから結論を導くことに留保を加えます。ここでは検討する命題を直説法の sont で示しています。"
+    ],
+    [
+      "Pour peu qu’on lise les deux articles en entier, on comprend que les deux constats sont compatibles.",
+      "両方の記事を最後まで読んでみさえすれば、二つの指摘が両立することがわかる。",
+      "pour peu que｜少しでも～すれば、～しさえすれば\nen entier｜全文を、省略せずに\nun constat｜事実に基づく指摘\nêtre compatible avec｜～と両立する",
+      "十分と考える小さな条件を示す pour peu que は接続法を取ります。lire → lise は on を主語とする接続法現在・三人称単数。on comprend que の後は理解した内容を事実として述べるので直説法の sont です。"
+    ]
   ]
 }
