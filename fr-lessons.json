@@ -286,5 +286,37 @@
       "pour peu que｜少しでも～すれば、～しさえすれば\nen entier｜全文を、省略せずに\nun constat｜事実に基づく指摘\nêtre compatible avec｜～と両立する",
       "十分と考える小さな条件を示す pour peu que は接続法を取ります。lire → lise は on を主語とする接続法現在・三人称単数。on comprend que の後は理解した内容を事実として述べるので直説法の sont です。"
     ]
+  ],
+  "2027-01-03": [
+    [
+      "Avec le recul, la décision de construire un port paraît évidente.",
+      "振り返ってみると、港を造るという決断は当然のことに思える。",
+      "avec le recul｜時間を置いて振り返ると\nparaître｜～に思える\névident｜明白な、当然の",
+      "de construire un port は décision の内容を説明します。évidente は主語の中心語 la décision に合わせて女性単数形になります。"
+    ],
+    [
+      "À l’époque, pourtant, nul ne savait si le trafic justifierait un tel investissement.",
+      "だが当時、それほどの投資に見合うだけの貨物の往来があるかどうかは、誰にもわからなかった。",
+      "à l’époque｜当時\nnul ne｜誰も～ない\nle trafic｜交通量、ここでは貨物の往来\njustifier un investissement｜投資に見合う",
+      "si は「～かどうか」。justifierait は条件法現在で、過去の savait を基準にした未来を表します。nul が主語なので pas は不要です。"
+    ],
+    [
+      "Les partisans du projet misaient sur l’essor du commerce, tandis que ses détracteurs redoutaient le poids de la dette.",
+      "計画の支持者は商業の発展に期待をかけ、批判者は債務の重さを懸念していた。",
+      "miser sur｜～に期待をかける\nl’essor (m.)｜発展、飛躍\nun détracteur｜批判者\nredouter｜～を危惧する",
+      "tandis que で二つの見方を対比します。misaient と redoutaient はともに半過去で、当時並存していた期待と懸念を描きます。"
+    ],
+    [
+      "Le port a fini par prospérer, mais ses détracteurs avaient-ils tort pour autant ?",
+      "港はやがて栄えたが、だからといって批判した人々は間違っていたのだろうか。",
+      "finir par｜やがて～する\nprospérer｜栄える\navoir tort｜間違っている\npour autant｜だからといって",
+      "ses détracteurs を残し、代名詞 ils を動詞の後に置く複合倒置です。疑問文の pour autant は、結果だけからその結論を導けるのかと問い直します。"
+    ],
+    [
+      "Pour juger de la qualité de cette décision, il faut que nous nous replacions dans le contexte de l’époque.",
+      "この決断の妥当性を評価するには、私たち自身が当時の状況に立ち返る必要がある。",
+      "juger de｜～を評価する\nse replacer dans le contexte de｜～の状況に立ち返る\nle contexte｜背景、状況",
+      "必要性を示す il faut que の後は接続法。se replacer → que nous nous replacions は接続法現在・一人称複数。最初の nous は主語、次は再帰代名詞です。直説法現在は nous nous replaçons です。"
+    ]
   ]
 }
